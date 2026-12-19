@@ -1,0 +1,5129 @@
+frequency,group,first_day_held,holdings
+Annual,Winners,2008-01-02,DBE DBO
+Annual,Winners,2009-01-02,DBP DBA
+Annual,Winners,2010-01-04,DBB DBO
+Annual,Winners,2011-01-03,DBP DBA
+Annual,Winners,2012-01-03,DBP DBE
+Annual,Winners,2013-01-02,DBP DBC
+Annual,Winners,2014-01-02,DBO DBE
+Annual,Winners,2015-01-02,DBA DBB
+Annual,Winners,2016-01-04,DBP DBA
+Annual,Winners,2017-01-03,DBB DBE
+Annual,Winners,2018-01-02,DBB DBP
+Annual,Winners,2019-01-02,DBP DBA
+Annual,Winners,2020-01-02,DBO DBE
+Annual,Winners,2021-01-04,DBP DBB
+Annual,Winners,2022-01-03,DBO DBE
+Annual,Winners,2023-01-03,DBE DBC
+Annual,Winners,2024-01-02,DBP DBA
+Annual,Winners,2025-01-02,DBA DBP
+Annual,Median,2008-01-02,DBA DBC
+Annual,Median,2009-01-02,DBC DBE
+Annual,Median,2010-01-04,DBE DBP
+Annual,Median,2011-01-03,DBC DBB
+Annual,Median,2012-01-03,DBO DBC
+Annual,Median,2013-01-02,DBB DBE
+Annual,Median,2014-01-02,DBC DBB
+Annual,Median,2015-01-02,DBP DBC
+Annual,Median,2016-01-04,DBB DBC
+Annual,Median,2017-01-03,DBC DBP
+Annual,Median,2018-01-02,DBE DBC
+Annual,Median,2019-01-02,DBC DBE
+Annual,Median,2020-01-02,DBP DBC
+Annual,Median,2021-01-04,DBA DBC
+Annual,Median,2022-01-03,DBC DBB
+Annual,Median,2023-01-03,DBO DBA
+Annual,Median,2024-01-02,DBB DBO
+Annual,Median,2025-01-02,DBB DBO
+Annual,Losers,2008-01-02,DBP DBB
+Annual,Losers,2009-01-02,DBO DBB
+Annual,Losers,2010-01-04,DBC DBA
+Annual,Losers,2011-01-03,DBE DBO
+Annual,Losers,2012-01-03,DBA DBB
+Annual,Losers,2013-01-02,DBA DBO
+Annual,Losers,2014-01-02,DBA DBP
+Annual,Losers,2015-01-02,DBE DBO
+Annual,Losers,2016-01-04,DBE DBO
+Annual,Losers,2017-01-03,DBO DBA
+Annual,Losers,2018-01-02,DBO DBA
+Annual,Losers,2019-01-02,DBO DBB
+Annual,Losers,2020-01-02,DBA DBB
+Annual,Losers,2021-01-04,DBO DBE
+Annual,Losers,2022-01-03,DBA DBP
+Annual,Losers,2023-01-03,DBP DBB
+Annual,Losers,2024-01-02,DBC DBE
+Annual,Losers,2025-01-02,DBE DBC
+Annual,EW,2008-01-02,DBA DBB DBC DBE DBO DBP
+Annual,EW,2009-01-02,DBA DBB DBC DBE DBO DBP
+Annual,EW,2010-01-04,DBA DBB DBC DBE DBO DBP
+Annual,EW,2011-01-03,DBA DBB DBC DBE DBO DBP
+Annual,EW,2012-01-03,DBA DBB DBC DBE DBO DBP
+Annual,EW,2013-01-02,DBA DBB DBC DBE DBO DBP
+Annual,EW,2014-01-02,DBA DBB DBC DBE DBO DBP
+Annual,EW,2015-01-02,DBA DBB DBC DBE DBO DBP
+Annual,EW,2016-01-04,DBA DBB DBC DBE DBO DBP
+Annual,EW,2017-01-03,DBA DBB DBC DBE DBO DBP
+Annual,EW,2018-01-02,DBA DBB DBC DBE DBO DBP
+Annual,EW,2019-01-02,DBA DBB DBC DBE DBO DBP
+Annual,EW,2020-01-02,DBA DBB DBC DBE DBO DBP
+Annual,EW,2021-01-04,DBA DBB DBC DBE DBO DBP
+Annual,EW,2022-01-03,DBA DBB DBC DBE DBO DBP
+Annual,EW,2023-01-03,DBA DBB DBC DBE DBO DBP
+Annual,EW,2024-01-02,DBA DBB DBC DBE DBO DBP
+Annual,EW,2025-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,Winners,2008-01-02,DBO DBA
+Semiannual,Winners,2008-07-01,DBE DBO
+Semiannual,Winners,2009-01-02,DBP DBA
+Semiannual,Winners,2009-07-01,DBO DBB
+Semiannual,Winners,2010-01-04,DBB DBP
+Semiannual,Winners,2010-07-01,DBP DBA
+Semiannual,Winners,2011-01-03,DBB DBA
+Semiannual,Winners,2011-07-01,DBE DBP
+Semiannual,Winners,2012-01-03,DBO DBP
+Semiannual,Winners,2012-07-02,DBP DBB
+Semiannual,Winners,2013-01-02,DBE DBC
+Semiannual,Winners,2013-07-01,DBO DBE
+Semiannual,Winners,2014-01-02,DBE DBO
+Semiannual,Winners,2014-07-01,DBA DBO
+Semiannual,Winners,2015-01-02,DBB DBA
+Semiannual,Winners,2015-07-01,DBE DBP
+Semiannual,Winners,2016-01-04,DBP DBA
+Semiannual,Winners,2016-07-01,DBP DBC
+Semiannual,Winners,2017-01-03,DBB DBE
+Semiannual,Winners,2017-07-03,DBB DBP
+Semiannual,Winners,2018-01-02,DBO DBE
+Semiannual,Winners,2018-07-02,DBO DBE
+Semiannual,Winners,2019-01-02,DBP DBA
+Semiannual,Winners,2019-07-01,DBO DBE
+Semiannual,Winners,2020-01-02,DBP DBO
+Semiannual,Winners,2020-07-01,DBP DBB
+Semiannual,Winners,2021-01-04,DBB DBO
+Semiannual,Winners,2021-07-01,DBO DBE
+Semiannual,Winners,2022-01-03,DBB DBE
+Semiannual,Winners,2022-07-01,DBE DBO
+Semiannual,Winners,2023-01-03,DBP DBB
+Semiannual,Winners,2023-07-03,DBA DBP
+Semiannual,Winners,2024-01-02,DBB DBP
+Semiannual,Winners,2024-07-01,DBA DBP
+Semiannual,Winners,2025-01-02,DBA DBP
+Semiannual,Winners,2025-07-01,DBP DBB
+Semiannual,Median,2008-01-02,DBC DBE
+Semiannual,Median,2008-07-01,DBC DBA
+Semiannual,Median,2009-01-02,DBB DBC
+Semiannual,Median,2009-07-01,DBE DBP
+Semiannual,Median,2010-01-04,DBO DBC
+Semiannual,Median,2010-07-01,DBE DBC
+Semiannual,Median,2011-01-03,DBC DBP
+Semiannual,Median,2011-07-01,DBC DBO
+Semiannual,Median,2012-01-03,DBE DBC
+Semiannual,Median,2012-07-02,DBA DBC
+Semiannual,Median,2013-01-02,DBO DBB
+Semiannual,Median,2013-07-01,DBC DBA
+Semiannual,Median,2014-01-02,DBB DBC
+Semiannual,Median,2014-07-01,DBP DBE
+Semiannual,Median,2015-01-02,DBP DBC
+Semiannual,Median,2015-07-01,DBC DBA
+Semiannual,Median,2016-01-04,DBB DBC
+Semiannual,Median,2016-07-01,DBB DBE
+Semiannual,Median,2017-01-03,DBO DBC
+Semiannual,Median,2017-07-03,DBA DBC
+Semiannual,Median,2018-01-02,DBB DBC
+Semiannual,Median,2018-07-02,DBC DBA
+Semiannual,Median,2019-01-02,DBB DBC
+Semiannual,Median,2019-07-01,DBC DBP
+Semiannual,Median,2020-01-02,DBE DBC
+Semiannual,Median,2020-07-01,DBA DBC
+Semiannual,Median,2021-01-04,DBA DBC
+Semiannual,Median,2021-07-01,DBC DBB
+Semiannual,Median,2022-01-03,DBC DBA
+Semiannual,Median,2022-07-01,DBC DBA
+Semiannual,Median,2023-01-03,DBA DBC
+Semiannual,Median,2023-07-03,DBO DBB
+Semiannual,Median,2024-01-02,DBO DBA
+Semiannual,Median,2024-07-01,DBO DBB
+Semiannual,Median,2025-01-02,DBB DBC
+Semiannual,Median,2025-07-01,DBC DBE
+Semiannual,Losers,2008-01-02,DBP DBB
+Semiannual,Losers,2008-07-01,DBB DBP
+Semiannual,Losers,2009-01-02,DBE DBO
+Semiannual,Losers,2009-07-01,DBC DBA
+Semiannual,Losers,2010-01-04,DBE DBA
+Semiannual,Losers,2010-07-01,DBO DBB
+Semiannual,Losers,2011-01-03,DBO DBE
+Semiannual,Losers,2011-07-01,DBA DBB
+Semiannual,Losers,2012-01-03,DBA DBB
+Semiannual,Losers,2012-07-02,DBE DBO
+Semiannual,Losers,2013-01-02,DBP DBA
+Semiannual,Losers,2013-07-01,DBB DBP
+Semiannual,Losers,2014-01-02,DBA DBP
+Semiannual,Losers,2014-07-01,DBC DBB
+Semiannual,Losers,2015-01-02,DBE DBO
+Semiannual,Losers,2015-07-01,DBO DBB
+Semiannual,Losers,2016-01-04,DBE DBO
+Semiannual,Losers,2016-07-01,DBA DBO
+Semiannual,Losers,2017-01-03,DBA DBP
+Semiannual,Losers,2017-07-03,DBE DBO
+Semiannual,Losers,2018-01-02,DBP DBA
+Semiannual,Losers,2018-07-02,DBP DBB
+Semiannual,Losers,2019-01-02,DBE DBO
+Semiannual,Losers,2019-07-01,DBB DBA
+Semiannual,Losers,2020-01-02,DBA DBB
+Semiannual,Losers,2020-07-01,DBO DBE
+Semiannual,Losers,2021-01-04,DBE DBP
+Semiannual,Losers,2021-07-01,DBA DBP
+Semiannual,Losers,2022-01-03,DBO DBP
+Semiannual,Losers,2022-07-01,DBP DBB
+Semiannual,Losers,2023-01-03,DBE DBO
+Semiannual,Losers,2023-07-03,DBC DBE
+Semiannual,Losers,2024-01-02,DBC DBE
+Semiannual,Losers,2024-07-01,DBE DBC
+Semiannual,Losers,2025-01-02,DBE DBO
+Semiannual,Losers,2025-07-01,DBA DBO
+Semiannual,EW,2008-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2008-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2009-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2009-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2010-01-04,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2010-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2011-01-03,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2011-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2012-01-03,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2012-07-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2013-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2013-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2014-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2014-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2015-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2015-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2016-01-04,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2016-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2017-01-03,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2017-07-03,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2018-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2018-07-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2019-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2019-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2020-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2020-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2021-01-04,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2021-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2022-01-03,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2022-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2023-01-03,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2023-07-03,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2024-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2024-07-01,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2025-01-02,DBA DBB DBC DBE DBO DBP
+Semiannual,EW,2025-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,Winners,2008-01-02,DBO DBE
+Quarterly,Winners,2008-04-01,DBB DBC
+Quarterly,Winners,2008-07-01,DBO DBE
+Quarterly,Winners,2008-10-01,DBP DBB
+Quarterly,Winners,2009-01-02,DBP DBA
+Quarterly,Winners,2009-04-01,DBB DBP
+Quarterly,Winners,2009-07-01,DBO DBE
+Quarterly,Winners,2009-10-01,DBB DBP
+Quarterly,Winners,2010-01-04,DBB DBC
+Quarterly,Winners,2010-04-01,DBO DBP
+Quarterly,Winners,2010-07-01,DBP DBA
+Quarterly,Winners,2010-10-01,DBB DBA
+Quarterly,Winners,2011-01-03,DBA DBP
+Quarterly,Winners,2011-04-01,DBE DBO
+Quarterly,Winners,2011-07-01,DBP DBB
+Quarterly,Winners,2011-10-03,DBP DBA
+Quarterly,Winners,2012-01-03,DBO DBE
+Quarterly,Winners,2012-04-02,DBE DBP
+Quarterly,Winners,2012-07-02,DBA DBP
+Quarterly,Winners,2012-10-01,DBP DBE
+Quarterly,Winners,2013-01-02,DBO DBE
+Quarterly,Winners,2013-04-01,DBE DBO
+Quarterly,Winners,2013-07-01,DBA DBO
+Quarterly,Winners,2013-10-01,DBP DBO
+Quarterly,Winners,2014-01-02,DBE DBO
+Quarterly,Winners,2014-04-01,DBA DBP
+Quarterly,Winners,2014-07-01,DBO DBB
+Quarterly,Winners,2014-10-01,DBB DBA
+Quarterly,Winners,2015-01-02,DBA DBP
+Quarterly,Winners,2015-04-01,DBP DBB
+Quarterly,Winners,2015-07-01,DBE DBO
+Quarterly,Winners,2015-10-01,DBP DBA
+Quarterly,Winners,2016-01-04,DBA DBP
+Quarterly,Winners,2016-04-01,DBP DBB
+Quarterly,Winners,2016-07-01,DBE DBO
+Quarterly,Winners,2016-10-03,DBB DBP
+Quarterly,Winners,2017-01-03,DBE DBO
+Quarterly,Winners,2017-04-03,DBB DBP
+Quarterly,Winners,2017-07-03,DBA DBB
+Quarterly,Winners,2017-10-02,DBB DBE
+Quarterly,Winners,2018-01-02,DBO DBE
+Quarterly,Winners,2018-04-02,DBO DBE
+Quarterly,Winners,2018-07-02,DBE DBO
+Quarterly,Winners,2018-10-01,DBO DBE
+Quarterly,Winners,2019-01-02,DBP DBA
+Quarterly,Winners,2019-04-01,DBO DBE
+Quarterly,Winners,2019-07-01,DBP DBA
+Quarterly,Winners,2019-10-01,DBP DBA
+Quarterly,Winners,2020-01-02,DBO DBE
+Quarterly,Winners,2020-04-01,DBP DBA
+Quarterly,Winners,2020-07-01,DBP DBE
+Quarterly,Winners,2020-10-01,DBB DBA
+Quarterly,Winners,2021-01-04,DBO DBB
+Quarterly,Winners,2021-04-01,DBO DBE
+Quarterly,Winners,2021-07-01,DBO DBE
+Quarterly,Winners,2021-10-01,DBE DBO
+Quarterly,Winners,2022-01-03,DBB DBP
+Quarterly,Winners,2022-04-01,DBE DBO
+Quarterly,Winners,2022-07-01,DBE DBO
+Quarterly,Winners,2022-10-03,DBA DBB
+Quarterly,Winners,2023-01-03,DBP DBB
+Quarterly,Winners,2023-04-03,DBP DBB
+Quarterly,Winners,2023-07-03,DBA DBO
+Quarterly,Winners,2023-10-02,DBO DBE
+Quarterly,Winners,2024-01-02,DBP DBB
+Quarterly,Winners,2024-04-01,DBA DBO
+Quarterly,Winners,2024-07-01,DBB DBP
+Quarterly,Winners,2024-10-01,DBP DBA
+Quarterly,Winners,2025-01-02,DBO DBE
+Quarterly,Winners,2025-04-01,DBP DBE
+Quarterly,Winners,2025-07-01,DBP DBB
+Quarterly,Winners,2025-10-01,DBP DBB
+Quarterly,Median,2008-01-02,DBC DBA
+Quarterly,Median,2008-04-01,DBA DBE
+Quarterly,Median,2008-07-01,DBC DBA
+Quarterly,Median,2008-10-01,DBC DBA
+Quarterly,Median,2009-01-02,DBC DBB
+Quarterly,Median,2009-04-01,DBO DBE
+Quarterly,Median,2009-07-01,DBB DBC
+Quarterly,Median,2009-10-01,DBA DBO
+Quarterly,Median,2010-01-04,DBE DBO
+Quarterly,Median,2010-04-01,DBB DBE
+Quarterly,Median,2010-07-01,DBC DBE
+Quarterly,Median,2010-10-01,DBC DBP
+Quarterly,Median,2011-01-03,DBC DBB
+Quarterly,Median,2011-04-01,DBC DBA
+Quarterly,Median,2011-07-01,DBC DBE
+Quarterly,Median,2011-10-03,DBC DBE
+Quarterly,Median,2012-01-03,DBC DBB
+Quarterly,Median,2012-04-02,DBB DBC
+Quarterly,Median,2012-07-02,DBB DBC
+Quarterly,Median,2012-10-01,DBC DBB
+Quarterly,Median,2013-01-02,DBB DBC
+Quarterly,Median,2013-04-01,DBC DBP
+Quarterly,Median,2013-07-01,DBE DBB
+Quarterly,Median,2013-10-01,DBE DBB
+Quarterly,Median,2014-01-02,DBB DBC
+Quarterly,Median,2014-04-01,DBO DBC
+Quarterly,Median,2014-07-01,DBE DBP
+Quarterly,Median,2014-10-01,DBO DBP
+Quarterly,Median,2015-01-02,DBB DBC
+Quarterly,Median,2015-04-01,DBC DBE
+Quarterly,Median,2015-07-01,DBA DBC
+Quarterly,Median,2015-10-01,DBB DBC
+Quarterly,Median,2016-01-04,DBB DBC
+Quarterly,Median,2016-04-01,DBA DBC
+Quarterly,Median,2016-07-01,DBC DBP
+Quarterly,Median,2016-10-03,DBE DBC
+Quarterly,Median,2017-01-03,DBB DBC
+Quarterly,Median,2017-04-03,DBA DBC
+Quarterly,Median,2017-07-03,DBP DBC
+Quarterly,Median,2017-10-02,DBO DBC
+Quarterly,Median,2018-01-02,DBC DBB
+Quarterly,Median,2018-04-02,DBC DBP
+Quarterly,Median,2018-07-02,DBC DBB
+Quarterly,Median,2018-10-01,DBC DBB
+Quarterly,Median,2019-01-02,DBB DBC
+Quarterly,Median,2019-04-01,DBB DBC
+Quarterly,Median,2019-07-01,DBC DBE
+Quarterly,Median,2019-10-01,DBC DBB
+Quarterly,Median,2020-01-02,DBC DBA
+Quarterly,Median,2020-04-01,DBB DBC
+Quarterly,Median,2020-07-01,DBO DBB
+Quarterly,Median,2020-10-01,DBP DBC
+Quarterly,Median,2021-01-04,DBE DBC
+Quarterly,Median,2021-04-01,DBC DBB
+Quarterly,Median,2021-07-01,DBC DBA
+Quarterly,Median,2021-10-01,DBC DBA
+Quarterly,Median,2022-01-03,DBA DBC
+Quarterly,Median,2022-04-01,DBC DBB
+Quarterly,Median,2022-07-01,DBC DBA
+Quarterly,Median,2022-10-03,DBP DBC
+Quarterly,Median,2023-01-03,DBC DBA
+Quarterly,Median,2023-04-03,DBA DBC
+Quarterly,Median,2023-07-03,DBP DBE
+Quarterly,Median,2023-10-02,DBC DBB
+Quarterly,Median,2024-01-02,DBA DBC
+Quarterly,Median,2024-04-01,DBE DBP
+Quarterly,Median,2024-07-01,DBO DBC
+Quarterly,Median,2024-10-01,DBB DBC
+Quarterly,Median,2025-01-02,DBA DBC
+Quarterly,Median,2025-04-01,DBC DBB
+Quarterly,Median,2025-07-01,DBA DBC
+Quarterly,Median,2025-10-01,DBC DBA
+Quarterly,Losers,2008-01-02,DBP DBB
+Quarterly,Losers,2008-04-01,DBP DBO
+Quarterly,Losers,2008-07-01,DBP DBB
+Quarterly,Losers,2008-10-01,DBE DBO
+Quarterly,Losers,2009-01-02,DBE DBO
+Quarterly,Losers,2009-04-01,DBC DBA
+Quarterly,Losers,2009-07-01,DBA DBP
+Quarterly,Losers,2009-10-01,DBC DBE
+Quarterly,Losers,2010-01-04,DBP DBA
+Quarterly,Losers,2010-04-01,DBC DBA
+Quarterly,Losers,2010-07-01,DBO DBB
+Quarterly,Losers,2010-10-01,DBO DBE
+Quarterly,Losers,2011-01-03,DBO DBE
+Quarterly,Losers,2011-04-01,DBP DBB
+Quarterly,Losers,2011-07-01,DBA DBO
+Quarterly,Losers,2011-10-03,DBO DBB
+Quarterly,Losers,2012-01-03,DBA DBP
+Quarterly,Losers,2012-04-02,DBO DBA
+Quarterly,Losers,2012-07-02,DBE DBO
+Quarterly,Losers,2012-10-01,DBO DBA
+Quarterly,Losers,2013-01-02,DBA DBP
+Quarterly,Losers,2013-04-01,DBA DBB
+Quarterly,Losers,2013-07-01,DBC DBP
+Quarterly,Losers,2013-10-01,DBC DBA
+Quarterly,Losers,2014-01-02,DBA DBP
+Quarterly,Losers,2014-04-01,DBE DBB
+Quarterly,Losers,2014-07-01,DBC DBA
+Quarterly,Losers,2014-10-01,DBE DBC
+Quarterly,Losers,2015-01-02,DBE DBO
+Quarterly,Losers,2015-04-01,DBA DBO
+Quarterly,Losers,2015-07-01,DBP DBB
+Quarterly,Losers,2015-10-01,DBE DBO
+Quarterly,Losers,2016-01-04,DBE DBO
+Quarterly,Losers,2016-04-01,DBE DBO
+Quarterly,Losers,2016-07-01,DBB DBA
+Quarterly,Losers,2016-10-03,DBO DBA
+Quarterly,Losers,2017-01-03,DBA DBP
+Quarterly,Losers,2017-04-03,DBE DBO
+Quarterly,Losers,2017-07-03,DBE DBO
+Quarterly,Losers,2017-10-02,DBP DBA
+Quarterly,Losers,2018-01-02,DBP DBA
+Quarterly,Losers,2018-04-02,DBA DBB
+Quarterly,Losers,2018-07-02,DBA DBP
+Quarterly,Losers,2018-10-01,DBP DBA
+Quarterly,Losers,2019-01-02,DBE DBO
+Quarterly,Losers,2019-04-01,DBP DBA
+Quarterly,Losers,2019-07-01,DBO DBB
+Quarterly,Losers,2019-10-01,DBE DBO
+Quarterly,Losers,2020-01-02,DBB DBP
+Quarterly,Losers,2020-04-01,DBO DBE
+Quarterly,Losers,2020-07-01,DBC DBA
+Quarterly,Losers,2020-10-01,DBE DBO
+Quarterly,Losers,2021-01-04,DBA DBP
+Quarterly,Losers,2021-04-01,DBA DBP
+Quarterly,Losers,2021-07-01,DBB DBP
+Quarterly,Losers,2021-10-01,DBB DBP
+Quarterly,Losers,2022-01-03,DBE DBO
+Quarterly,Losers,2022-04-01,DBA DBP
+Quarterly,Losers,2022-07-01,DBP DBB
+Quarterly,Losers,2022-10-03,DBE DBO
+Quarterly,Losers,2023-01-03,DBE DBO
+Quarterly,Losers,2023-04-03,DBO DBE
+Quarterly,Losers,2023-07-03,DBC DBB
+Quarterly,Losers,2023-10-02,DBA DBP
+Quarterly,Losers,2024-01-02,DBE DBO
+Quarterly,Losers,2024-04-01,DBC DBB
+Quarterly,Losers,2024-07-01,DBE DBA
+Quarterly,Losers,2024-10-01,DBE DBO
+Quarterly,Losers,2025-01-02,DBP DBB
+Quarterly,Losers,2025-04-01,DBO DBA
+Quarterly,Losers,2025-07-01,DBE DBO
+Quarterly,Losers,2025-10-01,DBE DBO
+Quarterly,EW,2008-01-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2008-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2008-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2008-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2009-01-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2009-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2009-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2009-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2010-01-04,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2010-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2010-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2010-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2011-01-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2011-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2011-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2011-10-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2012-01-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2012-04-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2012-07-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2012-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2013-01-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2013-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2013-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2013-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2014-01-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2014-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2014-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2014-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2015-01-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2015-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2015-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2015-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2016-01-04,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2016-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2016-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2016-10-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2017-01-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2017-04-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2017-07-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2017-10-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2018-01-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2018-04-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2018-07-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2018-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2019-01-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2019-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2019-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2019-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2020-01-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2020-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2020-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2020-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2021-01-04,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2021-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2021-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2021-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2022-01-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2022-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2022-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2022-10-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2023-01-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2023-04-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2023-07-03,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2023-10-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2024-01-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2024-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2024-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2024-10-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2025-01-02,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2025-04-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2025-07-01,DBA DBB DBC DBE DBO DBP
+Quarterly,EW,2025-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,Winners,2008-01-02,DBA DBO
+Monthly,Winners,2008-02-01,DBA DBB
+Monthly,Winners,2008-03-03,DBA DBO
+Monthly,Winners,2008-04-01,DBE DBO
+Monthly,Winners,2008-05-01,DBO DBE
+Monthly,Winners,2008-06-02,DBE DBO
+Monthly,Winners,2008-07-01,DBA DBO
+Monthly,Winners,2008-08-01,DBP DBB
+Monthly,Winners,2008-09-02,DBA DBO
+Monthly,Winners,2008-10-01,DBP DBC
+Monthly,Winners,2008-11-03,DBA DBP
+Monthly,Winners,2008-12-01,DBP DBA
+Monthly,Winners,2009-01-02,DBA DBP
+Monthly,Winners,2009-02-02,DBP DBO
+Monthly,Winners,2009-03-02,DBB DBP
+Monthly,Winners,2009-04-01,DBB DBO
+Monthly,Winners,2009-05-01,DBB DBA
+Monthly,Winners,2009-06-01,DBO DBE
+Monthly,Winners,2009-07-01,DBB DBE
+Monthly,Winners,2009-08-03,DBB DBP
+Monthly,Winners,2009-09-01,DBB DBA
+Monthly,Winners,2009-10-01,DBP DBB
+Monthly,Winners,2009-11-02,DBE DBO
+Monthly,Winners,2009-12-01,DBP DBB
+Monthly,Winners,2010-01-04,DBB DBE
+Monthly,Winners,2010-02-01,DBP DBA
+Monthly,Winners,2010-03-01,DBO DBE
+Monthly,Winners,2010-04-01,DBB DBO
+Monthly,Winners,2010-05-03,DBP DBE
+Monthly,Winners,2010-06-01,DBP DBA
+Monthly,Winners,2010-07-01,DBP DBA
+Monthly,Winners,2010-08-02,DBB DBA
+Monthly,Winners,2010-09-01,DBP DBA
+Monthly,Winners,2010-10-01,DBB DBC
+Monthly,Winners,2010-11-01,DBA DBP
+Monthly,Winners,2010-12-01,DBP DBE
+Monthly,Winners,2011-01-03,DBB DBA
+Monthly,Winners,2011-02-01,DBA DBE
+Monthly,Winners,2011-03-01,DBP DBE
+Monthly,Winners,2011-04-01,DBO DBE
+Monthly,Winners,2011-05-02,DBP DBE
+Monthly,Winners,2011-06-01,DBB DBA
+Monthly,Winners,2011-07-01,DBB DBA
+Monthly,Winners,2011-08-01,DBP DBB
+Monthly,Winners,2011-09-01,DBP DBA
+Monthly,Winners,2011-10-03,DBE DBO
+Monthly,Winners,2011-11-01,DBO DBE
+Monthly,Winners,2011-12-01,DBO DBE
+Monthly,Winners,2012-01-03,DBA DBO
+Monthly,Winners,2012-02-01,DBP DBB
+Monthly,Winners,2012-03-01,DBE DBO
+Monthly,Winners,2012-04-02,DBC DBE
+Monthly,Winners,2012-05-01,DBO DBB
+Monthly,Winners,2012-06-01,DBA DBP
+Monthly,Winners,2012-07-02,DBA DBC
+Monthly,Winners,2012-08-01,DBA DBC
+Monthly,Winners,2012-09-04,DBE DBO
+Monthly,Winners,2012-10-01,DBB DBP
+Monthly,Winners,2012-11-01,DBA DBE
+Monthly,Winners,2012-12-03,DBB DBE
+Monthly,Winners,2013-01-02,DBO DBB
+Monthly,Winners,2013-02-01,DBO DBE
+Monthly,Winners,2013-03-01,DBE DBC
+Monthly,Winners,2013-04-01,DBO DBE
+Monthly,Winners,2013-05-01,DBA DBC
+Monthly,Winners,2013-06-03,DBB DBC
+Monthly,Winners,2013-07-01,DBO DBE
+Monthly,Winners,2013-08-01,DBP DBE
+Monthly,Winners,2013-09-03,DBP DBE
+Monthly,Winners,2013-10-01,DBB DBA
+Monthly,Winners,2013-11-01,DBB DBE
+Monthly,Winners,2013-12-02,DBE DBA
+Monthly,Winners,2014-01-02,DBB DBO
+Monthly,Winners,2014-02-03,DBP DBA
+Monthly,Winners,2014-03-03,DBA DBP
+Monthly,Winners,2014-04-01,DBA DBC
+Monthly,Winners,2014-05-01,DBA DBC
+Monthly,Winners,2014-06-02,DBO DBB
+Monthly,Winners,2014-07-01,DBP DBO
+Monthly,Winners,2014-08-01,DBB DBA
+Monthly,Winners,2014-09-02,DBB DBP
+Monthly,Winners,2014-10-01,DBA DBO
+Monthly,Winners,2014-11-03,DBB DBA
+Monthly,Winners,2014-12-01,DBA DBP
+Monthly,Winners,2015-01-02,DBP DBA
+Monthly,Winners,2015-02-02,DBP DBB
+Monthly,Winners,2015-03-02,DBE DBO
+Monthly,Winners,2015-04-01,DBB DBP
+Monthly,Winners,2015-05-01,DBE DBO
+Monthly,Winners,2015-06-01,DBP DBA
+Monthly,Winners,2015-07-01,DBA DBC
+Monthly,Winners,2015-08-03,DBB DBP
+Monthly,Winners,2015-09-01,DBO DBP
+Monthly,Winners,2015-10-01,DBA DBP
+Monthly,Winners,2015-11-02,DBP DBO
+Monthly,Winners,2015-12-01,DBA DBC
+Monthly,Winners,2016-01-04,DBB DBA
+Monthly,Winners,2016-02-01,DBP DBB
+Monthly,Winners,2016-03-01,DBP DBB
+Monthly,Winners,2016-04-01,DBE DBO
+Monthly,Winners,2016-05-02,DBE DBO
+Monthly,Winners,2016-06-01,DBO DBE
+Monthly,Winners,2016-07-01,DBP DBB
+Monthly,Winners,2016-08-01,DBP DBB
+Monthly,Winners,2016-09-01,DBE DBO
+Monthly,Winners,2016-10-03,DBO DBE
+Monthly,Winners,2016-11-01,DBA DBB
+Monthly,Winners,2016-12-01,DBB DBO
+Monthly,Winners,2017-01-03,DBE DBO
+Monthly,Winners,2017-02-01,DBB DBP
+Monthly,Winners,2017-03-01,DBP DBB
+Monthly,Winners,2017-04-03,DBB DBP
+Monthly,Winners,2017-05-01,DBP DBA
+Monthly,Winners,2017-06-01,DBA DBP
+Monthly,Winners,2017-07-03,DBB DBA
+Monthly,Winners,2017-08-01,DBO DBE
+Monthly,Winners,2017-09-01,DBB DBP
+Monthly,Winners,2017-10-02,DBO DBE
+Monthly,Winners,2017-11-01,DBE DBO
+Monthly,Winners,2017-12-01,DBO DBE
+Monthly,Winners,2018-01-02,DBB DBO
+Monthly,Winners,2018-02-01,DBO DBE
+Monthly,Winners,2018-03-01,DBA DBB
+Monthly,Winners,2018-04-02,DBO DBE
+Monthly,Winners,2018-05-01,DBO DBE
+Monthly,Winners,2018-06-01,DBE DBC
+Monthly,Winners,2018-07-02,DBO DBE
+Monthly,Winners,2018-08-01,DBO DBC
+Monthly,Winners,2018-09-04,DBE DBO
+Monthly,Winners,2018-10-01,DBO DBE
+Monthly,Winners,2018-11-01,DBA DBP
+Monthly,Winners,2018-12-03,DBB DBP
+Monthly,Winners,2019-01-02,DBP DBA
+Monthly,Winners,2019-02-01,DBO DBE
+Monthly,Winners,2019-03-01,DBE DBO
+Monthly,Winners,2019-04-01,DBB DBO
+Monthly,Winners,2019-05-01,DBE DBO
+Monthly,Winners,2019-06-03,DBA DBP
+Monthly,Winners,2019-07-01,DBO DBP
+Monthly,Winners,2019-08-01,DBP DBO
+Monthly,Winners,2019-09-03,DBP DBC
+Monthly,Winners,2019-10-01,DBA DBB
+Monthly,Winners,2019-11-01,DBB DBP
+Monthly,Winners,2019-12-02,DBO DBE
+Monthly,Winners,2020-01-02,DBO DBE
+Monthly,Winners,2020-02-03,DBP DBA
+Monthly,Winners,2020-03-02,DBP DBA
+Monthly,Winners,2020-04-01,DBP DBA
+Monthly,Winners,2020-05-01,DBP DBB
+Monthly,Winners,2020-06-01,DBO DBE
+Monthly,Winners,2020-07-01,DBO DBE
+Monthly,Winners,2020-08-03,DBP DBB
+Monthly,Winners,2020-09-01,DBB DBE
+Monthly,Winners,2020-10-01,DBA DBB
+Monthly,Winners,2020-11-02,DBB DBP
+Monthly,Winners,2020-12-01,DBO DBE
+Monthly,Winners,2021-01-04,DBP DBO
+Monthly,Winners,2021-02-01,DBO DBE
+Monthly,Winners,2021-03-01,DBO DBE
+Monthly,Winners,2021-04-01,DBB DBO
+Monthly,Winners,2021-05-03,DBA DBB
+Monthly,Winners,2021-06-01,DBP DBO
+Monthly,Winners,2021-07-01,DBO DBE
+Monthly,Winners,2021-08-02,DBB DBE
+Monthly,Winners,2021-09-01,DBA DBB
+Monthly,Winners,2021-10-01,DBO DBE
+Monthly,Winners,2021-11-01,DBO DBE
+Monthly,Winners,2021-12-01,DBA DBP
+Monthly,Winners,2022-01-03,DBO DBE
+Monthly,Winners,2022-02-01,DBE DBO
+Monthly,Winners,2022-03-01,DBB DBP
+Monthly,Winners,2022-04-01,DBE DBO
+Monthly,Winners,2022-05-02,DBE DBC
+Monthly,Winners,2022-06-01,DBO DBE
+Monthly,Winners,2022-07-01,DBP DBE
+Monthly,Winners,2022-08-01,DBB DBA
+Monthly,Winners,2022-09-01,DBA DBB
+Monthly,Winners,2022-10-03,DBP DBA
+Monthly,Winners,2022-11-01,DBO DBE
+Monthly,Winners,2022-12-01,DBB DBP
+Monthly,Winners,2023-01-03,DBP DBA
+Monthly,Winners,2023-02-01,DBB DBP
+Monthly,Winners,2023-03-01,DBA DBO
+Monthly,Winners,2023-04-03,DBP DBA
+Monthly,Winners,2023-05-01,DBA DBP
+Monthly,Winners,2023-06-01,DBP DBA
+Monthly,Winners,2023-07-03,DBE DBO
+Monthly,Winners,2023-08-01,DBO DBE
+Monthly,Winners,2023-09-01,DBO DBE
+Monthly,Winners,2023-10-02,DBO DBB
+Monthly,Winners,2023-11-01,DBP DBA
+Monthly,Winners,2023-12-01,DBP DBB
+Monthly,Winners,2024-01-02,DBB DBP
+Monthly,Winners,2024-02-01,DBA DBO
+Monthly,Winners,2024-03-01,DBA DBO
+Monthly,Winners,2024-04-01,DBA DBP
+Monthly,Winners,2024-05-01,DBB DBP
+Monthly,Winners,2024-06-03,DBP DBB
+Monthly,Winners,2024-07-01,DBO DBE
+Monthly,Winners,2024-08-01,DBP DBA
+Monthly,Winners,2024-09-03,DBA DBB
+Monthly,Winners,2024-10-01,DBB DBP
+Monthly,Winners,2024-11-01,DBP DBO
+Monthly,Winners,2024-12-02,DBA DBE
+Monthly,Winners,2025-01-02,DBO DBE
+Monthly,Winners,2025-02-03,DBP DBA
+Monthly,Winners,2025-03-03,DBB DBP
+Monthly,Winners,2025-04-01,DBP DBE
+Monthly,Winners,2025-05-01,DBP DBA
+Monthly,Winners,2025-06-02,DBB DBO
+Monthly,Winners,2025-07-01,DBE DBO
+Monthly,Winners,2025-08-01,DBO DBE
+Monthly,Winners,2025-09-02,DBA DBP
+Monthly,Winners,2025-10-01,DBP DBB
+Monthly,Winners,2025-11-03,DBB DBP
+Monthly,Winners,2025-12-01,DBP DBC
+Monthly,Median,2008-01-02,DBE DBC
+Monthly,Median,2008-02-01,DBP DBC
+Monthly,Median,2008-03-03,DBC DBB
+Monthly,Median,2008-04-01,DBC DBB
+Monthly,Median,2008-05-01,DBC DBA
+Monthly,Median,2008-06-02,DBC DBP
+Monthly,Median,2008-07-01,DBC DBE
+Monthly,Median,2008-08-01,DBC DBA
+Monthly,Median,2008-09-02,DBB DBC
+Monthly,Median,2008-10-01,DBE DBB
+Monthly,Median,2008-11-03,DBC DBB
+Monthly,Median,2008-12-01,DBB DBC
+Monthly,Median,2009-01-02,DBC DBB
+Monthly,Median,2009-02-02,DBE DBC
+Monthly,Median,2009-03-02,DBA DBC
+Monthly,Median,2009-04-01,DBE DBC
+Monthly,Median,2009-05-01,DBC DBE
+Monthly,Median,2009-06-01,DBC DBP
+Monthly,Median,2009-07-01,DBO DBC
+Monthly,Median,2009-08-03,DBO DBC
+Monthly,Median,2009-09-01,DBP DBO
+Monthly,Median,2009-10-01,DBC DBO
+Monthly,Median,2009-11-02,DBC DBB
+Monthly,Median,2009-12-01,DBC DBA
+Monthly,Median,2010-01-04,DBC DBA
+Monthly,Median,2010-02-01,DBC DBO
+Monthly,Median,2010-03-01,DBB DBC
+Monthly,Median,2010-04-01,DBE DBP
+Monthly,Median,2010-05-03,DBO DBC
+Monthly,Median,2010-06-01,DBC DBB
+Monthly,Median,2010-07-01,DBE DBC
+Monthly,Median,2010-08-02,DBC DBO
+Monthly,Median,2010-09-01,DBB DBC
+Monthly,Median,2010-10-01,DBE DBO
+Monthly,Median,2010-11-01,DBC DBB
+Monthly,Median,2010-12-01,DBO DBC
+Monthly,Median,2011-01-03,DBC DBO
+Monthly,Median,2011-02-01,DBC DBO
+Monthly,Median,2011-03-01,DBC DBB
+Monthly,Median,2011-04-01,DBP DBC
+Monthly,Median,2011-05-02,DBO DBC
+Monthly,Median,2011-06-01,DBC DBP
+Monthly,Median,2011-07-01,DBE DBC
+Monthly,Median,2011-08-01,DBC DBE
+Monthly,Median,2011-09-01,DBC DBE
+Monthly,Median,2011-10-03,DBA DBC
+Monthly,Median,2011-11-01,DBB DBP
+Monthly,Median,2011-12-01,DBP DBC
+Monthly,Median,2012-01-03,DBE DBC
+Monthly,Median,2012-02-01,DBC DBE
+Monthly,Median,2012-03-01,DBC DBB
+Monthly,Median,2012-04-02,DBP DBO
+Monthly,Median,2012-05-01,DBE DBP
+Monthly,Median,2012-06-01,DBB DBC
+Monthly,Median,2012-07-02,DBP DBB
+Monthly,Median,2012-08-01,DBE DBO
+Monthly,Median,2012-09-04,DBP DBC
+Monthly,Median,2012-10-01,DBC DBE
+Monthly,Median,2012-11-01,DBC DBP
+Monthly,Median,2012-12-03,DBO DBC
+Monthly,Median,2013-01-02,DBE DBC
+Monthly,Median,2013-02-01,DBC DBB
+Monthly,Median,2013-03-01,DBB DBA
+Monthly,Median,2013-04-01,DBC DBP
+Monthly,Median,2013-05-01,DBB DBO
+Monthly,Median,2013-06-03,DBE DBO
+Monthly,Median,2013-07-01,DBA DBC
+Monthly,Median,2013-08-01,DBO DBC
+Monthly,Median,2013-09-03,DBC DBB
+Monthly,Median,2013-10-01,DBO DBC
+Monthly,Median,2013-11-01,DBC DBP
+Monthly,Median,2013-12-02,DBC DBO
+Monthly,Median,2014-01-02,DBE DBC
+Monthly,Median,2014-02-03,DBE DBO
+Monthly,Median,2014-03-03,DBO DBC
+Monthly,Median,2014-04-01,DBO DBE
+Monthly,Median,2014-05-01,DBE DBB
+Monthly,Median,2014-06-02,DBE DBC
+Monthly,Median,2014-07-01,DBB DBE
+Monthly,Median,2014-08-01,DBP DBC
+Monthly,Median,2014-09-02,DBC DBE
+Monthly,Median,2014-10-01,DBB DBE
+Monthly,Median,2014-11-03,DBP DBC
+Monthly,Median,2014-12-01,DBB DBC
+Monthly,Median,2015-01-02,DBB DBC
+Monthly,Median,2015-02-02,DBC DBA
+Monthly,Median,2015-03-02,DBC DBB
+Monthly,Median,2015-04-01,DBA DBC
+Monthly,Median,2015-05-01,DBB DBC
+Monthly,Median,2015-06-01,DBE DBO
+Monthly,Median,2015-07-01,DBO DBE
+Monthly,Median,2015-08-03,DBA DBC
+Monthly,Median,2015-09-01,DBE DBC
+Monthly,Median,2015-10-01,DBB DBC
+Monthly,Median,2015-11-02,DBA DBC
+Monthly,Median,2015-12-01,DBP DBB
+Monthly,Median,2016-01-04,DBP DBC
+Monthly,Median,2016-02-01,DBA DBC
+Monthly,Median,2016-03-01,DBA DBC
+Monthly,Median,2016-04-01,DBC DBA
+Monthly,Median,2016-05-02,DBC DBP
+Monthly,Median,2016-06-01,DBA DBC
+Monthly,Median,2016-07-01,DBC DBA
+Monthly,Median,2016-08-01,DBA DBC
+Monthly,Median,2016-09-01,DBC DBB
+Monthly,Median,2016-10-03,DBC DBB
+Monthly,Median,2016-11-01,DBC DBE
+Monthly,Median,2016-12-01,DBE DBC
+Monthly,Median,2017-01-03,DBC DBA
+Monthly,Median,2017-02-01,DBA DBC
+Monthly,Median,2017-03-01,DBC DBO
+Monthly,Median,2017-04-03,DBA DBC
+Monthly,Median,2017-05-01,DBC DBB
+Monthly,Median,2017-06-01,DBB DBC
+Monthly,Median,2017-07-03,DBC DBO
+Monthly,Median,2017-08-01,DBC DBB
+Monthly,Median,2017-09-01,DBC DBE
+Monthly,Median,2017-10-02,DBC DBA
+Monthly,Median,2017-11-01,DBB DBC
+Monthly,Median,2017-12-01,DBC DBP
+Monthly,Median,2018-01-02,DBE DBC
+Monthly,Median,2018-02-01,DBP DBC
+Monthly,Median,2018-03-01,DBP DBC
+Monthly,Median,2018-04-02,DBC DBP
+Monthly,Median,2018-05-01,DBC DBA
+Monthly,Median,2018-06-01,DBO DBB
+Monthly,Median,2018-07-02,DBC DBP
+Monthly,Median,2018-08-01,DBP DBA
+Monthly,Median,2018-09-04,DBC DBA
+Monthly,Median,2018-10-01,DBC DBB
+Monthly,Median,2018-11-01,DBB DBC
+Monthly,Median,2018-12-03,DBA DBC
+Monthly,Median,2019-01-02,DBC DBB
+Monthly,Median,2019-02-01,DBC DBB
+Monthly,Median,2019-03-01,DBC DBB
+Monthly,Median,2019-04-01,DBE DBA
+Monthly,Median,2019-05-01,DBC DBP
+Monthly,Median,2019-06-03,DBC DBB
+Monthly,Median,2019-07-01,DBE DBC
+Monthly,Median,2019-08-01,DBE DBC
+Monthly,Median,2019-09-03,DBB DBA
+Monthly,Median,2019-10-01,DBE DBC
+Monthly,Median,2019-11-01,DBC DBE
+Monthly,Median,2019-12-02,DBA DBC
+Monthly,Median,2020-01-02,DBC DBA
+Monthly,Median,2020-02-03,DBB DBC
+Monthly,Median,2020-03-02,DBB DBC
+Monthly,Median,2020-04-01,DBB DBC
+Monthly,Median,2020-05-01,DBA DBC
+Monthly,Median,2020-06-01,DBC DBP
+Monthly,Median,2020-07-01,DBB DBC
+Monthly,Median,2020-08-03,DBC DBA
+Monthly,Median,2020-09-01,DBO DBC
+Monthly,Median,2020-10-01,DBC DBE
+Monthly,Median,2020-11-02,DBA DBC
+Monthly,Median,2020-12-01,DBB DBC
+Monthly,Median,2021-01-04,DBC DBE
+Monthly,Median,2021-02-01,DBC DBA
+Monthly,Median,2021-03-01,DBB DBC
+Monthly,Median,2021-04-01,DBC DBE
+Monthly,Median,2021-05-03,DBC DBO
+Monthly,Median,2021-06-01,DBE DBB
+Monthly,Median,2021-07-01,DBC DBA
+Monthly,Median,2021-08-02,DBO DBC
+Monthly,Median,2021-09-01,DBP DBC
+Monthly,Median,2021-10-01,DBC DBA
+Monthly,Median,2021-11-01,DBC DBB
+Monthly,Median,2021-12-01,DBB DBC
+Monthly,Median,2022-01-03,DBC DBB
+Monthly,Median,2022-02-01,DBC DBB
+Monthly,Median,2022-03-01,DBC DBE
+Monthly,Median,2022-04-01,DBC DBB
+Monthly,Median,2022-05-02,DBO DBA
+Monthly,Median,2022-06-01,DBC DBA
+Monthly,Median,2022-07-01,DBO DBA
+Monthly,Median,2022-08-01,DBO DBC
+Monthly,Median,2022-09-01,DBC DBE
+Monthly,Median,2022-10-03,DBC DBB
+Monthly,Median,2022-11-01,DBC DBA
+Monthly,Median,2022-12-01,DBC DBA
+Monthly,Median,2023-01-03,DBB DBC
+Monthly,Median,2023-02-01,DBC DBA
+Monthly,Median,2023-03-01,DBE DBC
+Monthly,Median,2023-04-03,DBC DBB
+Monthly,Median,2023-05-01,DBO DBC
+Monthly,Median,2023-06-01,DBC DBE
+Monthly,Median,2023-07-03,DBA DBC
+Monthly,Median,2023-08-01,DBC DBB
+Monthly,Median,2023-09-01,DBC DBA
+Monthly,Median,2023-10-02,DBE DBC
+Monthly,Median,2023-11-01,DBC DBE
+Monthly,Median,2023-12-01,DBA DBC
+Monthly,Median,2024-01-02,DBA DBC
+Monthly,Median,2024-02-01,DBE DBC
+Monthly,Median,2024-03-01,DBP DBE
+Monthly,Median,2024-04-01,DBO DBC
+Monthly,Median,2024-05-01,DBC DBO
+Monthly,Median,2024-06-03,DBA DBC
+Monthly,Median,2024-07-01,DBC DBP
+Monthly,Median,2024-08-01,DBO DBE
+Monthly,Median,2024-09-03,DBP DBC
+Monthly,Median,2024-10-01,DBA DBC
+Monthly,Median,2024-11-01,DBE DBC
+Monthly,Median,2024-12-02,DBO DBB
+Monthly,Median,2025-01-02,DBA DBC
+Monthly,Median,2025-02-03,DBE DBO
+Monthly,Median,2025-03-03,DBC DBE
+Monthly,Median,2025-04-01,DBC DBO
+Monthly,Median,2025-05-01,DBB DBC
+Monthly,Median,2025-06-02,DBE DBC
+Monthly,Median,2025-07-01,DBB DBC
+Monthly,Median,2025-08-01,DBC DBP
+Monthly,Median,2025-09-02,DBB DBC
+Monthly,Median,2025-10-01,DBC DBE
+Monthly,Median,2025-11-03,DBC DBE
+Monthly,Median,2025-12-01,DBA DBB
+Monthly,Losers,2008-01-02,DBP DBB
+Monthly,Losers,2008-02-01,DBE DBO
+Monthly,Losers,2008-03-03,DBE DBP
+Monthly,Losers,2008-04-01,DBP DBA
+Monthly,Losers,2008-05-01,DBB DBP
+Monthly,Losers,2008-06-02,DBA DBB
+Monthly,Losers,2008-07-01,DBB DBP
+Monthly,Losers,2008-08-01,DBO DBE
+Monthly,Losers,2008-09-02,DBE DBP
+Monthly,Losers,2008-10-01,DBO DBA
+Monthly,Losers,2008-11-03,DBO DBE
+Monthly,Losers,2008-12-01,DBE DBO
+Monthly,Losers,2009-01-02,DBE DBO
+Monthly,Losers,2009-02-02,DBA DBB
+Monthly,Losers,2009-03-02,DBO DBE
+Monthly,Losers,2009-04-01,DBA DBP
+Monthly,Losers,2009-05-01,DBO DBP
+Monthly,Losers,2009-06-01,DBA DBB
+Monthly,Losers,2009-07-01,DBP DBA
+Monthly,Losers,2009-08-03,DBE DBA
+Monthly,Losers,2009-09-01,DBE DBC
+Monthly,Losers,2009-10-01,DBE DBA
+Monthly,Losers,2009-11-02,DBP DBA
+Monthly,Losers,2009-12-01,DBO DBE
+Monthly,Losers,2010-01-04,DBO DBP
+Monthly,Losers,2010-02-01,DBE DBB
+Monthly,Losers,2010-03-01,DBP DBA
+Monthly,Losers,2010-04-01,DBC DBA
+Monthly,Losers,2010-05-03,DBA DBB
+Monthly,Losers,2010-06-01,DBE DBO
+Monthly,Losers,2010-07-01,DBO DBB
+Monthly,Losers,2010-08-02,DBE DBP
+Monthly,Losers,2010-09-01,DBO DBE
+Monthly,Losers,2010-10-01,DBP DBA
+Monthly,Losers,2010-11-01,DBE DBO
+Monthly,Losers,2010-12-01,DBA DBB
+Monthly,Losers,2011-01-03,DBE DBP
+Monthly,Losers,2011-02-01,DBB DBP
+Monthly,Losers,2011-03-01,DBO DBA
+Monthly,Losers,2011-04-01,DBA DBB
+Monthly,Losers,2011-05-02,DBA DBB
+Monthly,Losers,2011-06-01,DBE DBO
+Monthly,Losers,2011-07-01,DBP DBO
+Monthly,Losers,2011-08-01,DBA DBO
+Monthly,Losers,2011-09-01,DBB DBO
+Monthly,Losers,2011-10-03,DBP DBB
+Monthly,Losers,2011-11-01,DBC DBA
+Monthly,Losers,2011-12-01,DBB DBA
+Monthly,Losers,2012-01-03,DBB DBP
+Monthly,Losers,2012-02-01,DBO DBA
+Monthly,Losers,2012-03-01,DBA DBP
+Monthly,Losers,2012-04-02,DBA DBB
+Monthly,Losers,2012-05-01,DBC DBA
+Monthly,Losers,2012-06-01,DBE DBO
+Monthly,Losers,2012-07-02,DBO DBE
+Monthly,Losers,2012-08-01,DBP DBB
+Monthly,Losers,2012-09-04,DBA DBB
+Monthly,Losers,2012-10-01,DBA DBO
+Monthly,Losers,2012-11-01,DBO DBB
+Monthly,Losers,2012-12-03,DBP DBA
+Monthly,Losers,2013-01-02,DBA DBP
+Monthly,Losers,2013-02-01,DBP DBA
+Monthly,Losers,2013-03-01,DBP DBO
+Monthly,Losers,2013-04-01,DBA DBB
+Monthly,Losers,2013-05-01,DBE DBP
+Monthly,Losers,2013-06-03,DBA DBP
+Monthly,Losers,2013-07-01,DBB DBP
+Monthly,Losers,2013-08-01,DBB DBA
+Monthly,Losers,2013-09-03,DBA DBO
+Monthly,Losers,2013-10-01,DBE DBP
+Monthly,Losers,2013-11-01,DBA DBO
+Monthly,Losers,2013-12-02,DBB DBP
+Monthly,Losers,2014-01-02,DBA DBP
+Monthly,Losers,2014-02-03,DBC DBB
+Monthly,Losers,2014-03-03,DBE DBB
+Monthly,Losers,2014-04-01,DBB DBP
+Monthly,Losers,2014-05-01,DBP DBO
+Monthly,Losers,2014-06-02,DBP DBA
+Monthly,Losers,2014-07-01,DBC DBA
+Monthly,Losers,2014-08-01,DBE DBO
+Monthly,Losers,2014-09-02,DBA DBO
+Monthly,Losers,2014-10-01,DBC DBP
+Monthly,Losers,2014-11-03,DBE DBO
+Monthly,Losers,2014-12-01,DBE DBO
+Monthly,Losers,2015-01-02,DBE DBO
+Monthly,Losers,2015-02-02,DBE DBO
+Monthly,Losers,2015-03-02,DBA DBP
+Monthly,Losers,2015-04-01,DBO DBE
+Monthly,Losers,2015-05-01,DBA DBP
+Monthly,Losers,2015-06-01,DBC DBB
+Monthly,Losers,2015-07-01,DBP DBB
+Monthly,Losers,2015-08-03,DBE DBO
+Monthly,Losers,2015-09-01,DBB DBA
+Monthly,Losers,2015-10-01,DBE DBO
+Monthly,Losers,2015-11-02,DBE DBB
+Monthly,Losers,2015-12-01,DBE DBO
+Monthly,Losers,2016-01-04,DBE DBO
+Monthly,Losers,2016-02-01,DBE DBO
+Monthly,Losers,2016-03-01,DBE DBO
+Monthly,Losers,2016-04-01,DBB DBP
+Monthly,Losers,2016-05-02,DBB DBA
+Monthly,Losers,2016-06-01,DBB DBP
+Monthly,Losers,2016-07-01,DBE DBO
+Monthly,Losers,2016-08-01,DBE DBO
+Monthly,Losers,2016-09-01,DBA DBP
+Monthly,Losers,2016-10-03,DBP DBA
+Monthly,Losers,2016-11-01,DBO DBP
+Monthly,Losers,2016-12-01,DBA DBP
+Monthly,Losers,2017-01-03,DBP DBB
+Monthly,Losers,2017-02-01,DBO DBE
+Monthly,Losers,2017-03-01,DBE DBA
+Monthly,Losers,2017-04-03,DBE DBO
+Monthly,Losers,2017-05-01,DBO DBE
+Monthly,Losers,2017-06-01,DBE DBO
+Monthly,Losers,2017-07-03,DBE DBP
+Monthly,Losers,2017-08-01,DBP DBA
+Monthly,Losers,2017-09-01,DBO DBA
+Monthly,Losers,2017-10-02,DBB DBP
+Monthly,Losers,2017-11-01,DBA DBP
+Monthly,Losers,2017-12-01,DBA DBB
+Monthly,Losers,2018-01-02,DBP DBA
+Monthly,Losers,2018-02-01,DBB DBA
+Monthly,Losers,2018-03-01,DBO DBE
+Monthly,Losers,2018-04-02,DBA DBB
+Monthly,Losers,2018-05-01,DBB DBP
+Monthly,Losers,2018-06-01,DBA DBP
+Monthly,Losers,2018-07-02,DBA DBB
+Monthly,Losers,2018-08-01,DBE DBB
+Monthly,Losers,2018-09-04,DBP DBB
+Monthly,Losers,2018-10-01,DBP DBA
+Monthly,Losers,2018-11-01,DBE DBO
+Monthly,Losers,2018-12-03,DBE DBO
+Monthly,Losers,2019-01-02,DBE DBO
+Monthly,Losers,2019-02-01,DBP DBA
+Monthly,Losers,2019-03-01,DBP DBA
+Monthly,Losers,2019-04-01,DBC DBP
+Monthly,Losers,2019-05-01,DBA DBB
+Monthly,Losers,2019-06-03,DBE DBO
+Monthly,Losers,2019-07-01,DBB DBA
+Monthly,Losers,2019-08-01,DBB DBA
+Monthly,Losers,2019-09-03,DBO DBE
+Monthly,Losers,2019-10-01,DBO DBP
+Monthly,Losers,2019-11-01,DBO DBA
+Monthly,Losers,2019-12-02,DBB DBP
+Monthly,Losers,2020-01-02,DBP DBB
+Monthly,Losers,2020-02-03,DBE DBO
+Monthly,Losers,2020-03-02,DBE DBO
+Monthly,Losers,2020-04-01,DBO DBE
+Monthly,Losers,2020-05-01,DBE DBO
+Monthly,Losers,2020-06-01,DBB DBA
+Monthly,Losers,2020-07-01,DBP DBA
+Monthly,Losers,2020-08-03,DBO DBE
+Monthly,Losers,2020-09-01,DBA DBP
+Monthly,Losers,2020-10-01,DBO DBP
+Monthly,Losers,2020-11-02,DBE DBO
+Monthly,Losers,2020-12-01,DBA DBP
+Monthly,Losers,2021-01-04,DBA DBB
+Monthly,Losers,2021-02-01,DBB DBP
+Monthly,Losers,2021-03-01,DBA DBP
+Monthly,Losers,2021-04-01,DBA DBP
+Monthly,Losers,2021-05-03,DBE DBP
+Monthly,Losers,2021-06-01,DBC DBA
+Monthly,Losers,2021-07-01,DBB DBP
+Monthly,Losers,2021-08-02,DBP DBA
+Monthly,Losers,2021-09-01,DBE DBO
+Monthly,Losers,2021-10-01,DBB DBP
+Monthly,Losers,2021-11-01,DBP DBA
+Monthly,Losers,2021-12-01,DBE DBO
+Monthly,Losers,2022-01-03,DBP DBA
+Monthly,Losers,2022-02-01,DBA DBP
+Monthly,Losers,2022-03-01,DBO DBA
+Monthly,Losers,2022-04-01,DBA DBP
+Monthly,Losers,2022-05-02,DBP DBB
+Monthly,Losers,2022-06-01,DBB DBP
+Monthly,Losers,2022-07-01,DBC DBB
+Monthly,Losers,2022-08-01,DBP DBE
+Monthly,Losers,2022-09-01,DBP DBO
+Monthly,Losers,2022-10-03,DBE DBO
+Monthly,Losers,2022-11-01,DBP DBB
+Monthly,Losers,2022-12-01,DBE DBO
+Monthly,Losers,2023-01-03,DBO DBE
+Monthly,Losers,2023-02-01,DBO DBE
+Monthly,Losers,2023-03-01,DBP DBB
+Monthly,Losers,2023-04-03,DBO DBE
+Monthly,Losers,2023-05-01,DBE DBB
+Monthly,Losers,2023-06-01,DBB DBO
+Monthly,Losers,2023-07-03,DBB DBP
+Monthly,Losers,2023-08-01,DBA DBP
+Monthly,Losers,2023-09-01,DBP DBB
+Monthly,Losers,2023-10-02,DBA DBP
+Monthly,Losers,2023-11-01,DBB DBO
+Monthly,Losers,2023-12-01,DBE DBO
+Monthly,Losers,2024-01-02,DBE DBO
+Monthly,Losers,2024-02-01,DBP DBB
+Monthly,Losers,2024-03-01,DBC DBB
+Monthly,Losers,2024-04-01,DBE DBB
+Monthly,Losers,2024-05-01,DBE DBA
+Monthly,Losers,2024-06-03,DBO DBE
+Monthly,Losers,2024-07-01,DBB DBA
+Monthly,Losers,2024-08-01,DBC DBB
+Monthly,Losers,2024-09-03,DBE DBO
+Monthly,Losers,2024-10-01,DBE DBO
+Monthly,Losers,2024-11-01,DBB DBA
+Monthly,Losers,2024-12-02,DBC DBP
+Monthly,Losers,2025-01-02,DBP DBB
+Monthly,Losers,2025-02-03,DBC DBB
+Monthly,Losers,2025-03-03,DBO DBA
+Monthly,Losers,2025-04-01,DBB DBA
+Monthly,Losers,2025-05-01,DBE DBO
+Monthly,Losers,2025-06-02,DBP DBA
+Monthly,Losers,2025-07-01,DBP DBA
+Monthly,Losers,2025-08-01,DBB DBA
+Monthly,Losers,2025-09-02,DBE DBO
+Monthly,Losers,2025-10-01,DBO DBA
+Monthly,Losers,2025-11-03,DBA DBO
+Monthly,Losers,2025-12-01,DBE DBO
+Monthly,EW,2008-01-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-03-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-06-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-09-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-11-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2008-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-01-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-02-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-03-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-08-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-09-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-11-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2009-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-01-04,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-05-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-08-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-09-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2010-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-01-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-05-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-09-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-10-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2011-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-01-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-04-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-07-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-09-04,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2012-12-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-01-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-06-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-09-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2013-12-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-01-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-02-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-03-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-06-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-09-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-11-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2014-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-01-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-02-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-03-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-08-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-09-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-11-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2015-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-01-04,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-05-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-09-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-10-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2016-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-01-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-04-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-07-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-09-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-10-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2017-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-01-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-04-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-07-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-09-04,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2018-12-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-01-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-06-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-09-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2019-12-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-01-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-02-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-03-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-08-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-09-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-11-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2020-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-01-04,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-05-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-08-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-09-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2021-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-01-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-05-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-09-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-10-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2022-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-01-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-04-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-06-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-07-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-09-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-10-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2023-12-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-01-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-02-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-03-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-06-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-09-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-11-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2024-12-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-01-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-02-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-03-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-04-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-05-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-06-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-07-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-08-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-09-02,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-10-01,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-11-03,DBA DBB DBC DBE DBO DBP
+Monthly,EW,2025-12-01,DBA DBB DBC DBE DBO DBP
+Weekly,Winners,2008-01-02,DBP DBO
+Weekly,Winners,2008-01-07,DBA DBC
+Weekly,Winners,2008-01-14,DBA DBP
+Weekly,Winners,2008-01-22,DBA DBB
+Weekly,Winners,2008-01-28,DBP DBC
+Weekly,Winners,2008-02-04,DBB DBA
+Weekly,Winners,2008-02-11,DBA DBC
+Weekly,Winners,2008-02-19,DBO DBE
+Weekly,Winners,2008-02-25,DBB DBP
+Weekly,Winners,2008-03-03,DBB DBP
+Weekly,Winners,2008-03-10,DBO DBC
+Weekly,Winners,2008-03-17,DBC DBP
+Weekly,Winners,2008-03-24,DBO DBE
+Weekly,Winners,2008-03-31,DBB DBE
+Weekly,Winners,2008-04-07,DBA DBB
+Weekly,Winners,2008-04-14,DBE DBO
+Weekly,Winners,2008-04-21,DBO DBE
+Weekly,Winners,2008-04-28,DBE DBO
+Weekly,Winners,2008-05-05,DBA DBO
+Weekly,Winners,2008-05-12,DBE DBO
+Weekly,Winners,2008-05-19,DBB DBP
+Weekly,Winners,2008-05-27,DBE DBO
+Weekly,Winners,2008-06-02,DBA DBE
+Weekly,Winners,2008-06-09,DBO DBA
+Weekly,Winners,2008-06-16,DBA DBC
+Weekly,Winners,2008-06-23,DBB DBP
+Weekly,Winners,2008-06-30,DBO DBE
+Weekly,Winners,2008-07-07,DBO DBE
+Weekly,Winners,2008-07-14,DBB DBP
+Weekly,Winners,2008-07-21,DBP DBB
+Weekly,Winners,2008-07-28,DBB DBP
+Weekly,Winners,2008-08-04,DBE DBO
+Weekly,Winners,2008-08-11,DBB DBC
+Weekly,Winners,2008-08-18,DBA DBB
+Weekly,Winners,2008-08-25,DBA DBP
+Weekly,Winners,2008-09-02,DBP DBO
+Weekly,Winners,2008-09-08,DBP DBB
+Weekly,Winners,2008-09-15,DBB DBA
+Weekly,Winners,2008-09-22,DBP DBO
+Weekly,Winners,2008-09-29,DBE DBC
+Weekly,Winners,2008-10-06,DBP DBB
+Weekly,Winners,2008-10-13,DBP DBC
+Weekly,Winners,2008-10-20,DBA DBB
+Weekly,Winners,2008-10-27,DBA DBP
+Weekly,Winners,2008-11-03,DBB DBO
+Weekly,Winners,2008-11-10,DBP DBA
+Weekly,Winners,2008-11-17,DBB DBP
+Weekly,Winners,2008-11-24,DBP DBA
+Weekly,Winners,2008-12-01,DBB DBA
+Weekly,Winners,2008-12-08,DBP DBA
+Weekly,Winners,2008-12-15,DBC DBO
+Weekly,Winners,2008-12-22,DBP DBA
+Weekly,Winners,2008-12-29,DBA DBP
+Weekly,Winners,2009-01-05,DBO DBE
+Weekly,Winners,2009-01-12,DBB DBA
+Weekly,Winners,2009-01-20,DBP DBE
+Weekly,Winners,2009-01-26,DBP DBC
+Weekly,Winners,2009-02-02,DBP DBE
+Weekly,Winners,2009-02-09,DBB DBA
+Weekly,Winners,2009-02-17,DBP DBA
+Weekly,Winners,2009-02-23,DBP DBA
+Weekly,Winners,2009-03-02,DBO DBE
+Weekly,Winners,2009-03-09,DBB DBO
+Weekly,Winners,2009-03-16,DBA DBC
+Weekly,Winners,2009-03-23,DBE DBO
+Weekly,Winners,2009-03-30,DBB DBE
+Weekly,Winners,2009-04-06,DBB DBA
+Weekly,Winners,2009-04-13,DBB DBO
+Weekly,Winners,2009-04-20,DBB DBP
+Weekly,Winners,2009-04-27,DBP DBA
+Weekly,Winners,2009-05-04,DBA DBB
+Weekly,Winners,2009-05-11,DBE DBO
+Weekly,Winners,2009-05-18,DBP DBA
+Weekly,Winners,2009-05-26,DBO DBA
+Weekly,Winners,2009-06-01,DBO DBE
+Weekly,Winners,2009-06-08,DBB DBE
+Weekly,Winners,2009-06-15,DBB DBE
+Weekly,Winners,2009-06-22,DBP DBO
+Weekly,Winners,2009-06-29,DBB DBP
+Weekly,Winners,2009-07-06,DBB DBP
+Weekly,Winners,2009-07-13,DBP DBB
+Weekly,Winners,2009-07-20,DBB DBE
+Weekly,Winners,2009-07-27,DBE DBO
+Weekly,Winners,2009-08-03,DBA DBB
+Weekly,Winners,2009-08-10,DBB DBO
+Weekly,Winners,2009-08-17,DBA DBP
+Weekly,Winners,2009-08-24,DBO DBE
+Weekly,Winners,2009-08-31,DBA DBP
+Weekly,Winners,2009-09-08,DBP DBB
+Weekly,Winners,2009-09-14,DBP DBO
+Weekly,Winners,2009-09-21,DBE DBO
+Weekly,Winners,2009-09-28,DBA DBP
+Weekly,Winners,2009-10-05,DBE DBO
+Weekly,Winners,2009-10-12,DBB DBP
+Weekly,Winners,2009-10-19,DBE DBO
+Weekly,Winners,2009-10-26,DBB DBC
+Weekly,Winners,2009-11-02,DBP DBA
+Weekly,Winners,2009-11-09,DBP DBO
+Weekly,Winners,2009-11-16,DBP DBC
+Weekly,Winners,2009-11-23,DBB DBP
+Weekly,Winners,2009-11-30,DBA DBP
+Weekly,Winners,2009-12-07,DBB DBO
+Weekly,Winners,2009-12-14,DBA DBB
+Weekly,Winners,2009-12-21,DBE DBO
+Weekly,Winners,2009-12-28,DBB DBO
+Weekly,Winners,2010-01-04,DBE DBO
+Weekly,Winners,2010-01-11,DBP DBO
+Weekly,Winners,2010-01-19,DBP DBB
+Weekly,Winners,2010-01-25,DBA DBB
+Weekly,Winners,2010-02-01,DBO DBP
+Weekly,Winners,2010-02-08,DBE DBC
+Weekly,Winners,2010-02-16,DBB DBO
+Weekly,Winners,2010-02-22,DBB DBO
+Weekly,Winners,2010-03-01,DBP DBO
+Weekly,Winners,2010-03-08,DBB DBO
+Weekly,Winners,2010-03-15,DBB DBO
+Weekly,Winners,2010-03-22,DBA DBP
+Weekly,Winners,2010-03-29,DBP DBE
+Weekly,Winners,2010-04-05,DBB DBO
+Weekly,Winners,2010-04-12,DBP DBC
+Weekly,Winners,2010-04-19,DBA DBC
+Weekly,Winners,2010-04-26,DBP DBE
+Weekly,Winners,2010-05-03,DBP DBO
+Weekly,Winners,2010-05-10,DBP DBA
+Weekly,Winners,2010-05-17,DBP DBC
+Weekly,Winners,2010-05-24,DBA DBB
+Weekly,Winners,2010-06-01,DBO DBE
+Weekly,Winners,2010-06-07,DBP DBE
+Weekly,Winners,2010-06-14,DBB DBO
+Weekly,Winners,2010-06-21,DBE DBP
+Weekly,Winners,2010-06-28,DBB DBA
+Weekly,Winners,2010-07-06,DBA DBP
+Weekly,Winners,2010-07-12,DBO DBE
+Weekly,Winners,2010-07-19,DBA DBC
+Weekly,Winners,2010-07-26,DBB DBO
+Weekly,Winners,2010-08-02,DBB DBA
+Weekly,Winners,2010-08-09,DBB DBO
+Weekly,Winners,2010-08-16,DBA DBP
+Weekly,Winners,2010-08-23,DBA DBP
+Weekly,Winners,2010-08-30,DBO DBE
+Weekly,Winners,2010-09-07,DBB DBA
+Weekly,Winners,2010-09-13,DBE DBC
+Weekly,Winners,2010-09-20,DBB DBA
+Weekly,Winners,2010-09-27,DBB DBP
+Weekly,Winners,2010-10-04,DBE DBO
+Weekly,Winners,2010-10-11,DBA DBC
+Weekly,Winners,2010-10-18,DBP DBB
+Weekly,Winners,2010-10-25,DBA DBB
+Weekly,Winners,2010-11-01,DBP DBA
+Weekly,Winners,2010-11-08,DBO DBE
+Weekly,Winners,2010-11-15,DBP DBE
+Weekly,Winners,2010-11-22,DBA DBP
+Weekly,Winners,2010-11-29,DBC DBO
+Weekly,Winners,2010-12-06,DBE DBO
+Weekly,Winners,2010-12-13,DBB DBC
+Weekly,Winners,2010-12-20,DBA DBO
+Weekly,Winners,2010-12-27,DBO DBA
+Weekly,Winners,2011-01-03,DBB DBP
+Weekly,Winners,2011-01-10,DBE DBB
+Weekly,Winners,2011-01-18,DBE DBO
+Weekly,Winners,2011-01-24,DBA DBC
+Weekly,Winners,2011-01-31,DBA DBB
+Weekly,Winners,2011-02-07,DBB DBC
+Weekly,Winners,2011-02-14,DBA DBP
+Weekly,Winners,2011-02-22,DBP DBB
+Weekly,Winners,2011-02-28,DBE DBO
+Weekly,Winners,2011-03-07,DBO DBE
+Weekly,Winners,2011-03-14,DBP DBE
+Weekly,Winners,2011-03-21,DBB DBE
+Weekly,Winners,2011-03-28,DBO DBB
+Weekly,Winners,2011-04-04,DBO DBE
+Weekly,Winners,2011-04-11,DBB DBO
+Weekly,Winners,2011-04-18,DBP DBA
+Weekly,Winners,2011-04-25,DBP DBO
+Weekly,Winners,2011-05-02,DBP DBE
+Weekly,Winners,2011-05-09,DBA DBB
+Weekly,Winners,2011-05-16,DBE DBC
+Weekly,Winners,2011-05-23,DBA DBC
+Weekly,Winners,2011-05-31,DBB DBP
+Weekly,Winners,2011-06-06,DBE DBC
+Weekly,Winners,2011-06-13,DBE DBC
+Weekly,Winners,2011-06-20,DBP DBB
+Weekly,Winners,2011-06-27,DBB DBO
+Weekly,Winners,2011-07-05,DBE DBB
+Weekly,Winners,2011-07-11,DBP DBE
+Weekly,Winners,2011-07-18,DBP DBC
+Weekly,Winners,2011-07-25,DBB DBO
+Weekly,Winners,2011-08-01,DBB DBP
+Weekly,Winners,2011-08-08,DBP DBA
+Weekly,Winners,2011-08-15,DBP DBA
+Weekly,Winners,2011-08-22,DBP DBA
+Weekly,Winners,2011-08-29,DBO DBA
+Weekly,Winners,2011-09-06,DBP DBE
+Weekly,Winners,2011-09-12,DBO DBE
+Weekly,Winners,2011-09-19,DBO DBE
+Weekly,Winners,2011-09-26,DBA DBE
+Weekly,Winners,2011-10-03,DBA DBP
+Weekly,Winners,2011-10-10,DBO DBB
+Weekly,Winners,2011-10-17,DBE DBC
+Weekly,Winners,2011-10-24,DBO DBA
+Weekly,Winners,2011-10-31,DBB DBP
+Weekly,Winners,2011-11-07,DBO DBE
+Weekly,Winners,2011-11-14,DBO DBP
+Weekly,Winners,2011-11-21,DBO DBB
+Weekly,Winners,2011-11-28,DBE DBO
+Weekly,Winners,2011-12-05,DBB DBO
+Weekly,Winners,2011-12-12,DBO DBE
+Weekly,Winners,2011-12-19,DBA DBC
+Weekly,Winners,2011-12-27,DBO DBA
+Weekly,Winners,2012-01-03,DBA DBE
+Weekly,Winners,2012-01-09,DBE DBO
+Weekly,Winners,2012-01-17,DBB DBP
+Weekly,Winners,2012-01-23,DBB DBP
+Weekly,Winners,2012-01-30,DBB DBP
+Weekly,Winners,2012-02-06,DBE DBC
+Weekly,Winners,2012-02-13,DBE DBO
+Weekly,Winners,2012-02-21,DBO DBE
+Weekly,Winners,2012-02-27,DBB DBO
+Weekly,Winners,2012-03-05,DBB DBA
+Weekly,Winners,2012-03-12,DBE DBO
+Weekly,Winners,2012-03-19,DBC DBA
+Weekly,Winners,2012-03-26,DBP DBO
+Weekly,Winners,2012-04-02,DBP DBB
+Weekly,Winners,2012-04-09,DBE DBO
+Weekly,Winners,2012-04-16,DBP DBO
+Weekly,Winners,2012-04-23,DBB DBO
+Weekly,Winners,2012-04-30,DBB DBC
+Weekly,Winners,2012-05-07,DBA DBP
+Weekly,Winners,2012-05-14,DBE DBA
+Weekly,Winners,2012-05-21,DBA DBP
+Weekly,Winners,2012-05-29,DBB DBE
+Weekly,Winners,2012-06-04,DBP DBA
+Weekly,Winners,2012-06-11,DBA DBO
+Weekly,Winners,2012-06-18,DBP DBB
+Weekly,Winners,2012-06-25,DBA DBC
+Weekly,Winners,2012-07-02,DBA DBE
+Weekly,Winners,2012-07-09,DBA DBC
+Weekly,Winners,2012-07-16,DBE DBO
+Weekly,Winners,2012-07-23,DBE DBC
+Weekly,Winners,2012-07-30,DBP DBB
+Weekly,Winners,2012-08-06,DBE DBO
+Weekly,Winners,2012-08-13,DBE DBO
+Weekly,Winners,2012-08-20,DBO DBE
+Weekly,Winners,2012-08-27,DBP DBB
+Weekly,Winners,2012-09-04,DBA DBP
+Weekly,Winners,2012-09-10,DBB DBP
+Weekly,Winners,2012-09-17,DBB DBC
+Weekly,Winners,2012-09-24,DBP DBB
+Weekly,Winners,2012-10-01,DBE DBC
+Weekly,Winners,2012-10-08,DBP DBE
+Weekly,Winners,2012-10-15,DBO DBE
+Weekly,Winners,2012-10-22,DBA DBB
+Weekly,Winners,2012-10-31,DBP DBC
+Weekly,Winners,2012-11-05,DBA DBB
+Weekly,Winners,2012-11-12,DBP DBE
+Weekly,Winners,2012-11-19,DBE DBB
+Weekly,Winners,2012-11-26,DBP DBE
+Weekly,Winners,2012-12-03,DBB DBA
+Weekly,Winners,2012-12-10,DBA DBB
+Weekly,Winners,2012-12-17,DBB DBO
+Weekly,Winners,2012-12-24,DBO DBE
+Weekly,Winners,2012-12-31,DBO DBE
+Weekly,Winners,2013-01-07,DBO DBB
+Weekly,Winners,2013-01-14,DBO DBA
+Weekly,Winners,2013-01-22,DBO DBE
+Weekly,Winners,2013-01-28,DBE DBO
+Weekly,Winners,2013-02-04,DBB DBE
+Weekly,Winners,2013-02-11,DBE DBB
+Weekly,Winners,2013-02-19,DBB DBO
+Weekly,Winners,2013-02-25,DBA DBP
+Weekly,Winners,2013-03-04,DBA DBP
+Weekly,Winners,2013-03-11,DBE DBC
+Weekly,Winners,2013-03-18,DBO DBE
+Weekly,Winners,2013-03-25,DBP DBO
+Weekly,Winners,2013-04-01,DBO DBE
+Weekly,Winners,2013-04-08,DBA DBB
+Weekly,Winners,2013-04-15,DBA DBC
+Weekly,Winners,2013-04-22,DBA DBB
+Weekly,Winners,2013-04-29,DBO DBP
+Weekly,Winners,2013-05-06,DBO DBA
+Weekly,Winners,2013-05-13,DBE DBO
+Weekly,Winners,2013-05-20,DBE DBO
+Weekly,Winners,2013-05-28,DBP DBB
+Weekly,Winners,2013-06-03,DBB DBA
+Weekly,Winners,2013-06-10,DBO DBE
+Weekly,Winners,2013-06-17,DBO DBP
+Weekly,Winners,2013-06-24,DBA DBB
+Weekly,Winners,2013-07-01,DBO DBE
+Weekly,Winners,2013-07-08,DBE DBO
+Weekly,Winners,2013-07-15,DBP DBB
+Weekly,Winners,2013-07-22,DBA DBE
+Weekly,Winners,2013-07-29,DBP DBO
+Weekly,Winners,2013-08-05,DBB DBO
+Weekly,Winners,2013-08-12,DBB DBA
+Weekly,Winners,2013-08-19,DBP DBC
+Weekly,Winners,2013-08-26,DBP DBE
+Weekly,Winners,2013-09-03,DBE DBA
+Weekly,Winners,2013-09-09,DBO DBA
+Weekly,Winners,2013-09-16,DBA DBO
+Weekly,Winners,2013-09-23,DBB DBP
+Weekly,Winners,2013-09-30,DBA DBB
+Weekly,Winners,2013-10-07,DBO DBE
+Weekly,Winners,2013-10-14,DBE DBC
+Weekly,Winners,2013-10-21,DBP DBC
+Weekly,Winners,2013-10-28,DBP DBB
+Weekly,Winners,2013-11-04,DBB DBE
+Weekly,Winners,2013-11-11,DBO DBA
+Weekly,Winners,2013-11-18,DBE DBO
+Weekly,Winners,2013-11-25,DBE DBC
+Weekly,Winners,2013-12-02,DBP DBA
+Weekly,Winners,2013-12-09,DBO DBE
+Weekly,Winners,2013-12-16,DBB DBP
+Weekly,Winners,2013-12-23,DBE DBO
+Weekly,Winners,2013-12-30,DBB DBP
+Weekly,Winners,2014-01-06,DBP DBA
+Weekly,Winners,2014-01-13,DBP DBB
+Weekly,Winners,2014-01-21,DBB DBO
+Weekly,Winners,2014-01-27,DBE DBO
+Weekly,Winners,2014-02-03,DBA DBO
+Weekly,Winners,2014-02-10,DBO DBE
+Weekly,Winners,2014-02-18,DBP DBA
+Weekly,Winners,2014-02-24,DBA DBO
+Weekly,Winners,2014-03-03,DBA DBO
+Weekly,Winners,2014-03-10,DBA DBP
+Weekly,Winners,2014-03-17,DBP DBA
+Weekly,Winners,2014-03-24,DBO DBE
+Weekly,Winners,2014-03-31,DBB DBA
+Weekly,Winners,2014-04-07,DBB DBP
+Weekly,Winners,2014-04-14,DBO DBE
+Weekly,Winners,2014-04-21,DBE DBO
+Weekly,Winners,2014-04-28,DBA DBP
+Weekly,Winners,2014-05-05,DBP DBA
+Weekly,Winners,2014-05-12,DBO DBC
+Weekly,Winners,2014-05-19,DBO DBE
+Weekly,Winners,2014-05-27,DBO DBB
+Weekly,Winners,2014-06-02,DBB DBE
+Weekly,Winners,2014-06-09,DBB DBP
+Weekly,Winners,2014-06-16,DBE DBO
+Weekly,Winners,2014-06-23,DBP DBB
+Weekly,Winners,2014-06-30,DBB DBP
+Weekly,Winners,2014-07-07,DBB DBP
+Weekly,Winners,2014-07-14,DBP DBB
+Weekly,Winners,2014-07-21,DBA DBO
+Weekly,Winners,2014-07-28,DBB DBA
+Weekly,Winners,2014-08-04,DBA DBP
+Weekly,Winners,2014-08-11,DBP DBE
+Weekly,Winners,2014-08-18,DBA DBP
+Weekly,Winners,2014-08-25,DBB DBC
+Weekly,Winners,2014-09-02,DBA DBO
+Weekly,Winners,2014-09-08,DBB DBA
+Weekly,Winners,2014-09-15,DBO DBE
+Weekly,Winners,2014-09-22,DBE DBO
+Weekly,Winners,2014-09-29,DBO DBA
+Weekly,Winners,2014-10-06,DBA DBB
+Weekly,Winners,2014-10-13,DBP DBA
+Weekly,Winners,2014-10-20,DBP DBA
+Weekly,Winners,2014-10-27,DBB DBC
+Weekly,Winners,2014-11-03,DBB DBC
+Weekly,Winners,2014-11-10,DBP DBB
+Weekly,Winners,2014-11-17,DBA DBP
+Weekly,Winners,2014-11-24,DBO DBB
+Weekly,Winners,2014-12-01,DBA DBB
+Weekly,Winners,2014-12-08,DBP DBB
+Weekly,Winners,2014-12-15,DBP DBA
+Weekly,Winners,2014-12-22,DBA DBO
+Weekly,Winners,2014-12-29,DBP DBA
+Weekly,Winners,2015-01-05,DBB DBP
+Weekly,Winners,2015-01-12,DBP DBA
+Weekly,Winners,2015-01-20,DBP DBO
+Weekly,Winners,2015-01-26,DBP DBC
+Weekly,Winners,2015-02-02,DBO DBE
+Weekly,Winners,2015-02-09,DBO DBE
+Weekly,Winners,2015-02-17,DBE DBC
+Weekly,Winners,2015-02-23,DBA DBC
+Weekly,Winners,2015-03-02,DBE DBO
+Weekly,Winners,2015-03-09,DBA DBO
+Weekly,Winners,2015-03-16,DBB DBP
+Weekly,Winners,2015-03-23,DBP DBB
+Weekly,Winners,2015-03-30,DBP DBO
+Weekly,Winners,2015-04-06,DBA DBO
+Weekly,Winners,2015-04-13,DBO DBE
+Weekly,Winners,2015-04-20,DBE DBO
+Weekly,Winners,2015-04-27,DBO DBE
+Weekly,Winners,2015-05-04,DBB DBE
+Weekly,Winners,2015-05-11,DBA DBP
+Weekly,Winners,2015-05-18,DBP DBA
+Weekly,Winners,2015-05-26,DBO DBE
+Weekly,Winners,2015-06-01,DBO DBB
+Weekly,Winners,2015-06-08,DBA DBO
+Weekly,Winners,2015-06-15,DBE DBO
+Weekly,Winners,2015-06-22,DBP DBO
+Weekly,Winners,2015-06-29,DBA DBC
+Weekly,Winners,2015-07-06,DBA DBC
+Weekly,Winners,2015-07-13,DBP DBA
+Weekly,Winners,2015-07-20,DBB DBA
+Weekly,Winners,2015-07-27,DBP DBE
+Weekly,Winners,2015-08-03,DBP DBA
+Weekly,Winners,2015-08-10,DBA DBP
+Weekly,Winners,2015-08-17,DBP DBE
+Weekly,Winners,2015-08-24,DBP DBB
+Weekly,Winners,2015-08-31,DBO DBE
+Weekly,Winners,2015-09-08,DBE DBC
+Weekly,Winners,2015-09-14,DBB DBA
+Weekly,Winners,2015-09-21,DBP DBO
+Weekly,Winners,2015-09-28,DBA DBE
+Weekly,Winners,2015-10-05,DBB DBO
+Weekly,Winners,2015-10-12,DBO DBE
+Weekly,Winners,2015-10-19,DBP DBA
+Weekly,Winners,2015-10-26,DBA DBP
+Weekly,Winners,2015-11-02,DBO DBE
+Weekly,Winners,2015-11-09,DBB DBE
+Weekly,Winners,2015-11-16,DBP DBA
+Weekly,Winners,2015-11-23,DBA DBO
+Weekly,Winners,2015-11-30,DBE DBO
+Weekly,Winners,2015-12-07,DBP DBA
+Weekly,Winners,2015-12-14,DBB DBP
+Weekly,Winners,2015-12-21,DBB DBA
+Weekly,Winners,2015-12-28,DBO DBE
+Weekly,Winners,2016-01-04,DBA DBB
+Weekly,Winners,2016-01-11,DBP DBA
+Weekly,Winners,2016-01-19,DBA DBP
+Weekly,Winners,2016-01-25,DBO DBE
+Weekly,Winners,2016-02-01,DBE DBO
+Weekly,Winners,2016-02-08,DBP DBB
+Weekly,Winners,2016-02-16,DBP DBB
+Weekly,Winners,2016-02-22,DBB DBA
+Weekly,Winners,2016-02-29,DBE DBC
+Weekly,Winners,2016-03-07,DBO DBE
+Weekly,Winners,2016-03-14,DBE DBO
+Weekly,Winners,2016-03-21,DBA DBE
+Weekly,Winners,2016-03-28,DBA DBE
+Weekly,Winners,2016-04-04,DBB DBP
+Weekly,Winners,2016-04-11,DBE DBO
+Weekly,Winners,2016-04-18,DBB DBC
+Weekly,Winners,2016-04-25,DBE DBO
+Weekly,Winners,2016-05-02,DBP DBC
+Weekly,Winners,2016-05-09,DBP DBA
+Weekly,Winners,2016-05-16,DBE DBO
+Weekly,Winners,2016-05-23,DBO DBE
+Weekly,Winners,2016-05-31,DBO DBB
+Weekly,Winners,2016-06-06,DBA DBP
+Weekly,Winners,2016-06-13,DBA DBP
+Weekly,Winners,2016-06-20,DBP DBA
+Weekly,Winners,2016-06-27,DBP DBB
+Weekly,Winners,2016-07-05,DBB DBE
+Weekly,Winners,2016-07-11,DBP DBB
+Weekly,Winners,2016-07-18,DBB DBO
+Weekly,Winners,2016-07-25,DBB DBP
+Weekly,Winners,2016-08-01,DBP DBB
+Weekly,Winners,2016-08-08,DBA DBO
+Weekly,Winners,2016-08-15,DBO DBE
+Weekly,Winners,2016-08-22,DBO DBE
+Weekly,Winners,2016-08-29,DBB DBE
+Weekly,Winners,2016-09-06,DBP DBB
+Weekly,Winners,2016-09-12,DBO DBE
+Weekly,Winners,2016-09-19,DBA DBB
+Weekly,Winners,2016-09-26,DBB DBP
+Weekly,Winners,2016-10-03,DBO DBE
+Weekly,Winners,2016-10-10,DBE DBO
+Weekly,Winners,2016-10-17,DBE DBO
+Weekly,Winners,2016-10-24,DBP DBO
+Weekly,Winners,2016-10-31,DBB DBA
+Weekly,Winners,2016-11-07,DBP DBB
+Weekly,Winners,2016-11-14,DBB DBA
+Weekly,Winners,2016-11-21,DBO DBE
+Weekly,Winners,2016-11-28,DBB DBE
+Weekly,Winners,2016-12-05,DBO DBE
+Weekly,Winners,2016-12-12,DBB DBA
+Weekly,Winners,2016-12-19,DBA DBO
+Weekly,Winners,2016-12-27,DBE DBO
+Weekly,Winners,2017-01-03,DBE DBC
+Weekly,Winners,2017-01-09,DBP DBA
+Weekly,Winners,2017-01-17,DBB DBP
+Weekly,Winners,2017-01-23,DBP DBA
+Weekly,Winners,2017-01-30,DBB DBO
+Weekly,Winners,2017-02-06,DBP DBO
+Weekly,Winners,2017-02-13,DBB DBP
+Weekly,Winners,2017-02-21,DBP DBA
+Weekly,Winners,2017-02-27,DBP DBB
+Weekly,Winners,2017-03-06,DBA DBB
+Weekly,Winners,2017-03-13,DBA DBB
+Weekly,Winners,2017-03-20,DBB DBP
+Weekly,Winners,2017-03-27,DBP DBE
+Weekly,Winners,2017-04-03,DBO DBE
+Weekly,Winners,2017-04-10,DBE DBO
+Weekly,Winners,2017-04-17,DBP DBO
+Weekly,Winners,2017-04-24,DBB DBP
+Weekly,Winners,2017-05-01,DBA DBB
+Weekly,Winners,2017-05-08,DBA DBB
+Weekly,Winners,2017-05-15,DBE DBO
+Weekly,Winners,2017-05-22,DBO DBE
+Weekly,Winners,2017-05-30,DBP DBB
+Weekly,Winners,2017-06-05,DBP DBA
+Weekly,Winners,2017-06-12,DBA DBB
+Weekly,Winners,2017-06-19,DBC DBB
+Weekly,Winners,2017-06-26,DBB DBP
+Weekly,Winners,2017-07-03,DBO DBE
+Weekly,Winners,2017-07-10,DBA DBB
+Weekly,Winners,2017-07-17,DBO DBE
+Weekly,Winners,2017-07-24,DBP DBA
+Weekly,Winners,2017-07-31,DBO DBE
+Weekly,Winners,2017-08-07,DBB DBO
+Weekly,Winners,2017-08-14,DBB DBP
+Weekly,Winners,2017-08-21,DBB DBE
+Weekly,Winners,2017-08-28,DBB DBP
+Weekly,Winners,2017-09-05,DBB DBP
+Weekly,Winners,2017-09-11,DBP DBA
+Weekly,Winners,2017-09-18,DBO DBE
+Weekly,Winners,2017-09-25,DBB DBE
+Weekly,Winners,2017-10-02,DBO DBB
+Weekly,Winners,2017-10-09,DBB DBA
+Weekly,Winners,2017-10-16,DBO DBE
+Weekly,Winners,2017-10-23,DBE DBO
+Weekly,Winners,2017-10-30,DBO DBE
+Weekly,Winners,2017-11-06,DBO DBE
+Weekly,Winners,2017-11-13,DBE DBO
+Weekly,Winners,2017-11-20,DBP DBB
+Weekly,Winners,2017-11-27,DBO DBB
+Weekly,Winners,2017-12-04,DBA DBO
+Weekly,Winners,2017-12-11,DBO DBE
+Weekly,Winners,2017-12-18,DBB DBP
+Weekly,Winners,2017-12-26,DBB DBE
+Weekly,Winners,2018-01-02,DBO DBE
+Weekly,Winners,2018-01-08,DBO DBP
+Weekly,Winners,2018-01-16,DBO DBE
+Weekly,Winners,2018-01-22,DBA DBP
+Weekly,Winners,2018-01-29,DBO DBE
+Weekly,Winners,2018-02-05,DBA DBB
+Weekly,Winners,2018-02-12,DBA DBP
+Weekly,Winners,2018-02-20,DBB DBO
+Weekly,Winners,2018-02-26,DBO DBE
+Weekly,Winners,2018-03-05,DBA DBP
+Weekly,Winners,2018-03-12,DBO DBE
+Weekly,Winners,2018-03-19,DBE DBO
+Weekly,Winners,2018-03-26,DBE DBO
+Weekly,Winners,2018-04-02,DBB DBC
+Weekly,Winners,2018-04-09,DBB DBP
+Weekly,Winners,2018-04-16,DBO DBE
+Weekly,Winners,2018-04-23,DBB DBO
+Weekly,Winners,2018-04-30,DBA DBE
+Weekly,Winners,2018-05-07,DBO DBE
+Weekly,Winners,2018-05-14,DBE DBO
+Weekly,Winners,2018-05-21,DBE DBC
+Weekly,Winners,2018-05-29,DBA DBP
+Weekly,Winners,2018-06-04,DBB DBE
+Weekly,Winners,2018-06-11,DBB DBP
+Weekly,Winners,2018-06-18,DBP DBA
+Weekly,Winners,2018-06-25,DBO DBE
+Weekly,Winners,2018-07-02,DBO DBE
+Weekly,Winners,2018-07-09,DBP DBA
+Weekly,Winners,2018-07-16,DBO DBP
+Weekly,Winners,2018-07-23,DBA DBB
+Weekly,Winners,2018-07-30,DBE DBO
+Weekly,Winners,2018-08-06,DBA DBC
+Weekly,Winners,2018-08-13,DBB DBP
+Weekly,Winners,2018-08-20,DBA DBC
+Weekly,Winners,2018-08-27,DBO DBE
+Weekly,Winners,2018-09-04,DBO DBE
+Weekly,Winners,2018-09-10,DBA DBP
+Weekly,Winners,2018-09-17,DBO DBE
+Weekly,Winners,2018-09-24,DBB DBO
+Weekly,Winners,2018-10-01,DBE DBO
+Weekly,Winners,2018-10-08,DBA DBC
+Weekly,Winners,2018-10-15,DBA DBP
+Weekly,Winners,2018-10-22,DBP DBA
+Weekly,Winners,2018-10-29,DBA DBP
+Weekly,Winners,2018-11-05,DBA DBP
+Weekly,Winners,2018-11-12,DBB DBC
+Weekly,Winners,2018-11-19,DBB DBP
+Weekly,Winners,2018-11-26,DBP DBA
+Weekly,Winners,2018-12-03,DBB DBA
+Weekly,Winners,2018-12-10,DBO DBE
+Weekly,Winners,2018-12-17,DBA DBP
+Weekly,Winners,2018-12-24,DBP DBB
+Weekly,Winners,2018-12-31,DBP DBA
+Weekly,Winners,2019-01-07,DBO DBE
+Weekly,Winners,2019-01-14,DBO DBE
+Weekly,Winners,2019-01-22,DBO DBE
+Weekly,Winners,2019-01-28,DBB DBP
+Weekly,Winners,2019-02-04,DBO DBP
+Weekly,Winners,2019-02-11,DBP DBB
+Weekly,Winners,2019-02-19,DBE DBO
+Weekly,Winners,2019-02-25,DBB DBE
+Weekly,Winners,2019-03-04,DBB DBE
+Weekly,Winners,2019-03-11,DBP DBO
+Weekly,Winners,2019-03-18,DBA DBO
+Weekly,Winners,2019-03-25,DBP DBA
+Weekly,Winners,2019-04-01,DBB DBO
+Weekly,Winners,2019-04-08,DBE DBO
+Weekly,Winners,2019-04-15,DBO DBE
+Weekly,Winners,2019-04-22,DBE DBO
+Weekly,Winners,2019-04-29,DBP DBE
+Weekly,Winners,2019-05-06,DBE DBP
+Weekly,Winners,2019-05-13,DBP DBO
+Weekly,Winners,2019-05-20,DBA DBO
+Weekly,Winners,2019-05-28,DBA DBP
+Weekly,Winners,2019-06-03,DBA DBP
+Weekly,Winners,2019-06-10,DBP DBO
+Weekly,Winners,2019-06-17,DBA DBC
+Weekly,Winners,2019-06-24,DBO DBE
+Weekly,Winners,2019-07-01,DBB DBP
+Weekly,Winners,2019-07-08,DBO DBE
+Weekly,Winners,2019-07-15,DBO DBE
+Weekly,Winners,2019-07-22,DBP DBB
+Weekly,Winners,2019-07-29,DBO DBE
+Weekly,Winners,2019-08-05,DBP DBC
+Weekly,Winners,2019-08-12,DBP DBA
+Weekly,Winners,2019-08-19,DBP DBB
+Weekly,Winners,2019-08-26,DBP DBE
+Weekly,Winners,2019-09-03,DBO DBP
+Weekly,Winners,2019-09-09,DBE DBO
+Weekly,Winners,2019-09-16,DBA DBB
+Weekly,Winners,2019-09-23,DBO DBE
+Weekly,Winners,2019-09-30,DBA DBB
+Weekly,Winners,2019-10-07,DBP DBA
+Weekly,Winners,2019-10-14,DBO DBE
+Weekly,Winners,2019-10-21,DBB DBP
+Weekly,Winners,2019-10-28,DBO DBE
+Weekly,Winners,2019-11-04,DBA DBB
+Weekly,Winners,2019-11-11,DBO DBE
+Weekly,Winners,2019-11-18,DBO DBE
+Weekly,Winners,2019-11-25,DBE DBO
+Weekly,Winners,2019-12-02,DBA DBB
+Weekly,Winners,2019-12-09,DBO DBE
+Weekly,Winners,2019-12-16,DBA DBC
+Weekly,Winners,2019-12-23,DBB DBE
+Weekly,Winners,2019-12-30,DBP DBO
+Weekly,Winners,2020-01-06,DBP DBO
+Weekly,Winners,2020-01-13,DBA DBB
+Weekly,Winners,2020-01-21,DBB DBA
+Weekly,Winners,2020-01-27,DBP DBA
+Weekly,Winners,2020-02-03,DBP DBC
+Weekly,Winners,2020-02-10,DBA DBB
+Weekly,Winners,2020-02-18,DBE DBO
+Weekly,Winners,2020-02-24,DBP DBC
+Weekly,Winners,2020-03-02,DBB DBA
+Weekly,Winners,2020-03-09,DBP DBB
+Weekly,Winners,2020-03-16,DBB DBA
+Weekly,Winners,2020-03-23,DBA DBP
+Weekly,Winners,2020-03-30,DBP DBO
+Weekly,Winners,2020-04-06,DBE DBP
+Weekly,Winners,2020-04-13,DBP DBO
+Weekly,Winners,2020-04-20,DBB DBO
+Weekly,Winners,2020-04-27,DBP DBB
+Weekly,Winners,2020-05-04,DBA DBE
+Weekly,Winners,2020-05-11,DBE DBO
+Weekly,Winners,2020-05-18,DBP DBO
+Weekly,Winners,2020-05-26,DBO DBE
+Weekly,Winners,2020-06-01,DBO DBE
+Weekly,Winners,2020-06-08,DBO DBE
+Weekly,Winners,2020-06-15,DBP DBB
+Weekly,Winners,2020-06-22,DBO DBE
+Weekly,Winners,2020-06-29,DBP DBB
+Weekly,Winners,2020-07-06,DBE DBO
+Weekly,Winners,2020-07-13,DBB DBP
+Weekly,Winners,2020-07-20,DBA DBP
+Weekly,Winners,2020-07-27,DBP DBE
+Weekly,Winners,2020-08-03,DBP DBA
+Weekly,Winners,2020-08-10,DBP DBO
+Weekly,Winners,2020-08-17,DBE DBA
+Weekly,Winners,2020-08-24,DBB DBC
+Weekly,Winners,2020-08-31,DBA DBB
+Weekly,Winners,2020-09-08,DBA DBB
+Weekly,Winners,2020-09-14,DBA DBP
+Weekly,Winners,2020-09-21,DBE DBO
+Weekly,Winners,2020-09-28,DBE DBA
+Weekly,Winners,2020-10-05,DBP DBA
+Weekly,Winners,2020-10-12,DBO DBE
+Weekly,Winners,2020-10-19,DBB DBO
+Weekly,Winners,2020-10-26,DBB DBA
+Weekly,Winners,2020-11-02,DBB DBP
+Weekly,Winners,2020-11-09,DBP DBO
+Weekly,Winners,2020-11-16,DBO DBE
+Weekly,Winners,2020-11-23,DBO DBB
+Weekly,Winners,2020-11-30,DBO DBE
+Weekly,Winners,2020-12-07,DBP DBB
+Weekly,Winners,2020-12-14,DBE DBC
+Weekly,Winners,2020-12-21,DBO DBE
+Weekly,Winners,2020-12-28,DBA DBP
+Weekly,Winners,2021-01-04,DBA DBP
+Weekly,Winners,2021-01-11,DBO DBE
+Weekly,Winners,2021-01-19,DBA DBC
+Weekly,Winners,2021-01-25,DBP DBB
+Weekly,Winners,2021-02-01,DBA DBC
+Weekly,Winners,2021-02-08,DBO DBE
+Weekly,Winners,2021-02-16,DBB DBO
+Weekly,Winners,2021-02-22,DBB DBA
+Weekly,Winners,2021-03-01,DBO DBE
+Weekly,Winners,2021-03-08,DBO DBE
+Weekly,Winners,2021-03-15,DBP DBE
+Weekly,Winners,2021-03-22,DBP DBB
+Weekly,Winners,2021-03-29,DBE DBA
+Weekly,Winners,2021-04-05,DBE DBO
+Weekly,Winners,2021-04-12,DBA DBB
+Weekly,Winners,2021-04-19,DBO DBE
+Weekly,Winners,2021-04-26,DBA DBB
+Weekly,Winners,2021-05-03,DBB DBE
+Weekly,Winners,2021-05-10,DBA DBB
+Weekly,Winners,2021-05-17,DBO DBE
+Weekly,Winners,2021-05-24,DBP DBA
+Weekly,Winners,2021-06-01,DBB DBO
+Weekly,Winners,2021-06-07,DBO DBE
+Weekly,Winners,2021-06-14,DBO DBB
+Weekly,Winners,2021-06-21,DBO DBE
+Weekly,Winners,2021-06-28,DBO DBB
+Weekly,Winners,2021-07-06,DBA DBC
+Weekly,Winners,2021-07-12,DBB DBP
+Weekly,Winners,2021-07-19,DBA DBP
+Weekly,Winners,2021-07-26,DBA DBB
+Weekly,Winners,2021-08-02,DBE DBO
+Weekly,Winners,2021-08-09,DBA DBB
+Weekly,Winners,2021-08-16,DBA DBB
+Weekly,Winners,2021-08-23,DBP DBA
+Weekly,Winners,2021-08-30,DBO DBE
+Weekly,Winners,2021-09-07,DBE DBO
+Weekly,Winners,2021-09-13,DBB DBE
+Weekly,Winners,2021-09-20,DBO DBE
+Weekly,Winners,2021-09-27,DBO DBE
+Weekly,Winners,2021-10-04,DBE DBA
+Weekly,Winners,2021-10-11,DBO DBE
+Weekly,Winners,2021-10-18,DBB DBE
+Weekly,Winners,2021-10-25,DBO DBP
+Weekly,Winners,2021-11-01,DBA DBP
+Weekly,Winners,2021-11-08,DBP DBA
+Weekly,Winners,2021-11-15,DBP DBB
+Weekly,Winners,2021-11-22,DBA DBB
+Weekly,Winners,2021-11-29,DBA DBB
+Weekly,Winners,2021-12-06,DBB DBP
+Weekly,Winners,2021-12-13,DBO DBE
+Weekly,Winners,2021-12-20,DBB DBP
+Weekly,Winners,2021-12-27,DBE DBB
+Weekly,Winners,2022-01-03,DBO DBP
+Weekly,Winners,2022-01-10,DBE DBO
+Weekly,Winners,2022-01-18,DBE DBO
+Weekly,Winners,2022-01-24,DBB DBO
+Weekly,Winners,2022-01-31,DBE DBC
+Weekly,Winners,2022-02-07,DBO DBE
+Weekly,Winners,2022-02-14,DBP DBA
+Weekly,Winners,2022-02-22,DBP DBB
+Weekly,Winners,2022-02-28,DBE DBB
+Weekly,Winners,2022-03-07,DBE DBC
+Weekly,Winners,2022-03-14,DBP DBA
+Weekly,Winners,2022-03-21,DBE DBB
+Weekly,Winners,2022-03-28,DBE DBC
+Weekly,Winners,2022-04-04,DBB DBO
+Weekly,Winners,2022-04-11,DBA DBC
+Weekly,Winners,2022-04-18,DBE DBC
+Weekly,Winners,2022-04-25,DBA DBB
+Weekly,Winners,2022-05-02,DBE DBC
+Weekly,Winners,2022-05-09,DBO DBE
+Weekly,Winners,2022-05-16,DBA DBC
+Weekly,Winners,2022-05-23,DBB DBP
+Weekly,Winners,2022-05-31,DBE DBO
+Weekly,Winners,2022-06-06,DBE DBO
+Weekly,Winners,2022-06-13,DBE DBO
+Weekly,Winners,2022-06-21,DBA DBP
+Weekly,Winners,2022-06-27,DBP DBE
+Weekly,Winners,2022-07-05,DBO DBP
+Weekly,Winners,2022-07-11,DBA DBB
+Weekly,Winners,2022-07-18,DBP DBE
+Weekly,Winners,2022-07-25,DBB DBO
+Weekly,Winners,2022-08-01,DBB DBO
+Weekly,Winners,2022-08-08,DBP DBB
+Weekly,Winners,2022-08-15,DBE DBO
+Weekly,Winners,2022-08-22,DBE DBC
+Weekly,Winners,2022-08-29,DBA DBC
+Weekly,Winners,2022-09-06,DBA DBP
+Weekly,Winners,2022-09-12,DBB DBA
+Weekly,Winners,2022-09-19,DBB DBA
+Weekly,Winners,2022-09-26,DBA DBP
+Weekly,Winners,2022-10-03,DBP DBO
+Weekly,Winners,2022-10-10,DBO DBE
+Weekly,Winners,2022-10-17,DBA DBB
+Weekly,Winners,2022-10-24,DBP DBB
+Weekly,Winners,2022-10-31,DBE DBO
+Weekly,Winners,2022-11-07,DBE DBB
+Weekly,Winners,2022-11-14,DBP DBB
+Weekly,Winners,2022-11-21,DBA DBP
+Weekly,Winners,2022-11-28,DBP DBA
+Weekly,Winners,2022-12-05,DBB DBO
+Weekly,Winners,2022-12-12,DBB DBP
+Weekly,Winners,2022-12-19,DBE DBO
+Weekly,Winners,2022-12-27,DBO DBE
+Weekly,Winners,2023-01-03,DBP DBO
+Weekly,Winners,2023-01-09,DBP DBB
+Weekly,Winners,2023-01-17,DBB DBO
+Weekly,Winners,2023-01-23,DBE DBB
+Weekly,Winners,2023-01-30,DBA DBB
+Weekly,Winners,2023-02-06,DBA DBP
+Weekly,Winners,2023-02-13,DBO DBE
+Weekly,Winners,2023-02-21,DBA DBB
+Weekly,Winners,2023-02-27,DBE DBO
+Weekly,Winners,2023-03-06,DBE DBC
+Weekly,Winners,2023-03-13,DBP DBA
+Weekly,Winners,2023-03-20,DBP DBA
+Weekly,Winners,2023-03-27,DBO DBB
+Weekly,Winners,2023-04-03,DBO DBE
+Weekly,Winners,2023-04-10,DBO DBE
+Weekly,Winners,2023-04-17,DBO DBB
+Weekly,Winners,2023-04-24,DBA DBP
+Weekly,Winners,2023-05-01,DBP DBA
+Weekly,Winners,2023-05-08,DBP DBA
+Weekly,Winners,2023-05-15,DBE DBA
+Weekly,Winners,2023-05-22,DBO DBE
+Weekly,Winners,2023-05-30,DBO DBE
+Weekly,Winners,2023-06-05,DBA DBP
+Weekly,Winners,2023-06-12,DBA DBB
+Weekly,Winners,2023-06-20,DBA DBC
+Weekly,Winners,2023-06-26,DBA DBO
+Weekly,Winners,2023-07-03,DBE DBO
+Weekly,Winners,2023-07-10,DBO DBE
+Weekly,Winners,2023-07-17,DBB DBC
+Weekly,Winners,2023-07-24,DBE DBO
+Weekly,Winners,2023-07-31,DBO DBE
+Weekly,Winners,2023-08-07,DBO DBE
+Weekly,Winners,2023-08-14,DBE DBO
+Weekly,Winners,2023-08-21,DBA DBP
+Weekly,Winners,2023-08-28,DBP DBB
+Weekly,Winners,2023-09-05,DBO DBE
+Weekly,Winners,2023-09-11,DBE DBO
+Weekly,Winners,2023-09-18,DBO DBE
+Weekly,Winners,2023-09-25,DBB DBP
+Weekly,Winners,2023-10-02,DBB DBO
+Weekly,Winners,2023-10-09,DBA DBP
+Weekly,Winners,2023-10-16,DBO DBE
+Weekly,Winners,2023-10-23,DBP DBO
+Weekly,Winners,2023-10-30,DBB DBP
+Weekly,Winners,2023-11-06,DBA DBB
+Weekly,Winners,2023-11-13,DBB DBA
+Weekly,Winners,2023-11-20,DBP DBB
+Weekly,Winners,2023-11-27,DBP DBB
+Weekly,Winners,2023-12-04,DBP DBA
+Weekly,Winners,2023-12-11,DBA DBB
+Weekly,Winners,2023-12-18,DBB DBO
+Weekly,Winners,2023-12-26,DBB DBP
+Weekly,Winners,2024-01-02,DBB DBP
+Weekly,Winners,2024-01-08,DBE DBO
+Weekly,Winners,2024-01-16,DBE DBA
+Weekly,Winners,2024-01-22,DBA DBO
+Weekly,Winners,2024-01-29,DBO DBE
+Weekly,Winners,2024-02-05,DBA DBP
+Weekly,Winners,2024-02-12,DBO DBE
+Weekly,Winners,2024-02-20,DBB DBO
+Weekly,Winners,2024-02-26,DBA DBP
+Weekly,Winners,2024-03-04,DBE DBP
+Weekly,Winners,2024-03-11,DBP DBB
+Weekly,Winners,2024-03-18,DBA DBO
+Weekly,Winners,2024-03-25,DBA DBO
+Weekly,Winners,2024-04-01,DBA DBP
+Weekly,Winners,2024-04-08,DBB DBP
+Weekly,Winners,2024-04-15,DBB DBA
+Weekly,Winners,2024-04-22,DBB DBA
+Weekly,Winners,2024-04-29,DBO DBE
+Weekly,Winners,2024-05-06,DBB DBP
+Weekly,Winners,2024-05-13,DBP DBA
+Weekly,Winners,2024-05-20,DBB DBP
+Weekly,Winners,2024-05-28,DBA DBC
+Weekly,Winners,2024-06-03,DBA DBO
+Weekly,Winners,2024-06-10,DBA DBE
+Weekly,Winners,2024-06-17,DBO DBE
+Weekly,Winners,2024-06-24,DBO DBE
+Weekly,Winners,2024-07-01,DBO DBB
+Weekly,Winners,2024-07-08,DBP DBB
+Weekly,Winners,2024-07-15,DBA DBP
+Weekly,Winners,2024-07-22,DBP DBE
+Weekly,Winners,2024-07-29,DBA DBE
+Weekly,Winners,2024-08-05,DBP DBB
+Weekly,Winners,2024-08-12,DBA DBO
+Weekly,Winners,2024-08-19,DBP DBB
+Weekly,Winners,2024-08-26,DBB DBA
+Weekly,Winners,2024-09-03,DBA DBC
+Weekly,Winners,2024-09-09,DBP DBA
+Weekly,Winners,2024-09-16,DBB DBP
+Weekly,Winners,2024-09-23,DBE DBO
+Weekly,Winners,2024-09-30,DBB DBA
+Weekly,Winners,2024-10-07,DBO DBE
+Weekly,Winners,2024-10-14,DBA DBO
+Weekly,Winners,2024-10-21,DBP DBB
+Weekly,Winners,2024-10-28,DBO DBE
+Weekly,Winners,2024-11-04,DBA DBP
+Weekly,Winners,2024-11-11,DBO DBE
+Weekly,Winners,2024-11-18,DBA DBB
+Weekly,Winners,2024-11-25,DBO DBP
+Weekly,Winners,2024-12-02,DBA DBB
+Weekly,Winners,2024-12-09,DBA DBB
+Weekly,Winners,2024-12-16,DBO DBE
+Weekly,Winners,2024-12-23,DBA DBP
+Weekly,Winners,2024-12-30,DBB DBO
+Weekly,Winners,2025-01-06,DBO DBE
+Weekly,Winners,2025-01-13,DBE DBO
+Weekly,Winners,2025-01-21,DBB DBO
+Weekly,Winners,2025-01-27,DBA DBP
+Weekly,Winners,2025-02-03,DBP DBA
+Weekly,Winners,2025-02-10,DBB DBP
+Weekly,Winners,2025-02-18,DBA DBE
+Weekly,Winners,2025-02-24,DBB DBP
+Weekly,Winners,2025-03-03,DBO DBE
+Weekly,Winners,2025-03-10,DBB DBP
+Weekly,Winners,2025-03-17,DBP DBB
+Weekly,Winners,2025-03-24,DBO DBE
+Weekly,Winners,2025-03-31,DBP DBE
+Weekly,Winners,2025-04-07,DBA DBP
+Weekly,Winners,2025-04-14,DBP DBB
+Weekly,Winners,2025-04-21,DBO DBE
+Weekly,Winners,2025-04-28,DBA DBB
+Weekly,Winners,2025-05-05,DBB DBA
+Weekly,Winners,2025-05-12,DBO DBP
+Weekly,Winners,2025-05-19,DBE DBO
+Weekly,Winners,2025-05-27,DBP DBC
+Weekly,Winners,2025-06-02,DBB DBA
+Weekly,Winners,2025-06-09,DBE DBO
+Weekly,Winners,2025-06-16,DBO DBE
+Weekly,Winners,2025-06-23,DBE DBO
+Weekly,Winners,2025-06-30,DBB DBA
+Weekly,Winners,2025-07-07,DBE DBO
+Weekly,Winners,2025-07-14,DBO DBE
+Weekly,Winners,2025-07-21,DBB DBA
+Weekly,Winners,2025-07-28,DBA DBB
+Weekly,Winners,2025-08-04,DBO DBE
+Weekly,Winners,2025-08-11,DBA DBB
+Weekly,Winners,2025-08-18,DBA DBC
+Weekly,Winners,2025-08-25,DBO DBE
+Weekly,Winners,2025-09-02,DBP DBA
+Weekly,Winners,2025-09-08,DBP DBB
+Weekly,Winners,2025-09-15,DBB DBP
+Weekly,Winners,2025-09-22,DBP DBO
+Weekly,Winners,2025-09-29,DBO DBE
+Weekly,Winners,2025-10-06,DBB DBP
+Weekly,Winners,2025-10-13,DBP DBB
+Weekly,Winners,2025-10-20,DBP DBA
+Weekly,Winners,2025-10-27,DBO DBE
+Weekly,Winners,2025-11-03,DBB DBE
+Weekly,Winners,2025-11-10,DBE DBC
+Weekly,Winners,2025-11-17,DBP DBE
+Weekly,Winners,2025-11-24,DBA DBP
+Weekly,Winners,2025-12-01,DBP DBB
+Weekly,Winners,2025-12-08,DBB DBE
+Weekly,Winners,2025-12-15,DBP DBA
+Weekly,Winners,2025-12-22,DBP DBB
+Weekly,Winners,2025-12-29,DBP DBB
+Weekly,Median,2008-01-02,DBE DBC
+Weekly,Median,2008-01-07,DBB DBP
+Weekly,Median,2008-01-14,DBB DBC
+Weekly,Median,2008-01-22,DBP DBE
+Weekly,Median,2008-01-28,DBE DBO
+Weekly,Median,2008-02-04,DBP DBC
+Weekly,Median,2008-02-11,DBE DBO
+Weekly,Median,2008-02-19,DBC DBA
+Weekly,Median,2008-02-25,DBC DBA
+Weekly,Median,2008-03-03,DBE DBO
+Weekly,Median,2008-03-10,DBE DBB
+Weekly,Median,2008-03-17,DBA DBO
+Weekly,Median,2008-03-24,DBC DBB
+Weekly,Median,2008-03-31,DBC DBA
+Weekly,Median,2008-04-07,DBC DBO
+Weekly,Median,2008-04-14,DBC DBP
+Weekly,Median,2008-04-21,DBC DBA
+Weekly,Median,2008-04-28,DBC DBB
+Weekly,Median,2008-05-05,DBE DBC
+Weekly,Median,2008-05-12,DBC DBP
+Weekly,Median,2008-05-19,DBE DBO
+Weekly,Median,2008-05-27,DBP DBC
+Weekly,Median,2008-06-02,DBC DBO
+Weekly,Median,2008-06-09,DBE DBC
+Weekly,Median,2008-06-16,DBO DBE
+Weekly,Median,2008-06-23,DBC DBE
+Weekly,Median,2008-06-30,DBA DBC
+Weekly,Median,2008-07-07,DBC DBP
+Weekly,Median,2008-07-14,DBO DBE
+Weekly,Median,2008-07-21,DBA DBC
+Weekly,Median,2008-07-28,DBA DBC
+Weekly,Median,2008-08-04,DBA DBC
+Weekly,Median,2008-08-11,DBP DBA
+Weekly,Median,2008-08-18,DBC DBE
+Weekly,Median,2008-08-25,DBB DBC
+Weekly,Median,2008-09-02,DBB DBE
+Weekly,Median,2008-09-08,DBC DBE
+Weekly,Median,2008-09-15,DBC DBE
+Weekly,Median,2008-09-22,DBC DBE
+Weekly,Median,2008-09-29,DBP DBO
+Weekly,Median,2008-10-06,DBE DBO
+Weekly,Median,2008-10-13,DBE DBO
+Weekly,Median,2008-10-20,DBC DBP
+Weekly,Median,2008-10-27,DBC DBE
+Weekly,Median,2008-11-03,DBA DBC
+Weekly,Median,2008-11-10,DBC DBE
+Weekly,Median,2008-11-17,DBA DBC
+Weekly,Median,2008-11-24,DBC DBB
+Weekly,Median,2008-12-01,DBO DBE
+Weekly,Median,2008-12-08,DBC DBE
+Weekly,Median,2008-12-15,DBA DBP
+Weekly,Median,2008-12-22,DBB DBC
+Weekly,Median,2008-12-29,DBB DBC
+Weekly,Median,2009-01-05,DBC DBB
+Weekly,Median,2009-01-12,DBP DBC
+Weekly,Median,2009-01-20,DBB DBO
+Weekly,Median,2009-01-26,DBO DBA
+Weekly,Median,2009-02-02,DBA DBC
+Weekly,Median,2009-02-09,DBO DBC
+Weekly,Median,2009-02-17,DBB DBC
+Weekly,Median,2009-02-23,DBC DBB
+Weekly,Median,2009-03-02,DBB DBC
+Weekly,Median,2009-03-09,DBC DBP
+Weekly,Median,2009-03-16,DBB DBO
+Weekly,Median,2009-03-23,DBC DBB
+Weekly,Median,2009-03-30,DBO DBC
+Weekly,Median,2009-04-06,DBO DBC
+Weekly,Median,2009-04-13,DBA DBE
+Weekly,Median,2009-04-20,DBE DBA
+Weekly,Median,2009-04-27,DBC DBO
+Weekly,Median,2009-05-04,DBO DBC
+Weekly,Median,2009-05-11,DBC DBP
+Weekly,Median,2009-05-18,DBC DBO
+Weekly,Median,2009-05-26,DBE DBC
+Weekly,Median,2009-06-01,DBC DBP
+Weekly,Median,2009-06-08,DBO DBC
+Weekly,Median,2009-06-15,DBO DBC
+Weekly,Median,2009-06-22,DBC DBE
+Weekly,Median,2009-06-29,DBA DBE
+Weekly,Median,2009-07-06,DBO DBA
+Weekly,Median,2009-07-13,DBA DBC
+Weekly,Median,2009-07-20,DBO DBC
+Weekly,Median,2009-07-27,DBB DBC
+Weekly,Median,2009-08-03,DBC DBE
+Weekly,Median,2009-08-10,DBE DBP
+Weekly,Median,2009-08-17,DBB DBC
+Weekly,Median,2009-08-24,DBC DBB
+Weekly,Median,2009-08-31,DBB DBC
+Weekly,Median,2009-09-08,DBC DBO
+Weekly,Median,2009-09-14,DBC DBA
+Weekly,Median,2009-09-21,DBC DBB
+Weekly,Median,2009-09-28,DBB DBC
+Weekly,Median,2009-10-05,DBC DBP
+Weekly,Median,2009-10-12,DBC DBO
+Weekly,Median,2009-10-19,DBA DBC
+Weekly,Median,2009-10-26,DBO DBE
+Weekly,Median,2009-11-02,DBO DBB
+Weekly,Median,2009-11-09,DBB DBC
+Weekly,Median,2009-11-16,DBB DBA
+Weekly,Median,2009-11-23,DBC DBA
+Weekly,Median,2009-11-30,DBC DBE
+Weekly,Median,2009-12-07,DBC DBE
+Weekly,Median,2009-12-14,DBC DBP
+Weekly,Median,2009-12-21,DBB DBC
+Weekly,Median,2009-12-28,DBC DBE
+Weekly,Median,2010-01-04,DBC DBA
+Weekly,Median,2010-01-11,DBE DBC
+Weekly,Median,2010-01-19,DBA DBC
+Weekly,Median,2010-01-25,DBC DBP
+Weekly,Median,2010-02-01,DBE DBA
+Weekly,Median,2010-02-08,DBA DBO
+Weekly,Median,2010-02-16,DBC DBE
+Weekly,Median,2010-02-22,DBE DBC
+Weekly,Median,2010-03-01,DBC DBA
+Weekly,Median,2010-03-08,DBE DBP
+Weekly,Median,2010-03-15,DBE DBA
+Weekly,Median,2010-03-22,DBC DBO
+Weekly,Median,2010-03-29,DBO DBB
+Weekly,Median,2010-04-05,DBE DBC
+Weekly,Median,2010-04-12,DBE DBB
+Weekly,Median,2010-04-19,DBE DBO
+Weekly,Median,2010-04-26,DBO DBC
+Weekly,Median,2010-05-03,DBE DBA
+Weekly,Median,2010-05-10,DBC DBB
+Weekly,Median,2010-05-17,DBB DBA
+Weekly,Median,2010-05-24,DBC DBP
+Weekly,Median,2010-06-01,DBP DBC
+Weekly,Median,2010-06-07,DBA DBC
+Weekly,Median,2010-06-14,DBC DBE
+Weekly,Median,2010-06-21,DBA DBO
+Weekly,Median,2010-06-28,DBC DBP
+Weekly,Median,2010-07-06,DBB DBC
+Weekly,Median,2010-07-12,DBB DBC
+Weekly,Median,2010-07-19,DBE DBO
+Weekly,Median,2010-07-26,DBE DBC
+Weekly,Median,2010-08-02,DBC DBE
+Weekly,Median,2010-08-09,DBP DBC
+Weekly,Median,2010-08-16,DBC DBB
+Weekly,Median,2010-08-23,DBB DBC
+Weekly,Median,2010-08-30,DBP DBB
+Weekly,Median,2010-09-07,DBC DBP
+Weekly,Median,2010-09-13,DBO DBA
+Weekly,Median,2010-09-20,DBP DBC
+Weekly,Median,2010-09-27,DBC DBE
+Weekly,Median,2010-10-04,DBP DBC
+Weekly,Median,2010-10-11,DBP DBB
+Weekly,Median,2010-10-18,DBA DBC
+Weekly,Median,2010-10-25,DBO DBC
+Weekly,Median,2010-11-01,DBC DBE
+Weekly,Median,2010-11-08,DBC DBB
+Weekly,Median,2010-11-15,DBO DBB
+Weekly,Median,2010-11-22,DBC DBE
+Weekly,Median,2010-11-29,DBE DBA
+Weekly,Median,2010-12-06,DBB DBP
+Weekly,Median,2010-12-13,DBO DBE
+Weekly,Median,2010-12-20,DBB DBC
+Weekly,Median,2010-12-27,DBE DBC
+Weekly,Median,2011-01-03,DBC DBA
+Weekly,Median,2011-01-10,DBC DBO
+Weekly,Median,2011-01-18,DBA DBC
+Weekly,Median,2011-01-24,DBE DBP
+Weekly,Median,2011-01-31,DBO DBE
+Weekly,Median,2011-02-07,DBP DBA
+Weekly,Median,2011-02-14,DBC DBE
+Weekly,Median,2011-02-22,DBE DBA
+Weekly,Median,2011-02-28,DBC DBP
+Weekly,Median,2011-03-07,DBP DBC
+Weekly,Median,2011-03-14,DBC DBO
+Weekly,Median,2011-03-21,DBC DBO
+Weekly,Median,2011-03-28,DBC DBE
+Weekly,Median,2011-04-04,DBC DBA
+Weekly,Median,2011-04-11,DBE DBP
+Weekly,Median,2011-04-18,DBE DBC
+Weekly,Median,2011-04-25,DBC DBA
+Weekly,Median,2011-05-02,DBO DBC
+Weekly,Median,2011-05-09,DBC DBP
+Weekly,Median,2011-05-16,DBO DBB
+Weekly,Median,2011-05-23,DBP DBO
+Weekly,Median,2011-05-31,DBC DBE
+Weekly,Median,2011-06-06,DBA DBO
+Weekly,Median,2011-06-13,DBA DBP
+Weekly,Median,2011-06-20,DBA DBC
+Weekly,Median,2011-06-27,DBA DBP
+Weekly,Median,2011-07-05,DBO DBC
+Weekly,Median,2011-07-11,DBC DBA
+Weekly,Median,2011-07-18,DBE DBO
+Weekly,Median,2011-07-25,DBP DBC
+Weekly,Median,2011-08-01,DBC DBA
+Weekly,Median,2011-08-08,DBC DBE
+Weekly,Median,2011-08-15,DBC DBB
+Weekly,Median,2011-08-22,DBC DBE
+Weekly,Median,2011-08-29,DBB DBC
+Weekly,Median,2011-09-06,DBC DBB
+Weekly,Median,2011-09-12,DBC DBP
+Weekly,Median,2011-09-19,DBB DBC
+Weekly,Median,2011-09-26,DBC DBO
+Weekly,Median,2011-10-03,DBE DBC
+Weekly,Median,2011-10-10,DBE DBC
+Weekly,Median,2011-10-17,DBO DBA
+Weekly,Median,2011-10-24,DBE DBC
+Weekly,Median,2011-10-31,DBO DBC
+Weekly,Median,2011-11-07,DBP DBC
+Weekly,Median,2011-11-14,DBE DBC
+Weekly,Median,2011-11-21,DBA DBE
+Weekly,Median,2011-11-28,DBC DBA
+Weekly,Median,2011-12-05,DBC DBP
+Weekly,Median,2011-12-12,DBC DBB
+Weekly,Median,2011-12-19,DBE DBB
+Weekly,Median,2011-12-27,DBE DBC
+Weekly,Median,2012-01-03,DBO DBB
+Weekly,Median,2012-01-09,DBP DBC
+Weekly,Median,2012-01-17,DBA DBC
+Weekly,Median,2012-01-23,DBA DBC
+Weekly,Median,2012-01-30,DBC DBE
+Weekly,Median,2012-02-06,DBA DBB
+Weekly,Median,2012-02-13,DBC DBP
+Weekly,Median,2012-02-21,DBA DBC
+Weekly,Median,2012-02-27,DBE DBP
+Weekly,Median,2012-03-05,DBC DBE
+Weekly,Median,2012-03-12,DBP DBC
+Weekly,Median,2012-03-19,DBB DBE
+Weekly,Median,2012-03-26,DBA DBE
+Weekly,Median,2012-04-02,DBA DBC
+Weekly,Median,2012-04-09,DBC DBA
+Weekly,Median,2012-04-16,DBE DBC
+Weekly,Median,2012-04-23,DBP DBA
+Weekly,Median,2012-04-30,DBP DBE
+Weekly,Median,2012-05-07,DBB DBC
+Weekly,Median,2012-05-14,DBC DBB
+Weekly,Median,2012-05-21,DBC DBB
+Weekly,Median,2012-05-29,DBO DBC
+Weekly,Median,2012-06-04,DBB DBC
+Weekly,Median,2012-06-11,DBC DBE
+Weekly,Median,2012-06-18,DBO DBE
+Weekly,Median,2012-06-25,DBB DBP
+Weekly,Median,2012-07-02,DBO DBC
+Weekly,Median,2012-07-09,DBE DBP
+Weekly,Median,2012-07-16,DBC DBA
+Weekly,Median,2012-07-23,DBO DBA
+Weekly,Median,2012-07-30,DBC DBO
+Weekly,Median,2012-08-06,DBC DBA
+Weekly,Median,2012-08-13,DBC DBP
+Weekly,Median,2012-08-20,DBC DBP
+Weekly,Median,2012-08-27,DBC DBA
+Weekly,Median,2012-09-04,DBE DBO
+Weekly,Median,2012-09-10,DBC DBO
+Weekly,Median,2012-09-17,DBE DBP
+Weekly,Median,2012-09-24,DBA DBC
+Weekly,Median,2012-10-01,DBP DBO
+Weekly,Median,2012-10-08,DBC DBB
+Weekly,Median,2012-10-15,DBC DBA
+Weekly,Median,2012-10-22,DBO DBC
+Weekly,Median,2012-10-31,DBA DBE
+Weekly,Median,2012-11-05,DBO DBC
+Weekly,Median,2012-11-12,DBC DBO
+Weekly,Median,2012-11-19,DBO DBC
+Weekly,Median,2012-11-26,DBC DBB
+Weekly,Median,2012-12-03,DBO DBC
+Weekly,Median,2012-12-10,DBP DBC
+Weekly,Median,2012-12-17,DBE DBC
+Weekly,Median,2012-12-24,DBC DBA
+Weekly,Median,2012-12-31,DBC DBP
+Weekly,Median,2013-01-07,DBE DBP
+Weekly,Median,2013-01-14,DBP DBE
+Weekly,Median,2013-01-22,DBP DBC
+Weekly,Median,2013-01-28,DBB DBC
+Weekly,Median,2013-02-04,DBC DBO
+Weekly,Median,2013-02-11,DBC DBP
+Weekly,Median,2013-02-19,DBE DBC
+Weekly,Median,2013-02-25,DBC DBE
+Weekly,Median,2013-03-04,DBC DBO
+Weekly,Median,2013-03-11,DBO DBP
+Weekly,Median,2013-03-18,DBC DBP
+Weekly,Median,2013-03-25,DBA DBB
+Weekly,Median,2013-04-01,DBC DBA
+Weekly,Median,2013-04-08,DBP DBC
+Weekly,Median,2013-04-15,DBE DBB
+Weekly,Median,2013-04-22,DBE DBC
+Weekly,Median,2013-04-29,DBE DBC
+Weekly,Median,2013-05-06,DBB DBC
+Weekly,Median,2013-05-13,DBB DBC
+Weekly,Median,2013-05-20,DBC DBA
+Weekly,Median,2013-05-28,DBA DBC
+Weekly,Median,2013-06-03,DBP DBC
+Weekly,Median,2013-06-10,DBC DBA
+Weekly,Median,2013-06-17,DBE DBC
+Weekly,Median,2013-06-24,DBC DBE
+Weekly,Median,2013-07-01,DBB DBC
+Weekly,Median,2013-07-08,DBC DBB
+Weekly,Median,2013-07-15,DBC DBO
+Weekly,Median,2013-07-22,DBP DBC
+Weekly,Median,2013-07-29,DBB DBC
+Weekly,Median,2013-08-05,DBE DBC
+Weekly,Median,2013-08-12,DBP DBC
+Weekly,Median,2013-08-19,DBE DBO
+Weekly,Median,2013-08-26,DBC DBO
+Weekly,Median,2013-09-03,DBC DBP
+Weekly,Median,2013-09-09,DBB DBE
+Weekly,Median,2013-09-16,DBE DBC
+Weekly,Median,2013-09-23,DBO DBC
+Weekly,Median,2013-09-30,DBP DBC
+Weekly,Median,2013-10-07,DBA DBC
+Weekly,Median,2013-10-14,DBB DBO
+Weekly,Median,2013-10-21,DBA DBE
+Weekly,Median,2013-10-28,DBA DBC
+Weekly,Median,2013-11-04,DBO DBC
+Weekly,Median,2013-11-11,DBE DBC
+Weekly,Median,2013-11-18,DBC DBA
+Weekly,Median,2013-11-25,DBB DBO
+Weekly,Median,2013-12-02,DBE DBC
+Weekly,Median,2013-12-09,DBB DBC
+Weekly,Median,2013-12-16,DBA DBC
+Weekly,Median,2013-12-23,DBC DBB
+Weekly,Median,2013-12-30,DBO DBC
+Weekly,Median,2014-01-06,DBB DBC
+Weekly,Median,2014-01-13,DBA DBC
+Weekly,Median,2014-01-21,DBP DBC
+Weekly,Median,2014-01-27,DBC DBP
+Weekly,Median,2014-02-03,DBE DBC
+Weekly,Median,2014-02-10,DBC DBP
+Weekly,Median,2014-02-18,DBC DBO
+Weekly,Median,2014-02-24,DBC DBE
+Weekly,Median,2014-03-03,DBC DBB
+Weekly,Median,2014-03-10,DBC DBO
+Weekly,Median,2014-03-17,DBC DBE
+Weekly,Median,2014-03-24,DBB DBC
+Weekly,Median,2014-03-31,DBO DBE
+Weekly,Median,2014-04-07,DBO DBC
+Weekly,Median,2014-04-14,DBB DBA
+Weekly,Median,2014-04-21,DBC DBA
+Weekly,Median,2014-04-28,DBB DBC
+Weekly,Median,2014-05-05,DBO DBC
+Weekly,Median,2014-05-12,DBE DBP
+Weekly,Median,2014-05-19,DBB DBC
+Weekly,Median,2014-05-27,DBE DBC
+Weekly,Median,2014-06-02,DBA DBO
+Weekly,Median,2014-06-09,DBC DBE
+Weekly,Median,2014-06-16,DBP DBC
+Weekly,Median,2014-06-23,DBC DBO
+Weekly,Median,2014-06-30,DBA DBO
+Weekly,Median,2014-07-07,DBC DBO
+Weekly,Median,2014-07-14,DBO DBC
+Weekly,Median,2014-07-21,DBB DBE
+Weekly,Median,2014-07-28,DBO DBC
+Weekly,Median,2014-08-04,DBB DBC
+Weekly,Median,2014-08-11,DBC DBO
+Weekly,Median,2014-08-18,DBC DBB
+Weekly,Median,2014-08-25,DBE DBO
+Weekly,Median,2014-09-02,DBE DBC
+Weekly,Median,2014-09-08,DBP DBC
+Weekly,Median,2014-09-15,DBB DBP
+Weekly,Median,2014-09-22,DBC DBA
+Weekly,Median,2014-09-29,DBE DBP
+Weekly,Median,2014-10-06,DBP DBC
+Weekly,Median,2014-10-13,DBB DBC
+Weekly,Median,2014-10-20,DBB DBC
+Weekly,Median,2014-10-27,DBP DBE
+Weekly,Median,2014-11-03,DBE DBA
+Weekly,Median,2014-11-10,DBA DBE
+Weekly,Median,2014-11-17,DBB DBC
+Weekly,Median,2014-11-24,DBP DBE
+Weekly,Median,2014-12-01,DBP DBC
+Weekly,Median,2014-12-08,DBA DBC
+Weekly,Median,2014-12-15,DBB DBC
+Weekly,Median,2014-12-22,DBC DBE
+Weekly,Median,2014-12-29,DBC DBB
+Weekly,Median,2015-01-05,DBA DBC
+Weekly,Median,2015-01-12,DBB DBC
+Weekly,Median,2015-01-20,DBC DBE
+Weekly,Median,2015-01-26,DBB DBA
+Weekly,Median,2015-02-02,DBB DBC
+Weekly,Median,2015-02-09,DBC DBB
+Weekly,Median,2015-02-17,DBO DBA
+Weekly,Median,2015-02-23,DBE DBB
+Weekly,Median,2015-03-02,DBB DBC
+Weekly,Median,2015-03-09,DBB DBE
+Weekly,Median,2015-03-16,DBA DBC
+Weekly,Median,2015-03-23,DBA DBC
+Weekly,Median,2015-03-30,DBB DBE
+Weekly,Median,2015-04-06,DBC DBB
+Weekly,Median,2015-04-13,DBB DBC
+Weekly,Median,2015-04-20,DBC DBB
+Weekly,Median,2015-04-27,DBA DBC
+Weekly,Median,2015-05-04,DBO DBC
+Weekly,Median,2015-05-11,DBC DBB
+Weekly,Median,2015-05-18,DBE DBC
+Weekly,Median,2015-05-26,DBP DBA
+Weekly,Median,2015-06-01,DBE DBP
+Weekly,Median,2015-06-08,DBC DBB
+Weekly,Median,2015-06-15,DBP DBC
+Weekly,Median,2015-06-22,DBA DBC
+Weekly,Median,2015-06-29,DBB DBO
+Weekly,Median,2015-07-06,DBB DBP
+Weekly,Median,2015-07-13,DBB DBC
+Weekly,Median,2015-07-20,DBC DBE
+Weekly,Median,2015-07-27,DBB DBO
+Weekly,Median,2015-08-03,DBB DBO
+Weekly,Median,2015-08-10,DBB DBC
+Weekly,Median,2015-08-17,DBC DBA
+Weekly,Median,2015-08-24,DBA DBC
+Weekly,Median,2015-08-31,DBC DBB
+Weekly,Median,2015-09-08,DBO DBP
+Weekly,Median,2015-09-14,DBC DBP
+Weekly,Median,2015-09-21,DBA DBC
+Weekly,Median,2015-09-28,DBO DBC
+Weekly,Median,2015-10-05,DBC DBP
+Weekly,Median,2015-10-12,DBB DBC
+Weekly,Median,2015-10-19,DBB DBC
+Weekly,Median,2015-10-26,DBC DBB
+Weekly,Median,2015-11-02,DBC DBA
+Weekly,Median,2015-11-09,DBC DBA
+Weekly,Median,2015-11-16,DBB DBC
+Weekly,Median,2015-11-23,DBE DBP
+Weekly,Median,2015-11-30,DBC DBB
+Weekly,Median,2015-12-07,DBB DBC
+Weekly,Median,2015-12-14,DBA DBC
+Weekly,Median,2015-12-21,DBP DBC
+Weekly,Median,2015-12-28,DBB DBP
+Weekly,Median,2016-01-04,DBC DBE
+Weekly,Median,2016-01-11,DBC DBB
+Weekly,Median,2016-01-19,DBB DBC
+Weekly,Median,2016-01-25,DBC DBB
+Weekly,Median,2016-02-01,DBB DBC
+Weekly,Median,2016-02-08,DBA DBC
+Weekly,Median,2016-02-16,DBC DBA
+Weekly,Median,2016-02-22,DBC DBO
+Weekly,Median,2016-02-29,DBO DBA
+Weekly,Median,2016-03-07,DBC DBB
+Weekly,Median,2016-03-14,DBA DBC
+Weekly,Median,2016-03-21,DBC DBO
+Weekly,Median,2016-03-28,DBC DBO
+Weekly,Median,2016-04-04,DBA DBC
+Weekly,Median,2016-04-11,DBC DBP
+Weekly,Median,2016-04-18,DBE DBO
+Weekly,Median,2016-04-25,DBB DBC
+Weekly,Median,2016-05-02,DBE DBO
+Weekly,Median,2016-05-09,DBO DBC
+Weekly,Median,2016-05-16,DBC DBA
+Weekly,Median,2016-05-23,DBC DBA
+Weekly,Median,2016-05-31,DBE DBA
+Weekly,Median,2016-06-06,DBB DBC
+Weekly,Median,2016-06-13,DBC DBE
+Weekly,Median,2016-06-20,DBC DBB
+Weekly,Median,2016-06-27,DBE DBO
+Weekly,Median,2016-07-05,DBO DBP
+Weekly,Median,2016-07-11,DBA DBC
+Weekly,Median,2016-07-18,DBE DBC
+Weekly,Median,2016-07-25,DBC DBA
+Weekly,Median,2016-08-01,DBA DBC
+Weekly,Median,2016-08-08,DBE DBC
+Weekly,Median,2016-08-15,DBC DBP
+Weekly,Median,2016-08-22,DBC DBB
+Weekly,Median,2016-08-29,DBA DBC
+Weekly,Median,2016-09-06,DBA DBC
+Weekly,Median,2016-09-12,DBC DBA
+Weekly,Median,2016-09-19,DBP DBC
+Weekly,Median,2016-09-26,DBC DBO
+Weekly,Median,2016-10-03,DBC DBB
+Weekly,Median,2016-10-10,DBC DBA
+Weekly,Median,2016-10-17,DBA DBC
+Weekly,Median,2016-10-24,DBE DBA
+Weekly,Median,2016-10-31,DBP DBC
+Weekly,Median,2016-11-07,DBA DBC
+Weekly,Median,2016-11-14,DBO DBC
+Weekly,Median,2016-11-21,DBC DBA
+Weekly,Median,2016-11-28,DBC DBO
+Weekly,Median,2016-12-05,DBC DBP
+Weekly,Median,2016-12-12,DBC DBO
+Weekly,Median,2016-12-19,DBE DBC
+Weekly,Median,2016-12-27,DBC DBP
+Weekly,Median,2017-01-03,DBP DBO
+Weekly,Median,2017-01-09,DBB DBC
+Weekly,Median,2017-01-17,DBA DBC
+Weekly,Median,2017-01-23,DBC DBO
+Weekly,Median,2017-01-30,DBC DBE
+Weekly,Median,2017-02-06,DBE DBC
+Weekly,Median,2017-02-13,DBC DBA
+Weekly,Median,2017-02-21,DBB DBC
+Weekly,Median,2017-02-27,DBO DBE
+Weekly,Median,2017-03-06,DBO DBC
+Weekly,Median,2017-03-13,DBP DBC
+Weekly,Median,2017-03-20,DBA DBC
+Weekly,Median,2017-03-27,DBC DBB
+Weekly,Median,2017-04-03,DBC DBP
+Weekly,Median,2017-04-10,DBC DBP
+Weekly,Median,2017-04-17,DBE DBC
+Weekly,Median,2017-04-24,DBA DBC
+Weekly,Median,2017-05-01,DBC DBO
+Weekly,Median,2017-05-08,DBC DBP
+Weekly,Median,2017-05-15,DBC DBA
+Weekly,Median,2017-05-22,DBB DBC
+Weekly,Median,2017-05-30,DBC DBE
+Weekly,Median,2017-06-05,DBB DBC
+Weekly,Median,2017-06-12,DBC DBP
+Weekly,Median,2017-06-19,DBP DBE
+Weekly,Median,2017-06-26,DBC DBE
+Weekly,Median,2017-07-03,DBC DBA
+Weekly,Median,2017-07-10,DBC DBP
+Weekly,Median,2017-07-17,DBC DBP
+Weekly,Median,2017-07-24,DBB DBC
+Weekly,Median,2017-07-31,DBC DBB
+Weekly,Median,2017-08-07,DBE DBC
+Weekly,Median,2017-08-14,DBC DBE
+Weekly,Median,2017-08-21,DBC DBP
+Weekly,Median,2017-08-28,DBA DBC
+Weekly,Median,2017-09-05,DBE DBC
+Weekly,Median,2017-09-11,DBE DBC
+Weekly,Median,2017-09-18,DBC DBA
+Weekly,Median,2017-09-25,DBC DBO
+Weekly,Median,2017-10-02,DBE DBC
+Weekly,Median,2017-10-09,DBP DBC
+Weekly,Median,2017-10-16,DBP DBC
+Weekly,Median,2017-10-23,DBC DBA
+Weekly,Median,2017-10-30,DBC DBA
+Weekly,Median,2017-11-06,DBC DBA
+Weekly,Median,2017-11-13,DBC DBP
+Weekly,Median,2017-11-20,DBC DBO
+Weekly,Median,2017-11-27,DBE DBC
+Weekly,Median,2017-12-04,DBE DBC
+Weekly,Median,2017-12-11,DBC DBP
+Weekly,Median,2017-12-18,DBO DBA
+Weekly,Median,2017-12-26,DBC DBO
+Weekly,Median,2018-01-02,DBC DBP
+Weekly,Median,2018-01-08,DBE DBC
+Weekly,Median,2018-01-16,DBC DBP
+Weekly,Median,2018-01-22,DBC DBB
+Weekly,Median,2018-01-29,DBC DBB
+Weekly,Median,2018-02-05,DBO DBC
+Weekly,Median,2018-02-12,DBB DBC
+Weekly,Median,2018-02-20,DBE DBC
+Weekly,Median,2018-02-26,DBC DBA
+Weekly,Median,2018-03-05,DBC DBB
+Weekly,Median,2018-03-12,DBC DBP
+Weekly,Median,2018-03-19,DBC DBA
+Weekly,Median,2018-03-26,DBP DBC
+Weekly,Median,2018-04-02,DBE DBA
+Weekly,Median,2018-04-09,DBA DBC
+Weekly,Median,2018-04-16,DBC DBB
+Weekly,Median,2018-04-23,DBE DBC
+Weekly,Median,2018-04-30,DBO DBC
+Weekly,Median,2018-05-07,DBC DBB
+Weekly,Median,2018-05-14,DBC DBP
+Weekly,Median,2018-05-21,DBO DBA
+Weekly,Median,2018-05-29,DBB DBC
+Weekly,Median,2018-06-04,DBP DBC
+Weekly,Median,2018-06-11,DBO DBE
+Weekly,Median,2018-06-18,DBO DBE
+Weekly,Median,2018-06-25,DBC DBP
+Weekly,Median,2018-07-02,DBC DBA
+Weekly,Median,2018-07-09,DBO DBE
+Weekly,Median,2018-07-16,DBE DBC
+Weekly,Median,2018-07-23,DBC DBP
+Weekly,Median,2018-07-30,DBC DBB
+Weekly,Median,2018-08-06,DBB DBO
+Weekly,Median,2018-08-13,DBE DBO
+Weekly,Median,2018-08-20,DBE DBO
+Weekly,Median,2018-08-27,DBB DBC
+Weekly,Median,2018-09-04,DBC DBA
+Weekly,Median,2018-09-10,DBC DBE
+Weekly,Median,2018-09-17,DBC DBP
+Weekly,Median,2018-09-24,DBC DBE
+Weekly,Median,2018-10-01,DBC DBB
+Weekly,Median,2018-10-08,DBO DBE
+Weekly,Median,2018-10-15,DBB DBC
+Weekly,Median,2018-10-22,DBB DBC
+Weekly,Median,2018-10-29,DBB DBC
+Weekly,Median,2018-11-05,DBB DBC
+Weekly,Median,2018-11-12,DBP DBA
+Weekly,Median,2018-11-19,DBA DBC
+Weekly,Median,2018-11-26,DBB DBC
+Weekly,Median,2018-12-03,DBC DBP
+Weekly,Median,2018-12-10,DBC DBP
+Weekly,Median,2018-12-17,DBB DBC
+Weekly,Median,2018-12-24,DBA DBC
+Weekly,Median,2018-12-31,DBO DBC
+Weekly,Median,2019-01-07,DBC DBP
+Weekly,Median,2019-01-14,DBC DBA
+Weekly,Median,2019-01-22,DBB DBC
+Weekly,Median,2019-01-28,DBC DBO
+Weekly,Median,2019-02-04,DBE DBB
+Weekly,Median,2019-02-11,DBA DBC
+Weekly,Median,2019-02-19,DBC DBP
+Weekly,Median,2019-02-25,DBC DBO
+Weekly,Median,2019-03-04,DBA DBC
+Weekly,Median,2019-03-11,DBE DBC
+Weekly,Median,2019-03-18,DBB DBC
+Weekly,Median,2019-03-25,DBC DBB
+Weekly,Median,2019-04-01,DBE DBC
+Weekly,Median,2019-04-08,DBA DBC
+Weekly,Median,2019-04-15,DBC DBB
+Weekly,Median,2019-04-22,DBC DBA
+Weekly,Median,2019-04-29,DBC DBB
+Weekly,Median,2019-05-06,DBC DBA
+Weekly,Median,2019-05-13,DBE DBC
+Weekly,Median,2019-05-20,DBC DBE
+Weekly,Median,2019-05-28,DBB DBC
+Weekly,Median,2019-06-03,DBB DBC
+Weekly,Median,2019-06-10,DBE DBC
+Weekly,Median,2019-06-17,DBB DBP
+Weekly,Median,2019-06-24,DBP DBC
+Weekly,Median,2019-07-01,DBE DBC
+Weekly,Median,2019-07-08,DBA DBC
+Weekly,Median,2019-07-15,DBC DBA
+Weekly,Median,2019-07-22,DBA DBC
+Weekly,Median,2019-07-29,DBP DBC
+Weekly,Median,2019-08-05,DBE DBO
+Weekly,Median,2019-08-12,DBB DBC
+Weekly,Median,2019-08-19,DBO DBE
+Weekly,Median,2019-08-26,DBC DBA
+Weekly,Median,2019-09-03,DBE DBA
+Weekly,Median,2019-09-09,DBB DBC
+Weekly,Median,2019-09-16,DBC DBE
+Weekly,Median,2019-09-23,DBC DBP
+Weekly,Median,2019-09-30,DBP DBC
+Weekly,Median,2019-10-07,DBB DBC
+Weekly,Median,2019-10-14,DBB DBC
+Weekly,Median,2019-10-21,DBA DBC
+Weekly,Median,2019-10-28,DBC DBB
+Weekly,Median,2019-11-04,DBP DBE
+Weekly,Median,2019-11-11,DBA DBB
+Weekly,Median,2019-11-18,DBP DBA
+Weekly,Median,2019-11-25,DBC DBP
+Weekly,Median,2019-12-02,DBP DBC
+Weekly,Median,2019-12-09,DBC DBA
+Weekly,Median,2019-12-16,DBP DBO
+Weekly,Median,2019-12-23,DBO DBC
+Weekly,Median,2019-12-30,DBE DBC
+Weekly,Median,2020-01-06,DBE DBC
+Weekly,Median,2020-01-13,DBP DBC
+Weekly,Median,2020-01-21,DBP DBO
+Weekly,Median,2020-01-27,DBB DBC
+Weekly,Median,2020-02-03,DBA DBE
+Weekly,Median,2020-02-10,DBC DBE
+Weekly,Median,2020-02-18,DBC DBA
+Weekly,Median,2020-02-24,DBO DBE
+Weekly,Median,2020-03-02,DBP DBC
+Weekly,Median,2020-03-09,DBA DBC
+Weekly,Median,2020-03-16,DBC DBP
+Weekly,Median,2020-03-23,DBC DBB
+Weekly,Median,2020-03-30,DBC DBE
+Weekly,Median,2020-04-06,DBC DBB
+Weekly,Median,2020-04-13,DBA DBB
+Weekly,Median,2020-04-20,DBA DBC
+Weekly,Median,2020-04-27,DBA DBC
+Weekly,Median,2020-05-04,DBO DBC
+Weekly,Median,2020-05-11,DBC DBB
+Weekly,Median,2020-05-18,DBE DBC
+Weekly,Median,2020-05-26,DBC DBB
+Weekly,Median,2020-06-01,DBC DBB
+Weekly,Median,2020-06-08,DBC DBB
+Weekly,Median,2020-06-15,DBA DBC
+Weekly,Median,2020-06-22,DBC DBP
+Weekly,Median,2020-06-29,DBC DBA
+Weekly,Median,2020-07-06,DBA DBC
+Weekly,Median,2020-07-13,DBC DBE
+Weekly,Median,2020-07-20,DBO DBC
+Weekly,Median,2020-07-27,DBC DBO
+Weekly,Median,2020-08-03,DBB DBC
+Weekly,Median,2020-08-10,DBE DBC
+Weekly,Median,2020-08-17,DBO DBB
+Weekly,Median,2020-08-24,DBA DBP
+Weekly,Median,2020-08-31,DBE DBO
+Weekly,Median,2020-09-08,DBP DBC
+Weekly,Median,2020-09-14,DBB DBC
+Weekly,Median,2020-09-21,DBC DBB
+Weekly,Median,2020-09-28,DBO DBC
+Weekly,Median,2020-10-05,DBB DBC
+Weekly,Median,2020-10-12,DBC DBB
+Weekly,Median,2020-10-19,DBE DBC
+Weekly,Median,2020-10-26,DBP DBC
+Weekly,Median,2020-11-02,DBA DBC
+Weekly,Median,2020-11-09,DBB DBC
+Weekly,Median,2020-11-16,DBC DBA
+Weekly,Median,2020-11-23,DBE DBA
+Weekly,Median,2020-11-30,DBC DBA
+Weekly,Median,2020-12-07,DBO DBE
+Weekly,Median,2020-12-14,DBO DBA
+Weekly,Median,2020-12-21,DBP DBC
+Weekly,Median,2020-12-28,DBC DBB
+Weekly,Median,2021-01-04,DBC DBO
+Weekly,Median,2021-01-11,DBC DBB
+Weekly,Median,2021-01-19,DBE DBO
+Weekly,Median,2021-01-25,DBO DBE
+Weekly,Median,2021-02-01,DBP DBE
+Weekly,Median,2021-02-08,DBC DBB
+Weekly,Median,2021-02-16,DBE DBC
+Weekly,Median,2021-02-22,DBC DBE
+Weekly,Median,2021-03-01,DBA DBC
+Weekly,Median,2021-03-08,DBC DBB
+Weekly,Median,2021-03-15,DBB DBA
+Weekly,Median,2021-03-22,DBA DBC
+Weekly,Median,2021-03-29,DBO DBB
+Weekly,Median,2021-04-05,DBC DBP
+Weekly,Median,2021-04-12,DBP DBC
+Weekly,Median,2021-04-19,DBC DBP
+Weekly,Median,2021-04-26,DBC DBP
+Weekly,Median,2021-05-03,DBC DBO
+Weekly,Median,2021-05-10,DBC DBP
+Weekly,Median,2021-05-17,DBP DBC
+Weekly,Median,2021-05-24,DBC DBE
+Weekly,Median,2021-06-01,DBE DBC
+Weekly,Median,2021-06-07,DBC DBA
+Weekly,Median,2021-06-14,DBC DBE
+Weekly,Median,2021-06-21,DBC DBA
+Weekly,Median,2021-06-28,DBE DBC
+Weekly,Median,2021-07-06,DBE DBO
+Weekly,Median,2021-07-12,DBO DBE
+Weekly,Median,2021-07-19,DBC DBB
+Weekly,Median,2021-07-26,DBE DBC
+Weekly,Median,2021-08-02,DBB DBC
+Weekly,Median,2021-08-09,DBC DBP
+Weekly,Median,2021-08-16,DBP DBC
+Weekly,Median,2021-08-23,DBB DBC
+Weekly,Median,2021-08-30,DBC DBB
+Weekly,Median,2021-09-07,DBP DBB
+Weekly,Median,2021-09-13,DBO DBC
+Weekly,Median,2021-09-20,DBC DBA
+Weekly,Median,2021-09-27,DBC DBB
+Weekly,Median,2021-10-04,DBC DBO
+Weekly,Median,2021-10-11,DBB DBC
+Weekly,Median,2021-10-18,DBO DBC
+Weekly,Median,2021-10-25,DBE DBC
+Weekly,Median,2021-11-01,DBC DBO
+Weekly,Median,2021-11-08,DBC DBE
+Weekly,Median,2021-11-15,DBA DBC
+Weekly,Median,2021-11-22,DBP DBC
+Weekly,Median,2021-11-29,DBC DBP
+Weekly,Median,2021-12-06,DBA DBC
+Weekly,Median,2021-12-13,DBC DBB
+Weekly,Median,2021-12-20,DBA DBC
+Weekly,Median,2021-12-27,DBO DBC
+Weekly,Median,2022-01-03,DBE DBC
+Weekly,Median,2022-01-10,DBC DBB
+Weekly,Median,2022-01-18,DBC DBP
+Weekly,Median,2022-01-24,DBP DBC
+Weekly,Median,2022-01-31,DBO DBA
+Weekly,Median,2022-02-07,DBC DBA
+Weekly,Median,2022-02-14,DBC DBO
+Weekly,Median,2022-02-22,DBC DBE
+Weekly,Median,2022-02-28,DBC DBO
+Weekly,Median,2022-03-07,DBO DBB
+Weekly,Median,2022-03-14,DBC DBO
+Weekly,Median,2022-03-21,DBA DBO
+Weekly,Median,2022-03-28,DBO DBB
+Weekly,Median,2022-04-04,DBP DBA
+Weekly,Median,2022-04-11,DBO DBE
+Weekly,Median,2022-04-18,DBO DBP
+Weekly,Median,2022-04-25,DBP DBC
+Weekly,Median,2022-05-02,DBO DBA
+Weekly,Median,2022-05-09,DBC DBA
+Weekly,Median,2022-05-16,DBO DBE
+Weekly,Median,2022-05-23,DBA DBC
+Weekly,Median,2022-05-31,DBC DBB
+Weekly,Median,2022-06-06,DBC DBB
+Weekly,Median,2022-06-13,DBC DBP
+Weekly,Median,2022-06-21,DBC DBB
+Weekly,Median,2022-06-27,DBC DBO
+Weekly,Median,2022-07-05,DBE DBC
+Weekly,Median,2022-07-11,DBC DBP
+Weekly,Median,2022-07-18,DBA DBC
+Weekly,Median,2022-07-25,DBP DBE
+Weekly,Median,2022-08-01,DBC DBA
+Weekly,Median,2022-08-08,DBA DBC
+Weekly,Median,2022-08-15,DBC DBA
+Weekly,Median,2022-08-22,DBO DBB
+Weekly,Median,2022-08-29,DBE DBO
+Weekly,Median,2022-09-06,DBC DBE
+Weekly,Median,2022-09-12,DBP DBC
+Weekly,Median,2022-09-19,DBP DBO
+Weekly,Median,2022-09-26,DBC DBB
+Weekly,Median,2022-10-03,DBE DBC
+Weekly,Median,2022-10-10,DBC DBP
+Weekly,Median,2022-10-17,DBC DBE
+Weekly,Median,2022-10-24,DBO DBA
+Weekly,Median,2022-10-31,DBC DBP
+Weekly,Median,2022-11-07,DBO DBC
+Weekly,Median,2022-11-14,DBA DBC
+Weekly,Median,2022-11-21,DBB DBC
+Weekly,Median,2022-11-28,DBC DBB
+Weekly,Median,2022-12-05,DBP DBC
+Weekly,Median,2022-12-12,DBA DBC
+Weekly,Median,2022-12-19,DBA DBC
+Weekly,Median,2022-12-27,DBA DBC
+Weekly,Median,2023-01-03,DBE DBC
+Weekly,Median,2023-01-09,DBA DBC
+Weekly,Median,2023-01-17,DBE DBC
+Weekly,Median,2023-01-23,DBO DBC
+Weekly,Median,2023-01-30,DBP DBC
+Weekly,Median,2023-02-06,DBB DBC
+Weekly,Median,2023-02-13,DBC DBA
+Weekly,Median,2023-02-21,DBP DBC
+Weekly,Median,2023-02-27,DBC DBA
+Weekly,Median,2023-03-06,DBO DBB
+Weekly,Median,2023-03-13,DBB DBC
+Weekly,Median,2023-03-20,DBB DBC
+Weekly,Median,2023-03-27,DBE DBC
+Weekly,Median,2023-04-03,DBC DBA
+Weekly,Median,2023-04-10,DBP DBC
+Weekly,Median,2023-04-17,DBE DBC
+Weekly,Median,2023-04-24,DBB DBC
+Weekly,Median,2023-05-01,DBC DBO
+Weekly,Median,2023-05-08,DBB DBC
+Weekly,Median,2023-05-15,DBO DBP
+Weekly,Median,2023-05-22,DBC DBB
+Weekly,Median,2023-05-30,DBC DBA
+Weekly,Median,2023-06-05,DBB DBC
+Weekly,Median,2023-06-12,DBP DBC
+Weekly,Median,2023-06-20,DBE DBO
+Weekly,Median,2023-06-26,DBC DBP
+Weekly,Median,2023-07-03,DBP DBB
+Weekly,Median,2023-07-10,DBC DBP
+Weekly,Median,2023-07-17,DBP DBO
+Weekly,Median,2023-07-24,DBA DBC
+Weekly,Median,2023-07-31,DBB DBC
+Weekly,Median,2023-08-07,DBB DBC
+Weekly,Median,2023-08-14,DBC DBA
+Weekly,Median,2023-08-21,DBC DBE
+Weekly,Median,2023-08-28,DBA DBC
+Weekly,Median,2023-09-05,DBB DBC
+Weekly,Median,2023-09-11,DBC DBA
+Weekly,Median,2023-09-18,DBA DBB
+Weekly,Median,2023-09-25,DBC DBO
+Weekly,Median,2023-10-02,DBC DBE
+Weekly,Median,2023-10-09,DBB DBC
+Weekly,Median,2023-10-16,DBP DBC
+Weekly,Median,2023-10-23,DBE DBC
+Weekly,Median,2023-10-30,DBA DBO
+Weekly,Median,2023-11-06,DBP DBC
+Weekly,Median,2023-11-13,DBC DBP
+Weekly,Median,2023-11-20,DBA DBC
+Weekly,Median,2023-11-27,DBC DBE
+Weekly,Median,2023-12-04,DBB DBC
+Weekly,Median,2023-12-11,DBC DBE
+Weekly,Median,2023-12-18,DBE DBP
+Weekly,Median,2023-12-26,DBC DBO
+Weekly,Median,2024-01-02,DBA DBC
+Weekly,Median,2024-01-08,DBC DBA
+Weekly,Median,2024-01-16,DBP DBC
+Weekly,Median,2024-01-22,DBC DBB
+Weekly,Median,2024-01-29,DBB DBC
+Weekly,Median,2024-02-05,DBB DBC
+Weekly,Median,2024-02-12,DBC DBA
+Weekly,Median,2024-02-20,DBP DBC
+Weekly,Median,2024-02-26,DBB DBC
+Weekly,Median,2024-03-04,DBO DBC
+Weekly,Median,2024-03-11,DBA DBC
+Weekly,Median,2024-03-18,DBE DBB
+Weekly,Median,2024-03-25,DBP DBC
+Weekly,Median,2024-04-01,DBO DBC
+Weekly,Median,2024-04-08,DBE DBO
+Weekly,Median,2024-04-15,DBP DBO
+Weekly,Median,2024-04-22,DBP DBC
+Weekly,Median,2024-04-29,DBC DBB
+Weekly,Median,2024-05-06,DBC DBE
+Weekly,Median,2024-05-13,DBC DBO
+Weekly,Median,2024-05-20,DBE DBO
+Weekly,Median,2024-05-28,DBB DBE
+Weekly,Median,2024-06-03,DBP DBE
+Weekly,Median,2024-06-10,DBP DBC
+Weekly,Median,2024-06-17,DBP DBC
+Weekly,Median,2024-06-24,DBB DBC
+Weekly,Median,2024-07-01,DBE DBC
+Weekly,Median,2024-07-08,DBC DBO
+Weekly,Median,2024-07-15,DBO DBB
+Weekly,Median,2024-07-22,DBO DBA
+Weekly,Median,2024-07-29,DBP DBC
+Weekly,Median,2024-08-05,DBC DBA
+Weekly,Median,2024-08-12,DBE DBC
+Weekly,Median,2024-08-19,DBC DBO
+Weekly,Median,2024-08-26,DBP DBC
+Weekly,Median,2024-09-03,DBP DBB
+Weekly,Median,2024-09-09,DBC DBB
+Weekly,Median,2024-09-16,DBA DBC
+Weekly,Median,2024-09-23,DBC DBP
+Weekly,Median,2024-09-30,DBP DBC
+Weekly,Median,2024-10-07,DBC DBB
+Weekly,Median,2024-10-14,DBE DBC
+Weekly,Median,2024-10-21,DBA DBC
+Weekly,Median,2024-10-28,DBC DBP
+Weekly,Median,2024-11-04,DBB DBC
+Weekly,Median,2024-11-11,DBC DBA
+Weekly,Median,2024-11-18,DBE DBC
+Weekly,Median,2024-11-25,DBE DBC
+Weekly,Median,2024-12-02,DBC DBP
+Weekly,Median,2024-12-09,DBP DBC
+Weekly,Median,2024-12-16,DBC DBA
+Weekly,Median,2024-12-23,DBE DBO
+Weekly,Median,2024-12-30,DBE DBC
+Weekly,Median,2025-01-06,DBA DBC
+Weekly,Median,2025-01-13,DBC DBP
+Weekly,Median,2025-01-21,DBE DBC
+Weekly,Median,2025-01-27,DBC DBB
+Weekly,Median,2025-02-03,DBC DBO
+Weekly,Median,2025-02-10,DBC DBA
+Weekly,Median,2025-02-18,DBC DBP
+Weekly,Median,2025-02-24,DBC DBE
+Weekly,Median,2025-03-03,DBB DBC
+Weekly,Median,2025-03-10,DBA DBC
+Weekly,Median,2025-03-17,DBC DBO
+Weekly,Median,2025-03-24,DBA DBC
+Weekly,Median,2025-03-31,DBO DBC
+Weekly,Median,2025-04-07,DBC DBE
+Weekly,Median,2025-04-14,DBA DBC
+Weekly,Median,2025-04-21,DBP DBC
+Weekly,Median,2025-04-28,DBE DBC
+Weekly,Median,2025-05-05,DBP DBC
+Weekly,Median,2025-05-12,DBE DBC
+Weekly,Median,2025-05-19,DBA DBB
+Weekly,Median,2025-05-27,DBB DBO
+Weekly,Median,2025-06-02,DBP DBO
+Weekly,Median,2025-06-09,DBC DBA
+Weekly,Median,2025-06-16,DBC DBP
+Weekly,Median,2025-06-23,DBC DBB
+Weekly,Median,2025-06-30,DBP DBC
+Weekly,Median,2025-07-07,DBC DBP
+Weekly,Median,2025-07-14,DBP DBC
+Weekly,Median,2025-07-21,DBC DBE
+Weekly,Median,2025-07-28,DBP DBO
+Weekly,Median,2025-08-04,DBP DBC
+Weekly,Median,2025-08-11,DBP DBC
+Weekly,Median,2025-08-18,DBB DBE
+Weekly,Median,2025-08-25,DBA DBC
+Weekly,Median,2025-09-02,DBC DBE
+Weekly,Median,2025-09-08,DBC DBE
+Weekly,Median,2025-09-15,DBC DBA
+Weekly,Median,2025-09-22,DBE DBC
+Weekly,Median,2025-09-29,DBP DBC
+Weekly,Median,2025-10-06,DBA DBC
+Weekly,Median,2025-10-13,DBA DBC
+Weekly,Median,2025-10-20,DBB DBC
+Weekly,Median,2025-10-27,DBC DBB
+Weekly,Median,2025-11-03,DBC DBA
+Weekly,Median,2025-11-10,DBP DBA
+Weekly,Median,2025-11-17,DBC DBO
+Weekly,Median,2025-11-24,DBB DBC
+Weekly,Median,2025-12-01,DBO DBC
+Weekly,Median,2025-12-08,DBC DBO
+Weekly,Median,2025-12-15,DBB DBC
+Weekly,Median,2025-12-22,DBC DBO
+Weekly,Median,2025-12-29,DBC DBA
+Weekly,Losers,2008-01-02,DBA DBB
+Weekly,Losers,2008-01-07,DBE DBO
+Weekly,Losers,2008-01-14,DBE DBO
+Weekly,Losers,2008-01-22,DBC DBO
+Weekly,Losers,2008-01-28,DBA DBB
+Weekly,Losers,2008-02-04,DBO DBE
+Weekly,Losers,2008-02-11,DBB DBP
+Weekly,Losers,2008-02-19,DBB DBP
+Weekly,Losers,2008-02-25,DBO DBE
+Weekly,Losers,2008-03-03,DBC DBA
+Weekly,Losers,2008-03-10,DBP DBA
+Weekly,Losers,2008-03-17,DBE DBB
+Weekly,Losers,2008-03-24,DBP DBA
+Weekly,Losers,2008-03-31,DBO DBP
+Weekly,Losers,2008-04-07,DBE DBP
+Weekly,Losers,2008-04-14,DBB DBA
+Weekly,Losers,2008-04-21,DBP DBB
+Weekly,Losers,2008-04-28,DBP DBA
+Weekly,Losers,2008-05-05,DBB DBP
+Weekly,Losers,2008-05-12,DBA DBB
+Weekly,Losers,2008-05-19,DBC DBA
+Weekly,Losers,2008-05-27,DBA DBB
+Weekly,Losers,2008-06-02,DBB DBP
+Weekly,Losers,2008-06-09,DBP DBB
+Weekly,Losers,2008-06-16,DBB DBP
+Weekly,Losers,2008-06-23,DBO DBA
+Weekly,Losers,2008-06-30,DBP DBB
+Weekly,Losers,2008-07-07,DBA DBB
+Weekly,Losers,2008-07-14,DBC DBA
+Weekly,Losers,2008-07-21,DBE DBO
+Weekly,Losers,2008-07-28,DBE DBO
+Weekly,Losers,2008-08-04,DBB DBP
+Weekly,Losers,2008-08-11,DBO DBE
+Weekly,Losers,2008-08-18,DBO DBP
+Weekly,Losers,2008-08-25,DBO DBE
+Weekly,Losers,2008-09-02,DBC DBA
+Weekly,Losers,2008-09-08,DBA DBO
+Weekly,Losers,2008-09-15,DBO DBP
+Weekly,Losers,2008-09-22,DBA DBB
+Weekly,Losers,2008-09-29,DBA DBB
+Weekly,Losers,2008-10-06,DBC DBA
+Weekly,Losers,2008-10-13,DBA DBB
+Weekly,Losers,2008-10-20,DBE DBO
+Weekly,Losers,2008-10-27,DBO DBB
+Weekly,Losers,2008-11-03,DBE DBP
+Weekly,Losers,2008-11-10,DBB DBO
+Weekly,Losers,2008-11-17,DBO DBE
+Weekly,Losers,2008-11-24,DBE DBO
+Weekly,Losers,2008-12-01,DBP DBC
+Weekly,Losers,2008-12-08,DBO DBB
+Weekly,Losers,2008-12-15,DBE DBB
+Weekly,Losers,2008-12-22,DBE DBO
+Weekly,Losers,2008-12-29,DBE DBO
+Weekly,Losers,2009-01-05,DBA DBP
+Weekly,Losers,2009-01-12,DBO DBE
+Weekly,Losers,2009-01-20,DBC DBA
+Weekly,Losers,2009-01-26,DBE DBB
+Weekly,Losers,2009-02-02,DBO DBB
+Weekly,Losers,2009-02-09,DBE DBP
+Weekly,Losers,2009-02-17,DBE DBO
+Weekly,Losers,2009-02-23,DBE DBO
+Weekly,Losers,2009-03-02,DBA DBP
+Weekly,Losers,2009-03-09,DBA DBE
+Weekly,Losers,2009-03-16,DBP DBE
+Weekly,Losers,2009-03-23,DBA DBP
+Weekly,Losers,2009-03-30,DBP DBA
+Weekly,Losers,2009-04-06,DBE DBP
+Weekly,Losers,2009-04-13,DBC DBP
+Weekly,Losers,2009-04-20,DBC DBO
+Weekly,Losers,2009-04-27,DBE DBB
+Weekly,Losers,2009-05-04,DBE DBP
+Weekly,Losers,2009-05-11,DBB DBA
+Weekly,Losers,2009-05-18,DBE DBB
+Weekly,Losers,2009-05-26,DBP DBB
+Weekly,Losers,2009-06-01,DBA DBB
+Weekly,Losers,2009-06-08,DBA DBP
+Weekly,Losers,2009-06-15,DBP DBA
+Weekly,Losers,2009-06-22,DBA DBB
+Weekly,Losers,2009-06-29,DBC DBO
+Weekly,Losers,2009-07-06,DBC DBE
+Weekly,Losers,2009-07-13,DBO DBE
+Weekly,Losers,2009-07-20,DBP DBA
+Weekly,Losers,2009-07-27,DBP DBA
+Weekly,Losers,2009-08-03,DBO DBP
+Weekly,Losers,2009-08-10,DBC DBA
+Weekly,Losers,2009-08-17,DBO DBE
+Weekly,Losers,2009-08-24,DBP DBA
+Weekly,Losers,2009-08-31,DBE DBO
+Weekly,Losers,2009-09-08,DBA DBE
+Weekly,Losers,2009-09-14,DBE DBB
+Weekly,Losers,2009-09-21,DBP DBA
+Weekly,Losers,2009-09-28,DBE DBO
+Weekly,Losers,2009-10-05,DBA DBB
+Weekly,Losers,2009-10-12,DBE DBA
+Weekly,Losers,2009-10-19,DBB DBP
+Weekly,Losers,2009-10-26,DBA DBP
+Weekly,Losers,2009-11-02,DBE DBC
+Weekly,Losers,2009-11-09,DBE DBA
+Weekly,Losers,2009-11-16,DBO DBE
+Weekly,Losers,2009-11-23,DBO DBE
+Weekly,Losers,2009-11-30,DBO DBB
+Weekly,Losers,2009-12-07,DBA DBP
+Weekly,Losers,2009-12-14,DBE DBO
+Weekly,Losers,2009-12-21,DBP DBA
+Weekly,Losers,2009-12-28,DBP DBA
+Weekly,Losers,2010-01-04,DBB DBP
+Weekly,Losers,2010-01-11,DBB DBA
+Weekly,Losers,2010-01-19,DBE DBO
+Weekly,Losers,2010-01-25,DBE DBO
+Weekly,Losers,2010-02-01,DBC DBB
+Weekly,Losers,2010-02-08,DBP DBB
+Weekly,Losers,2010-02-16,DBP DBA
+Weekly,Losers,2010-02-22,DBP DBA
+Weekly,Losers,2010-03-01,DBE DBB
+Weekly,Losers,2010-03-08,DBC DBA
+Weekly,Losers,2010-03-15,DBC DBP
+Weekly,Losers,2010-03-22,DBE DBB
+Weekly,Losers,2010-03-29,DBC DBA
+Weekly,Losers,2010-04-05,DBP DBA
+Weekly,Losers,2010-04-12,DBO DBA
+Weekly,Losers,2010-04-19,DBB DBP
+Weekly,Losers,2010-04-26,DBA DBB
+Weekly,Losers,2010-05-03,DBC DBB
+Weekly,Losers,2010-05-10,DBE DBO
+Weekly,Losers,2010-05-17,DBE DBO
+Weekly,Losers,2010-05-24,DBO DBE
+Weekly,Losers,2010-06-01,DBB DBA
+Weekly,Losers,2010-06-07,DBO DBB
+Weekly,Losers,2010-06-14,DBA DBP
+Weekly,Losers,2010-06-21,DBC DBB
+Weekly,Losers,2010-06-28,DBE DBO
+Weekly,Losers,2010-07-06,DBO DBE
+Weekly,Losers,2010-07-12,DBA DBP
+Weekly,Losers,2010-07-19,DBP DBB
+Weekly,Losers,2010-07-26,DBP DBA
+Weekly,Losers,2010-08-02,DBO DBP
+Weekly,Losers,2010-08-09,DBE DBA
+Weekly,Losers,2010-08-16,DBO DBE
+Weekly,Losers,2010-08-23,DBO DBE
+Weekly,Losers,2010-08-30,DBC DBA
+Weekly,Losers,2010-09-07,DBE DBO
+Weekly,Losers,2010-09-13,DBP DBB
+Weekly,Losers,2010-09-20,DBO DBE
+Weekly,Losers,2010-09-27,DBA DBO
+Weekly,Losers,2010-10-04,DBB DBA
+Weekly,Losers,2010-10-11,DBE DBO
+Weekly,Losers,2010-10-18,DBO DBE
+Weekly,Losers,2010-10-25,DBE DBP
+Weekly,Losers,2010-11-01,DBO DBB
+Weekly,Losers,2010-11-08,DBP DBA
+Weekly,Losers,2010-11-15,DBC DBA
+Weekly,Losers,2010-11-22,DBO DBB
+Weekly,Losers,2010-11-29,DBP DBB
+Weekly,Losers,2010-12-06,DBA DBC
+Weekly,Losers,2010-12-13,DBA DBP
+Weekly,Losers,2010-12-20,DBE DBP
+Weekly,Losers,2010-12-27,DBB DBP
+Weekly,Losers,2011-01-03,DBE DBO
+Weekly,Losers,2011-01-10,DBA DBP
+Weekly,Losers,2011-01-18,DBB DBP
+Weekly,Losers,2011-01-24,DBO DBB
+Weekly,Losers,2011-01-31,DBC DBP
+Weekly,Losers,2011-02-07,DBE DBO
+Weekly,Losers,2011-02-14,DBO DBB
+Weekly,Losers,2011-02-22,DBC DBO
+Weekly,Losers,2011-02-28,DBB DBA
+Weekly,Losers,2011-03-07,DBA DBB
+Weekly,Losers,2011-03-14,DBA DBB
+Weekly,Losers,2011-03-21,DBP DBA
+Weekly,Losers,2011-03-28,DBP DBA
+Weekly,Losers,2011-04-04,DBP DBB
+Weekly,Losers,2011-04-11,DBC DBA
+Weekly,Losers,2011-04-18,DBO DBB
+Weekly,Losers,2011-04-25,DBB DBE
+Weekly,Losers,2011-05-02,DBA DBB
+Weekly,Losers,2011-05-09,DBE DBO
+Weekly,Losers,2011-05-16,DBP DBA
+Weekly,Losers,2011-05-23,DBE DBB
+Weekly,Losers,2011-05-31,DBA DBO
+Weekly,Losers,2011-06-06,DBB DBP
+Weekly,Losers,2011-06-13,DBB DBO
+Weekly,Losers,2011-06-20,DBE DBO
+Weekly,Losers,2011-06-27,DBC DBE
+Weekly,Losers,2011-07-05,DBA DBP
+Weekly,Losers,2011-07-11,DBO DBB
+Weekly,Losers,2011-07-18,DBA DBB
+Weekly,Losers,2011-07-25,DBE DBA
+Weekly,Losers,2011-08-01,DBE DBO
+Weekly,Losers,2011-08-08,DBO DBB
+Weekly,Losers,2011-08-15,DBE DBO
+Weekly,Losers,2011-08-22,DBB DBO
+Weekly,Losers,2011-08-29,DBE DBP
+Weekly,Losers,2011-09-06,DBO DBA
+Weekly,Losers,2011-09-12,DBA DBB
+Weekly,Losers,2011-09-19,DBP DBA
+Weekly,Losers,2011-09-26,DBB DBP
+Weekly,Losers,2011-10-03,DBO DBB
+Weekly,Losers,2011-10-10,DBP DBA
+Weekly,Losers,2011-10-17,DBP DBB
+Weekly,Losers,2011-10-24,DBP DBB
+Weekly,Losers,2011-10-31,DBE DBA
+Weekly,Losers,2011-11-07,DBA DBB
+Weekly,Losers,2011-11-14,DBB DBA
+Weekly,Losers,2011-11-21,DBC DBP
+Weekly,Losers,2011-11-28,DBP DBB
+Weekly,Losers,2011-12-05,DBE DBA
+Weekly,Losers,2011-12-12,DBP DBA
+Weekly,Losers,2011-12-19,DBO DBP
+Weekly,Losers,2011-12-27,DBB DBP
+Weekly,Losers,2012-01-03,DBC DBP
+Weekly,Losers,2012-01-09,DBB DBA
+Weekly,Losers,2012-01-17,DBO DBE
+Weekly,Losers,2012-01-23,DBO DBE
+Weekly,Losers,2012-01-30,DBA DBO
+Weekly,Losers,2012-02-06,DBP DBO
+Weekly,Losers,2012-02-13,DBB DBA
+Weekly,Losers,2012-02-21,DBP DBB
+Weekly,Losers,2012-02-27,DBC DBA
+Weekly,Losers,2012-03-05,DBO DBP
+Weekly,Losers,2012-03-12,DBB DBA
+Weekly,Losers,2012-03-19,DBO DBP
+Weekly,Losers,2012-03-26,DBC DBB
+Weekly,Losers,2012-04-02,DBE DBO
+Weekly,Losers,2012-04-09,DBB DBP
+Weekly,Losers,2012-04-16,DBA DBB
+Weekly,Losers,2012-04-23,DBC DBE
+Weekly,Losers,2012-04-30,DBO DBA
+Weekly,Losers,2012-05-07,DBE DBO
+Weekly,Losers,2012-05-14,DBO DBP
+Weekly,Losers,2012-05-21,DBE DBO
+Weekly,Losers,2012-05-29,DBP DBA
+Weekly,Losers,2012-06-04,DBE DBO
+Weekly,Losers,2012-06-11,DBB DBP
+Weekly,Losers,2012-06-18,DBC DBA
+Weekly,Losers,2012-06-25,DBO DBE
+Weekly,Losers,2012-07-02,DBB DBP
+Weekly,Losers,2012-07-09,DBO DBB
+Weekly,Losers,2012-07-16,DBB DBP
+Weekly,Losers,2012-07-23,DBP DBB
+Weekly,Losers,2012-07-30,DBA DBE
+Weekly,Losers,2012-08-06,DBP DBB
+Weekly,Losers,2012-08-13,DBB DBA
+Weekly,Losers,2012-08-20,DBA DBB
+Weekly,Losers,2012-08-27,DBE DBO
+Weekly,Losers,2012-09-04,DBC DBB
+Weekly,Losers,2012-09-10,DBE DBA
+Weekly,Losers,2012-09-17,DBO DBA
+Weekly,Losers,2012-09-24,DBE DBO
+Weekly,Losers,2012-10-01,DBB DBA
+Weekly,Losers,2012-10-08,DBA DBO
+Weekly,Losers,2012-10-15,DBP DBB
+Weekly,Losers,2012-10-22,DBP DBE
+Weekly,Losers,2012-10-31,DBB DBO
+Weekly,Losers,2012-11-05,DBP DBE
+Weekly,Losers,2012-11-12,DBB DBA
+Weekly,Losers,2012-11-19,DBP DBA
+Weekly,Losers,2012-11-26,DBO DBA
+Weekly,Losers,2012-12-03,DBE DBP
+Weekly,Losers,2012-12-10,DBO DBE
+Weekly,Losers,2012-12-17,DBP DBA
+Weekly,Losers,2012-12-24,DBB DBP
+Weekly,Losers,2012-12-31,DBA DBB
+Weekly,Losers,2013-01-07,DBC DBA
+Weekly,Losers,2013-01-14,DBC DBB
+Weekly,Losers,2013-01-22,DBA DBB
+Weekly,Losers,2013-01-28,DBA DBP
+Weekly,Losers,2013-02-04,DBP DBA
+Weekly,Losers,2013-02-11,DBO DBA
+Weekly,Losers,2013-02-19,DBA DBP
+Weekly,Losers,2013-02-25,DBO DBB
+Weekly,Losers,2013-03-04,DBB DBE
+Weekly,Losers,2013-03-11,DBA DBB
+Weekly,Losers,2013-03-18,DBA DBB
+Weekly,Losers,2013-03-25,DBC DBE
+Weekly,Losers,2013-04-01,DBP DBB
+Weekly,Losers,2013-04-08,DBE DBO
+Weekly,Losers,2013-04-15,DBO DBP
+Weekly,Losers,2013-04-22,DBO DBP
+Weekly,Losers,2013-04-29,DBB DBA
+Weekly,Losers,2013-05-06,DBP DBE
+Weekly,Losers,2013-05-13,DBA DBP
+Weekly,Losers,2013-05-20,DBB DBP
+Weekly,Losers,2013-05-28,DBE DBO
+Weekly,Losers,2013-06-03,DBO DBE
+Weekly,Losers,2013-06-10,DBB DBP
+Weekly,Losers,2013-06-17,DBA DBB
+Weekly,Losers,2013-06-24,DBO DBP
+Weekly,Losers,2013-07-01,DBA DBP
+Weekly,Losers,2013-07-08,DBA DBP
+Weekly,Losers,2013-07-15,DBE DBA
+Weekly,Losers,2013-07-22,DBO DBB
+Weekly,Losers,2013-07-29,DBA DBE
+Weekly,Losers,2013-08-05,DBA DBP
+Weekly,Losers,2013-08-12,DBO DBE
+Weekly,Losers,2013-08-19,DBB DBA
+Weekly,Losers,2013-08-26,DBA DBB
+Weekly,Losers,2013-09-03,DBO DBB
+Weekly,Losers,2013-09-09,DBC DBP
+Weekly,Losers,2013-09-16,DBB DBP
+Weekly,Losers,2013-09-23,DBA DBE
+Weekly,Losers,2013-09-30,DBO DBE
+Weekly,Losers,2013-10-07,DBB DBP
+Weekly,Losers,2013-10-14,DBA DBP
+Weekly,Losers,2013-10-21,DBB DBO
+Weekly,Losers,2013-10-28,DBE DBO
+Weekly,Losers,2013-11-04,DBA DBP
+Weekly,Losers,2013-11-11,DBB DBP
+Weekly,Losers,2013-11-18,DBP DBB
+Weekly,Losers,2013-11-25,DBA DBP
+Weekly,Losers,2013-12-02,DBO DBB
+Weekly,Losers,2013-12-09,DBA DBP
+Weekly,Losers,2013-12-16,DBO DBE
+Weekly,Losers,2013-12-23,DBA DBP
+Weekly,Losers,2013-12-30,DBE DBA
+Weekly,Losers,2014-01-06,DBE DBO
+Weekly,Losers,2014-01-13,DBE DBO
+Weekly,Losers,2014-01-21,DBE DBA
+Weekly,Losers,2014-01-27,DBA DBB
+Weekly,Losers,2014-02-03,DBP DBB
+Weekly,Losers,2014-02-10,DBA DBB
+Weekly,Losers,2014-02-18,DBE DBB
+Weekly,Losers,2014-02-24,DBP DBB
+Weekly,Losers,2014-03-03,DBP DBE
+Weekly,Losers,2014-03-10,DBE DBB
+Weekly,Losers,2014-03-17,DBO DBB
+Weekly,Losers,2014-03-24,DBA DBP
+Weekly,Losers,2014-03-31,DBC DBP
+Weekly,Losers,2014-04-07,DBA DBE
+Weekly,Losers,2014-04-14,DBP DBC
+Weekly,Losers,2014-04-21,DBB DBP
+Weekly,Losers,2014-04-28,DBE DBO
+Weekly,Losers,2014-05-05,DBE DBB
+Weekly,Losers,2014-05-12,DBB DBA
+Weekly,Losers,2014-05-19,DBP DBA
+Weekly,Losers,2014-05-27,DBP DBA
+Weekly,Losers,2014-06-02,DBC DBP
+Weekly,Losers,2014-06-09,DBO DBA
+Weekly,Losers,2014-06-16,DBA DBB
+Weekly,Losers,2014-06-23,DBE DBA
+Weekly,Losers,2014-06-30,DBC DBE
+Weekly,Losers,2014-07-07,DBE DBA
+Weekly,Losers,2014-07-14,DBE DBA
+Weekly,Losers,2014-07-21,DBC DBP
+Weekly,Losers,2014-07-28,DBE DBP
+Weekly,Losers,2014-08-04,DBE DBO
+Weekly,Losers,2014-08-11,DBB DBA
+Weekly,Losers,2014-08-18,DBE DBO
+Weekly,Losers,2014-08-25,DBA DBP
+Weekly,Losers,2014-09-02,DBP DBB
+Weekly,Losers,2014-09-08,DBO DBE
+Weekly,Losers,2014-09-15,DBC DBA
+Weekly,Losers,2014-09-22,DBB DBP
+Weekly,Losers,2014-09-29,DBC DBB
+Weekly,Losers,2014-10-06,DBE DBO
+Weekly,Losers,2014-10-13,DBE DBO
+Weekly,Losers,2014-10-20,DBO DBE
+Weekly,Losers,2014-10-27,DBO DBA
+Weekly,Losers,2014-11-03,DBO DBP
+Weekly,Losers,2014-11-10,DBC DBO
+Weekly,Losers,2014-11-17,DBO DBE
+Weekly,Losers,2014-11-24,DBC DBA
+Weekly,Losers,2014-12-01,DBE DBO
+Weekly,Losers,2014-12-08,DBO DBE
+Weekly,Losers,2014-12-15,DBE DBO
+Weekly,Losers,2014-12-22,DBB DBP
+Weekly,Losers,2014-12-29,DBE DBO
+Weekly,Losers,2015-01-05,DBE DBO
+Weekly,Losers,2015-01-12,DBE DBO
+Weekly,Losers,2015-01-20,DBB DBA
+Weekly,Losers,2015-01-26,DBE DBO
+Weekly,Losers,2015-02-02,DBA DBP
+Weekly,Losers,2015-02-09,DBA DBP
+Weekly,Losers,2015-02-17,DBP DBB
+Weekly,Losers,2015-02-23,DBP DBO
+Weekly,Losers,2015-03-02,DBP DBA
+Weekly,Losers,2015-03-09,DBC DBP
+Weekly,Losers,2015-03-16,DBO DBE
+Weekly,Losers,2015-03-23,DBE DBO
+Weekly,Losers,2015-03-30,DBC DBA
+Weekly,Losers,2015-04-06,DBP DBE
+Weekly,Losers,2015-04-13,DBP DBA
+Weekly,Losers,2015-04-20,DBA DBP
+Weekly,Losers,2015-04-27,DBB DBP
+Weekly,Losers,2015-05-04,DBP DBA
+Weekly,Losers,2015-05-11,DBE DBO
+Weekly,Losers,2015-05-18,DBO DBB
+Weekly,Losers,2015-05-26,DBC DBB
+Weekly,Losers,2015-06-01,DBC DBA
+Weekly,Losers,2015-06-08,DBP DBE
+Weekly,Losers,2015-06-15,DBB DBA
+Weekly,Losers,2015-06-22,DBE DBB
+Weekly,Losers,2015-06-29,DBE DBP
+Weekly,Losers,2015-07-06,DBE DBO
+Weekly,Losers,2015-07-13,DBE DBO
+Weekly,Losers,2015-07-20,DBP DBO
+Weekly,Losers,2015-07-27,DBC DBA
+Weekly,Losers,2015-08-03,DBC DBE
+Weekly,Losers,2015-08-10,DBE DBO
+Weekly,Losers,2015-08-17,DBB DBO
+Weekly,Losers,2015-08-24,DBE DBO
+Weekly,Losers,2015-08-31,DBA DBP
+Weekly,Losers,2015-09-08,DBA DBB
+Weekly,Losers,2015-09-14,DBE DBO
+Weekly,Losers,2015-09-21,DBE DBB
+Weekly,Losers,2015-09-28,DBP DBB
+Weekly,Losers,2015-10-05,DBA DBE
+Weekly,Losers,2015-10-12,DBP DBA
+Weekly,Losers,2015-10-19,DBO DBE
+Weekly,Losers,2015-10-26,DBE DBO
+Weekly,Losers,2015-11-02,DBP DBB
+Weekly,Losers,2015-11-09,DBO DBP
+Weekly,Losers,2015-11-16,DBE DBO
+Weekly,Losers,2015-11-23,DBC DBB
+Weekly,Losers,2015-11-30,DBA DBP
+Weekly,Losers,2015-12-07,DBE DBO
+Weekly,Losers,2015-12-14,DBE DBO
+Weekly,Losers,2015-12-21,DBO DBE
+Weekly,Losers,2015-12-28,DBC DBA
+Weekly,Losers,2016-01-04,DBP DBO
+Weekly,Losers,2016-01-11,DBE DBO
+Weekly,Losers,2016-01-19,DBO DBE
+Weekly,Losers,2016-01-25,DBP DBA
+Weekly,Losers,2016-02-01,DBP DBA
+Weekly,Losers,2016-02-08,DBE DBO
+Weekly,Losers,2016-02-16,DBE DBO
+Weekly,Losers,2016-02-22,DBP DBE
+Weekly,Losers,2016-02-29,DBB DBP
+Weekly,Losers,2016-03-07,DBP DBA
+Weekly,Losers,2016-03-14,DBP DBB
+Weekly,Losers,2016-03-21,DBB DBP
+Weekly,Losers,2016-03-28,DBB DBP
+Weekly,Losers,2016-04-04,DBO DBE
+Weekly,Losers,2016-04-11,DBA DBB
+Weekly,Losers,2016-04-18,DBA DBP
+Weekly,Losers,2016-04-25,DBP DBA
+Weekly,Losers,2016-05-02,DBA DBB
+Weekly,Losers,2016-05-09,DBE DBB
+Weekly,Losers,2016-05-16,DBP DBB
+Weekly,Losers,2016-05-23,DBB DBP
+Weekly,Losers,2016-05-31,DBC DBP
+Weekly,Losers,2016-06-06,DBE DBO
+Weekly,Losers,2016-06-13,DBO DBB
+Weekly,Losers,2016-06-20,DBE DBO
+Weekly,Losers,2016-06-27,DBC DBA
+Weekly,Losers,2016-07-05,DBC DBA
+Weekly,Losers,2016-07-11,DBO DBE
+Weekly,Losers,2016-07-18,DBA DBP
+Weekly,Losers,2016-07-25,DBE DBO
+Weekly,Losers,2016-08-01,DBE DBO
+Weekly,Losers,2016-08-08,DBB DBP
+Weekly,Losers,2016-08-15,DBB DBA
+Weekly,Losers,2016-08-22,DBA DBP
+Weekly,Losers,2016-08-29,DBO DBP
+Weekly,Losers,2016-09-06,DBE DBO
+Weekly,Losers,2016-09-12,DBP DBB
+Weekly,Losers,2016-09-19,DBE DBO
+Weekly,Losers,2016-09-26,DBA DBE
+Weekly,Losers,2016-10-03,DBP DBA
+Weekly,Losers,2016-10-10,DBB DBP
+Weekly,Losers,2016-10-17,DBP DBB
+Weekly,Losers,2016-10-24,DBC DBB
+Weekly,Losers,2016-10-31,DBE DBO
+Weekly,Losers,2016-11-07,DBE DBO
+Weekly,Losers,2016-11-14,DBE DBP
+Weekly,Losers,2016-11-21,DBB DBP
+Weekly,Losers,2016-11-28,DBA DBP
+Weekly,Losers,2016-12-05,DBA DBB
+Weekly,Losers,2016-12-12,DBE DBP
+Weekly,Losers,2016-12-19,DBB DBP
+Weekly,Losers,2016-12-27,DBA DBB
+Weekly,Losers,2017-01-03,DBA DBB
+Weekly,Losers,2017-01-09,DBO DBE
+Weekly,Losers,2017-01-17,DBE DBO
+Weekly,Losers,2017-01-23,DBE DBB
+Weekly,Losers,2017-01-30,DBP DBA
+Weekly,Losers,2017-02-06,DBA DBB
+Weekly,Losers,2017-02-13,DBE DBO
+Weekly,Losers,2017-02-21,DBO DBE
+Weekly,Losers,2017-02-27,DBC DBA
+Weekly,Losers,2017-03-06,DBE DBP
+Weekly,Losers,2017-03-13,DBE DBO
+Weekly,Losers,2017-03-20,DBO DBE
+Weekly,Losers,2017-03-27,DBA DBO
+Weekly,Losers,2017-04-03,DBB DBA
+Weekly,Losers,2017-04-10,DBB DBA
+Weekly,Losers,2017-04-17,DBA DBB
+Weekly,Losers,2017-04-24,DBE DBO
+Weekly,Losers,2017-05-01,DBP DBE
+Weekly,Losers,2017-05-08,DBE DBO
+Weekly,Losers,2017-05-15,DBP DBB
+Weekly,Losers,2017-05-22,DBP DBA
+Weekly,Losers,2017-05-30,DBA DBO
+Weekly,Losers,2017-06-05,DBO DBE
+Weekly,Losers,2017-06-12,DBE DBO
+Weekly,Losers,2017-06-19,DBA DBO
+Weekly,Losers,2017-06-26,DBO DBA
+Weekly,Losers,2017-07-03,DBB DBP
+Weekly,Losers,2017-07-10,DBE DBO
+Weekly,Losers,2017-07-17,DBB DBA
+Weekly,Losers,2017-07-24,DBE DBO
+Weekly,Losers,2017-07-31,DBP DBA
+Weekly,Losers,2017-08-07,DBP DBA
+Weekly,Losers,2017-08-14,DBO DBA
+Weekly,Losers,2017-08-21,DBO DBA
+Weekly,Losers,2017-08-28,DBO DBE
+Weekly,Losers,2017-09-05,DBO DBA
+Weekly,Losers,2017-09-11,DBO DBB
+Weekly,Losers,2017-09-18,DBB DBP
+Weekly,Losers,2017-09-25,DBA DBP
+Weekly,Losers,2017-10-02,DBA DBP
+Weekly,Losers,2017-10-09,DBE DBO
+Weekly,Losers,2017-10-16,DBB DBA
+Weekly,Losers,2017-10-23,DBB DBP
+Weekly,Losers,2017-10-30,DBB DBP
+Weekly,Losers,2017-11-06,DBB DBP
+Weekly,Losers,2017-11-13,DBA DBB
+Weekly,Losers,2017-11-20,DBE DBA
+Weekly,Losers,2017-11-27,DBA DBP
+Weekly,Losers,2017-12-04,DBP DBB
+Weekly,Losers,2017-12-11,DBA DBB
+Weekly,Losers,2017-12-18,DBC DBE
+Weekly,Losers,2017-12-26,DBP DBA
+Weekly,Losers,2018-01-02,DBB DBA
+Weekly,Losers,2018-01-08,DBA DBB
+Weekly,Losers,2018-01-16,DBB DBA
+Weekly,Losers,2018-01-22,DBE DBO
+Weekly,Losers,2018-01-29,DBA DBP
+Weekly,Losers,2018-02-05,DBP DBE
+Weekly,Losers,2018-02-12,DBE DBO
+Weekly,Losers,2018-02-20,DBP DBA
+Weekly,Losers,2018-02-26,DBP DBB
+Weekly,Losers,2018-03-05,DBO DBE
+Weekly,Losers,2018-03-12,DBA DBB
+Weekly,Losers,2018-03-19,DBP DBB
+Weekly,Losers,2018-03-26,DBA DBB
+Weekly,Losers,2018-04-02,DBO DBP
+Weekly,Losers,2018-04-09,DBE DBO
+Weekly,Losers,2018-04-16,DBP DBA
+Weekly,Losers,2018-04-23,DBP DBA
+Weekly,Losers,2018-04-30,DBP DBB
+Weekly,Losers,2018-05-07,DBA DBP
+Weekly,Losers,2018-05-14,DBB DBA
+Weekly,Losers,2018-05-21,DBB DBP
+Weekly,Losers,2018-05-29,DBE DBO
+Weekly,Losers,2018-06-04,DBA DBO
+Weekly,Losers,2018-06-11,DBC DBA
+Weekly,Losers,2018-06-18,DBC DBB
+Weekly,Losers,2018-06-25,DBA DBB
+Weekly,Losers,2018-07-02,DBP DBB
+Weekly,Losers,2018-07-09,DBC DBB
+Weekly,Losers,2018-07-16,DBA DBB
+Weekly,Losers,2018-07-23,DBE DBO
+Weekly,Losers,2018-07-30,DBA DBP
+Weekly,Losers,2018-08-06,DBP DBE
+Weekly,Losers,2018-08-13,DBC DBA
+Weekly,Losers,2018-08-20,DBP DBB
+Weekly,Losers,2018-08-27,DBP DBA
+Weekly,Losers,2018-09-04,DBB DBP
+Weekly,Losers,2018-09-10,DBO DBB
+Weekly,Losers,2018-09-17,DBA DBB
+Weekly,Losers,2018-09-24,DBP DBA
+Weekly,Losers,2018-10-01,DBP DBA
+Weekly,Losers,2018-10-08,DBP DBB
+Weekly,Losers,2018-10-15,DBO DBE
+Weekly,Losers,2018-10-22,DBE DBO
+Weekly,Losers,2018-10-29,DBE DBO
+Weekly,Losers,2018-11-05,DBE DBO
+Weekly,Losers,2018-11-12,DBE DBO
+Weekly,Losers,2018-11-19,DBE DBO
+Weekly,Losers,2018-11-26,DBE DBO
+Weekly,Losers,2018-12-03,DBE DBO
+Weekly,Losers,2018-12-10,DBA DBB
+Weekly,Losers,2018-12-17,DBO DBE
+Weekly,Losers,2018-12-24,DBE DBO
+Weekly,Losers,2018-12-31,DBB DBE
+Weekly,Losers,2019-01-07,DBB DBA
+Weekly,Losers,2019-01-14,DBB DBP
+Weekly,Losers,2019-01-22,DBA DBP
+Weekly,Losers,2019-01-28,DBE DBA
+Weekly,Losers,2019-02-04,DBC DBA
+Weekly,Losers,2019-02-11,DBE DBO
+Weekly,Losers,2019-02-19,DBA DBB
+Weekly,Losers,2019-02-25,DBP DBA
+Weekly,Losers,2019-03-04,DBO DBP
+Weekly,Losers,2019-03-11,DBA DBB
+Weekly,Losers,2019-03-18,DBE DBP
+Weekly,Losers,2019-03-25,DBE DBO
+Weekly,Losers,2019-04-01,DBP DBA
+Weekly,Losers,2019-04-08,DBP DBB
+Weekly,Losers,2019-04-15,DBA DBP
+Weekly,Losers,2019-04-22,DBP DBB
+Weekly,Losers,2019-04-29,DBO DBA
+Weekly,Losers,2019-05-06,DBO DBB
+Weekly,Losers,2019-05-13,DBB DBA
+Weekly,Losers,2019-05-20,DBB DBP
+Weekly,Losers,2019-05-28,DBE DBO
+Weekly,Losers,2019-06-03,DBE DBO
+Weekly,Losers,2019-06-10,DBA DBB
+Weekly,Losers,2019-06-17,DBE DBO
+Weekly,Losers,2019-06-24,DBB DBA
+Weekly,Losers,2019-07-01,DBO DBA
+Weekly,Losers,2019-07-08,DBP DBB
+Weekly,Losers,2019-07-15,DBP DBB
+Weekly,Losers,2019-07-22,DBE DBO
+Weekly,Losers,2019-07-29,DBB DBA
+Weekly,Losers,2019-08-05,DBB DBA
+Weekly,Losers,2019-08-12,DBO DBE
+Weekly,Losers,2019-08-19,DBC DBA
+Weekly,Losers,2019-08-26,DBO DBB
+Weekly,Losers,2019-09-03,DBC DBB
+Weekly,Losers,2019-09-09,DBA DBP
+Weekly,Losers,2019-09-16,DBP DBO
+Weekly,Losers,2019-09-23,DBA DBB
+Weekly,Losers,2019-09-30,DBE DBO
+Weekly,Losers,2019-10-07,DBE DBO
+Weekly,Losers,2019-10-14,DBA DBP
+Weekly,Losers,2019-10-21,DBE DBO
+Weekly,Losers,2019-10-28,DBP DBA
+Weekly,Losers,2019-11-04,DBC DBO
+Weekly,Losers,2019-11-11,DBC DBP
+Weekly,Losers,2019-11-18,DBC DBB
+Weekly,Losers,2019-11-25,DBA DBB
+Weekly,Losers,2019-12-02,DBE DBO
+Weekly,Losers,2019-12-09,DBB DBP
+Weekly,Losers,2019-12-16,DBE DBB
+Weekly,Losers,2019-12-23,DBA DBP
+Weekly,Losers,2019-12-30,DBA DBB
+Weekly,Losers,2020-01-06,DBB DBA
+Weekly,Losers,2020-01-13,DBE DBO
+Weekly,Losers,2020-01-21,DBC DBE
+Weekly,Losers,2020-01-27,DBE DBO
+Weekly,Losers,2020-02-03,DBO DBB
+Weekly,Losers,2020-02-10,DBP DBO
+Weekly,Losers,2020-02-18,DBB DBP
+Weekly,Losers,2020-02-24,DBA DBB
+Weekly,Losers,2020-03-02,DBO DBE
+Weekly,Losers,2020-03-09,DBO DBE
+Weekly,Losers,2020-03-16,DBE DBO
+Weekly,Losers,2020-03-23,DBE DBO
+Weekly,Losers,2020-03-30,DBA DBB
+Weekly,Losers,2020-04-06,DBO DBA
+Weekly,Losers,2020-04-13,DBC DBE
+Weekly,Losers,2020-04-20,DBE DBP
+Weekly,Losers,2020-04-27,DBE DBO
+Weekly,Losers,2020-05-04,DBB DBP
+Weekly,Losers,2020-05-11,DBP DBA
+Weekly,Losers,2020-05-18,DBA DBB
+Weekly,Losers,2020-05-26,DBP DBA
+Weekly,Losers,2020-06-01,DBA DBP
+Weekly,Losers,2020-06-08,DBA DBP
+Weekly,Losers,2020-06-15,DBE DBO
+Weekly,Losers,2020-06-22,DBB DBA
+Weekly,Losers,2020-06-29,DBO DBE
+Weekly,Losers,2020-07-06,DBB DBP
+Weekly,Losers,2020-07-13,DBO DBA
+Weekly,Losers,2020-07-20,DBB DBE
+Weekly,Losers,2020-07-27,DBB DBA
+Weekly,Losers,2020-08-03,DBO DBE
+Weekly,Losers,2020-08-10,DBB DBA
+Weekly,Losers,2020-08-17,DBC DBP
+Weekly,Losers,2020-08-24,DBE DBO
+Weekly,Losers,2020-08-31,DBC DBP
+Weekly,Losers,2020-09-08,DBE DBO
+Weekly,Losers,2020-09-14,DBE DBO
+Weekly,Losers,2020-09-21,DBA DBP
+Weekly,Losers,2020-09-28,DBB DBP
+Weekly,Losers,2020-10-05,DBE DBO
+Weekly,Losers,2020-10-12,DBP DBA
+Weekly,Losers,2020-10-19,DBA DBP
+Weekly,Losers,2020-10-26,DBE DBO
+Weekly,Losers,2020-11-02,DBE DBO
+Weekly,Losers,2020-11-09,DBE DBA
+Weekly,Losers,2020-11-16,DBB DBP
+Weekly,Losers,2020-11-23,DBC DBP
+Weekly,Losers,2020-11-30,DBB DBP
+Weekly,Losers,2020-12-07,DBC DBA
+Weekly,Losers,2020-12-14,DBB DBP
+Weekly,Losers,2020-12-21,DBB DBA
+Weekly,Losers,2020-12-28,DBE DBO
+Weekly,Losers,2021-01-04,DBE DBB
+Weekly,Losers,2021-01-11,DBA DBP
+Weekly,Losers,2021-01-19,DBP DBB
+Weekly,Losers,2021-01-25,DBC DBA
+Weekly,Losers,2021-02-01,DBO DBB
+Weekly,Losers,2021-02-08,DBA DBP
+Weekly,Losers,2021-02-16,DBP DBA
+Weekly,Losers,2021-02-22,DBO DBP
+Weekly,Losers,2021-03-01,DBB DBP
+Weekly,Losers,2021-03-08,DBA DBP
+Weekly,Losers,2021-03-15,DBC DBO
+Weekly,Losers,2021-03-22,DBO DBE
+Weekly,Losers,2021-03-29,DBC DBP
+Weekly,Losers,2021-04-05,DBA DBB
+Weekly,Losers,2021-04-12,DBO DBE
+Weekly,Losers,2021-04-19,DBB DBA
+Weekly,Losers,2021-04-26,DBE DBO
+Weekly,Losers,2021-05-03,DBA DBP
+Weekly,Losers,2021-05-10,DBE DBO
+Weekly,Losers,2021-05-17,DBB DBA
+Weekly,Losers,2021-05-24,DBB DBO
+Weekly,Losers,2021-06-01,DBP DBA
+Weekly,Losers,2021-06-07,DBP DBB
+Weekly,Losers,2021-06-14,DBA DBP
+Weekly,Losers,2021-06-21,DBP DBB
+Weekly,Losers,2021-06-28,DBP DBA
+Weekly,Losers,2021-07-06,DBB DBP
+Weekly,Losers,2021-07-12,DBC DBA
+Weekly,Losers,2021-07-19,DBE DBO
+Weekly,Losers,2021-07-26,DBO DBP
+Weekly,Losers,2021-08-02,DBP DBA
+Weekly,Losers,2021-08-09,DBE DBO
+Weekly,Losers,2021-08-16,DBO DBE
+Weekly,Losers,2021-08-23,DBE DBO
+Weekly,Losers,2021-08-30,DBP DBA
+Weekly,Losers,2021-09-07,DBC DBA
+Weekly,Losers,2021-09-13,DBA DBP
+Weekly,Losers,2021-09-20,DBB DBP
+Weekly,Losers,2021-09-27,DBA DBP
+Weekly,Losers,2021-10-04,DBP DBB
+Weekly,Losers,2021-10-11,DBA DBP
+Weekly,Losers,2021-10-18,DBP DBA
+Weekly,Losers,2021-10-25,DBA DBB
+Weekly,Losers,2021-11-01,DBE DBB
+Weekly,Losers,2021-11-08,DBO DBB
+Weekly,Losers,2021-11-15,DBO DBE
+Weekly,Losers,2021-11-22,DBE DBO
+Weekly,Losers,2021-11-29,DBE DBO
+Weekly,Losers,2021-12-06,DBO DBE
+Weekly,Losers,2021-12-13,DBA DBP
+Weekly,Losers,2021-12-20,DBE DBO
+Weekly,Losers,2021-12-27,DBA DBP
+Weekly,Losers,2022-01-03,DBB DBA
+Weekly,Losers,2022-01-10,DBA DBP
+Weekly,Losers,2022-01-18,DBB DBA
+Weekly,Losers,2022-01-24,DBA DBE
+Weekly,Losers,2022-01-31,DBB DBP
+Weekly,Losers,2022-02-07,DBB DBP
+Weekly,Losers,2022-02-14,DBB DBE
+Weekly,Losers,2022-02-22,DBA DBO
+Weekly,Losers,2022-02-28,DBP DBA
+Weekly,Losers,2022-03-07,DBA DBP
+Weekly,Losers,2022-03-14,DBE DBB
+Weekly,Losers,2022-03-21,DBC DBP
+Weekly,Losers,2022-03-28,DBA DBP
+Weekly,Losers,2022-04-04,DBC DBE
+Weekly,Losers,2022-04-11,DBP DBB
+Weekly,Losers,2022-04-18,DBA DBB
+Weekly,Losers,2022-04-25,DBE DBO
+Weekly,Losers,2022-05-02,DBP DBB
+Weekly,Losers,2022-05-09,DBP DBB
+Weekly,Losers,2022-05-16,DBB DBP
+Weekly,Losers,2022-05-23,DBO DBE
+Weekly,Losers,2022-05-31,DBA DBP
+Weekly,Losers,2022-06-06,DBP DBA
+Weekly,Losers,2022-06-13,DBA DBB
+Weekly,Losers,2022-06-21,DBE DBO
+Weekly,Losers,2022-06-27,DBB DBA
+Weekly,Losers,2022-07-05,DBA DBB
+Weekly,Losers,2022-07-11,DBO DBE
+Weekly,Losers,2022-07-18,DBO DBB
+Weekly,Losers,2022-07-25,DBC DBA
+Weekly,Losers,2022-08-01,DBE DBP
+Weekly,Losers,2022-08-08,DBE DBO
+Weekly,Losers,2022-08-15,DBB DBP
+Weekly,Losers,2022-08-22,DBA DBP
+Weekly,Losers,2022-08-29,DBB DBP
+Weekly,Losers,2022-09-06,DBO DBB
+Weekly,Losers,2022-09-12,DBO DBE
+Weekly,Losers,2022-09-19,DBC DBE
+Weekly,Losers,2022-09-26,DBE DBO
+Weekly,Losers,2022-10-03,DBA DBB
+Weekly,Losers,2022-10-10,DBB DBA
+Weekly,Losers,2022-10-17,DBP DBO
+Weekly,Losers,2022-10-24,DBC DBE
+Weekly,Losers,2022-10-31,DBB DBA
+Weekly,Losers,2022-11-07,DBP DBA
+Weekly,Losers,2022-11-14,DBO DBE
+Weekly,Losers,2022-11-21,DBE DBO
+Weekly,Losers,2022-11-28,DBE DBO
+Weekly,Losers,2022-12-05,DBE DBA
+Weekly,Losers,2022-12-12,DBE DBO
+Weekly,Losers,2022-12-19,DBP DBB
+Weekly,Losers,2022-12-27,DBP DBB
+Weekly,Losers,2023-01-03,DBA DBB
+Weekly,Losers,2023-01-09,DBO DBE
+Weekly,Losers,2023-01-17,DBP DBA
+Weekly,Losers,2023-01-23,DBP DBA
+Weekly,Losers,2023-01-30,DBO DBE
+Weekly,Losers,2023-02-06,DBO DBE
+Weekly,Losers,2023-02-13,DBP DBB
+Weekly,Losers,2023-02-21,DBE DBO
+Weekly,Losers,2023-02-27,DBP DBB
+Weekly,Losers,2023-03-06,DBP DBA
+Weekly,Losers,2023-03-13,DBO DBE
+Weekly,Losers,2023-03-20,DBE DBO
+Weekly,Losers,2023-03-27,DBA DBP
+Weekly,Losers,2023-04-03,DBB DBP
+Weekly,Losers,2023-04-10,DBA DBB
+Weekly,Losers,2023-04-17,DBA DBP
+Weekly,Losers,2023-04-24,DBE DBO
+Weekly,Losers,2023-05-01,DBE DBB
+Weekly,Losers,2023-05-08,DBE DBO
+Weekly,Losers,2023-05-15,DBC DBB
+Weekly,Losers,2023-05-22,DBA DBP
+Weekly,Losers,2023-05-30,DBP DBB
+Weekly,Losers,2023-06-05,DBO DBE
+Weekly,Losers,2023-06-12,DBE DBO
+Weekly,Losers,2023-06-20,DBB DBP
+Weekly,Losers,2023-06-26,DBE DBB
+Weekly,Losers,2023-07-03,DBC DBA
+Weekly,Losers,2023-07-10,DBA DBB
+Weekly,Losers,2023-07-17,DBE DBA
+Weekly,Losers,2023-07-24,DBP DBB
+Weekly,Losers,2023-07-31,DBA DBP
+Weekly,Losers,2023-08-07,DBP DBA
+Weekly,Losers,2023-08-14,DBP DBB
+Weekly,Losers,2023-08-21,DBB DBO
+Weekly,Losers,2023-08-28,DBE DBO
+Weekly,Losers,2023-09-05,DBP DBA
+Weekly,Losers,2023-09-11,DBP DBB
+Weekly,Losers,2023-09-18,DBC DBP
+Weekly,Losers,2023-09-25,DBE DBA
+Weekly,Losers,2023-10-02,DBA DBP
+Weekly,Losers,2023-10-09,DBE DBO
+Weekly,Losers,2023-10-16,DBA DBB
+Weekly,Losers,2023-10-23,DBA DBB
+Weekly,Losers,2023-10-30,DBC DBE
+Weekly,Losers,2023-11-06,DBE DBO
+Weekly,Losers,2023-11-13,DBE DBO
+Weekly,Losers,2023-11-20,DBE DBO
+Weekly,Losers,2023-11-27,DBO DBA
+Weekly,Losers,2023-12-04,DBO DBE
+Weekly,Losers,2023-12-11,DBO DBP
+Weekly,Losers,2023-12-18,DBC DBA
+Weekly,Losers,2023-12-26,DBE DBA
+Weekly,Losers,2024-01-02,DBE DBO
+Weekly,Losers,2024-01-08,DBP DBB
+Weekly,Losers,2024-01-16,DBO DBB
+Weekly,Losers,2024-01-22,DBE DBP
+Weekly,Losers,2024-01-29,DBA DBP
+Weekly,Losers,2024-02-05,DBE DBO
+Weekly,Losers,2024-02-12,DBP DBB
+Weekly,Losers,2024-02-20,DBE DBA
+Weekly,Losers,2024-02-26,DBO DBE
+Weekly,Losers,2024-03-04,DBB DBA
+Weekly,Losers,2024-03-11,DBO DBE
+Weekly,Losers,2024-03-18,DBC DBP
+Weekly,Losers,2024-03-25,DBE DBB
+Weekly,Losers,2024-04-01,DBE DBB
+Weekly,Losers,2024-04-08,DBC DBA
+Weekly,Losers,2024-04-15,DBE DBC
+Weekly,Losers,2024-04-22,DBO DBE
+Weekly,Losers,2024-04-29,DBA DBP
+Weekly,Losers,2024-05-06,DBO DBA
+Weekly,Losers,2024-05-13,DBB DBE
+Weekly,Losers,2024-05-20,DBC DBA
+Weekly,Losers,2024-05-28,DBO DBP
+Weekly,Losers,2024-06-03,DBC DBB
+Weekly,Losers,2024-06-10,DBO DBB
+Weekly,Losers,2024-06-17,DBA DBB
+Weekly,Losers,2024-06-24,DBP DBA
+Weekly,Losers,2024-07-01,DBP DBA
+Weekly,Losers,2024-07-08,DBE DBA
+Weekly,Losers,2024-07-15,DBE DBC
+Weekly,Losers,2024-07-22,DBC DBB
+Weekly,Losers,2024-07-29,DBO DBB
+Weekly,Losers,2024-08-05,DBE DBO
+Weekly,Losers,2024-08-12,DBB DBP
+Weekly,Losers,2024-08-19,DBE DBA
+Weekly,Losers,2024-08-26,DBE DBO
+Weekly,Losers,2024-09-03,DBE DBO
+Weekly,Losers,2024-09-09,DBE DBO
+Weekly,Losers,2024-09-16,DBO DBE
+Weekly,Losers,2024-09-23,DBA DBB
+Weekly,Losers,2024-09-30,DBE DBO
+Weekly,Losers,2024-10-07,DBP DBA
+Weekly,Losers,2024-10-14,DBP DBB
+Weekly,Losers,2024-10-21,DBE DBO
+Weekly,Losers,2024-10-28,DBB DBA
+Weekly,Losers,2024-11-04,DBE DBO
+Weekly,Losers,2024-11-11,DBB DBP
+Weekly,Losers,2024-11-18,DBP DBO
+Weekly,Losers,2024-11-25,DBA DBB
+Weekly,Losers,2024-12-02,DBE DBO
+Weekly,Losers,2024-12-09,DBO DBE
+Weekly,Losers,2024-12-16,DBP DBB
+Weekly,Losers,2024-12-23,DBC DBB
+Weekly,Losers,2024-12-30,DBP DBA
+Weekly,Losers,2025-01-06,DBP DBB
+Weekly,Losers,2025-01-13,DBB DBA
+Weekly,Losers,2025-01-21,DBP DBA
+Weekly,Losers,2025-01-27,DBE DBO
+Weekly,Losers,2025-02-03,DBB DBE
+Weekly,Losers,2025-02-10,DBE DBO
+Weekly,Losers,2025-02-18,DBO DBB
+Weekly,Losers,2025-02-24,DBO DBA
+Weekly,Losers,2025-03-03,DBP DBA
+Weekly,Losers,2025-03-10,DBE DBO
+Weekly,Losers,2025-03-17,DBA DBE
+Weekly,Losers,2025-03-24,DBP DBB
+Weekly,Losers,2025-03-31,DBA DBB
+Weekly,Losers,2025-04-07,DBB DBO
+Weekly,Losers,2025-04-14,DBE DBO
+Weekly,Losers,2025-04-21,DBA DBB
+Weekly,Losers,2025-04-28,DBP DBO
+Weekly,Losers,2025-05-05,DBE DBO
+Weekly,Losers,2025-05-12,DBB DBA
+Weekly,Losers,2025-05-19,DBC DBP
+Weekly,Losers,2025-05-27,DBE DBA
+Weekly,Losers,2025-06-02,DBC DBE
+Weekly,Losers,2025-06-09,DBP DBB
+Weekly,Losers,2025-06-16,DBB DBA
+Weekly,Losers,2025-06-23,DBP DBA
+Weekly,Losers,2025-06-30,DBE DBO
+Weekly,Losers,2025-07-07,DBB DBA
+Weekly,Losers,2025-07-14,DBA DBB
+Weekly,Losers,2025-07-21,DBP DBO
+Weekly,Losers,2025-07-28,DBC DBE
+Weekly,Losers,2025-08-04,DBA DBB
+Weekly,Losers,2025-08-11,DBE DBO
+Weekly,Losers,2025-08-18,DBO DBP
+Weekly,Losers,2025-08-25,DBP DBB
+Weekly,Losers,2025-09-02,DBB DBO
+Weekly,Losers,2025-09-08,DBA DBO
+Weekly,Losers,2025-09-15,DBO DBE
+Weekly,Losers,2025-09-22,DBB DBA
+Weekly,Losers,2025-09-29,DBB DBA
+Weekly,Losers,2025-10-06,DBE DBO
+Weekly,Losers,2025-10-13,DBE DBO
+Weekly,Losers,2025-10-20,DBE DBO
+Weekly,Losers,2025-10-27,DBA DBP
+Weekly,Losers,2025-11-03,DBO DBP
+Weekly,Losers,2025-11-10,DBO DBB
+Weekly,Losers,2025-11-17,DBB DBA
+Weekly,Losers,2025-11-24,DBO DBE
+Weekly,Losers,2025-12-01,DBA DBE
+Weekly,Losers,2025-12-08,DBP DBA
+Weekly,Losers,2025-12-15,DBO DBE
+Weekly,Losers,2025-12-22,DBA DBE
+Weekly,Losers,2025-12-29,DBE DBO
+Weekly,EW,2008-01-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-01-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-01-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-01-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-01-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-02-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-02-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-02-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-02-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-03-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-03-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-03-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-03-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-03-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-04-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-04-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-04-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-04-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-05-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-05-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-05-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-05-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-06-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-06-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-06-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-06-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-06-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-07-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-07-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-07-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-07-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-08-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-08-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-08-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-08-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-09-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-09-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-09-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-09-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-09-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-10-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-10-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-10-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-10-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-11-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-11-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-11-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-11-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-12-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-12-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-12-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-12-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2008-12-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-01-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-01-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-01-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-01-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-02-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-02-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-02-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-02-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-03-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-03-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-03-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-03-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-03-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-04-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-04-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-04-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-04-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-05-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-05-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-05-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-05-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-06-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-06-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-06-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-06-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-06-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-07-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-07-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-07-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-07-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-08-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-08-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-08-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-08-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-08-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-09-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-09-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-09-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-09-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-10-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-10-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-10-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-10-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-11-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-11-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-11-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-11-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-11-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-12-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-12-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-12-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2009-12-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-01-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-01-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-01-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-01-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-02-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-02-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-02-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-02-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-03-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-03-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-03-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-03-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-03-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-04-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-04-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-04-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-04-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-05-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-05-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-05-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-05-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-06-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-06-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-06-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-06-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-06-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-07-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-07-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-07-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-07-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-08-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-08-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-08-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-08-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-08-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-09-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-09-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-09-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-09-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-10-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-10-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-10-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-10-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-11-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-11-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-11-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-11-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-11-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-12-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-12-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-12-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2010-12-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-01-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-01-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-01-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-01-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-01-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-02-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-02-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-02-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-02-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-03-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-03-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-03-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-03-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-04-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-04-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-04-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-04-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-05-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-05-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-05-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-05-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-05-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-06-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-06-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-06-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-06-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-07-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-07-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-07-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-07-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-08-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-08-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-08-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-08-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-08-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-09-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-09-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-09-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-09-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-10-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-10-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-10-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-10-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-10-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-11-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-11-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-11-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-11-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-12-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-12-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-12-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2011-12-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-01-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-01-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-01-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-01-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-01-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-02-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-02-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-02-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-02-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-03-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-03-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-03-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-03-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-04-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-04-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-04-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-04-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-04-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-05-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-05-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-05-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-05-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-06-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-06-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-06-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-06-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-07-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-07-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-07-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-07-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-07-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-08-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-08-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-08-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-08-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-09-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-09-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-09-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-09-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-10-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-10-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-10-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-10-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-10-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-11-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-11-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-11-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-11-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-12-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-12-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-12-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-12-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2012-12-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-01-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-01-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-01-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-01-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-02-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-02-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-02-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-02-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-03-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-03-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-03-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-03-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-04-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-04-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-04-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-04-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-04-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-05-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-05-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-05-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-05-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-06-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-06-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-06-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-06-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-07-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-07-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-07-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-07-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-07-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-08-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-08-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-08-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-08-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-09-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-09-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-09-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-09-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-09-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-10-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-10-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-10-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-10-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-11-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-11-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-11-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-11-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-12-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-12-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-12-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-12-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2013-12-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-01-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-01-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-01-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-01-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-02-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-02-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-02-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-02-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-03-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-03-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-03-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-03-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-03-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-04-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-04-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-04-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-04-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-05-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-05-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-05-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-05-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-06-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-06-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-06-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-06-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-06-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-07-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-07-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-07-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-07-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-08-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-08-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-08-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-08-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-09-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-09-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-09-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-09-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-09-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-10-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-10-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-10-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-10-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-11-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-11-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-11-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-11-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-12-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-12-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-12-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-12-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2014-12-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-01-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-01-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-01-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-01-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-02-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-02-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-02-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-02-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-03-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-03-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-03-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-03-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-03-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-04-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-04-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-04-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-04-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-05-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-05-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-05-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-05-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-06-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-06-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-06-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-06-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-06-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-07-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-07-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-07-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-07-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-08-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-08-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-08-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-08-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-08-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-09-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-09-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-09-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-09-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-10-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-10-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-10-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-10-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-11-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-11-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-11-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-11-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-11-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-12-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-12-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-12-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2015-12-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-01-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-01-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-01-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-01-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-02-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-02-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-02-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-02-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-02-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-03-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-03-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-03-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-03-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-04-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-04-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-04-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-04-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-05-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-05-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-05-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-05-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-05-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-06-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-06-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-06-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-06-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-07-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-07-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-07-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-07-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-08-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-08-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-08-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-08-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-08-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-09-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-09-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-09-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-09-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-10-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-10-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-10-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-10-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-10-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-11-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-11-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-11-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-11-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-12-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-12-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-12-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2016-12-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-01-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-01-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-01-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-01-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-01-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-02-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-02-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-02-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-02-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-03-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-03-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-03-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-03-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-04-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-04-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-04-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-04-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-05-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-05-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-05-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-05-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-05-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-06-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-06-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-06-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-06-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-07-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-07-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-07-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-07-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-07-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-08-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-08-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-08-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-08-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-09-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-09-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-09-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-09-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-10-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-10-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-10-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-10-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-10-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-11-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-11-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-11-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-11-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-12-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-12-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-12-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2017-12-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-01-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-01-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-01-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-01-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-01-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-02-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-02-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-02-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-02-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-03-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-03-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-03-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-03-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-04-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-04-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-04-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-04-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-04-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-05-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-05-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-05-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-05-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-06-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-06-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-06-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-06-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-07-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-07-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-07-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-07-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-07-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-08-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-08-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-08-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-08-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-09-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-09-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-09-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-09-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-10-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-10-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-10-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-10-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-10-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-11-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-11-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-11-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-11-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-12-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-12-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-12-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-12-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2018-12-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-01-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-01-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-01-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-01-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-02-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-02-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-02-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-02-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-03-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-03-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-03-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-03-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-04-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-04-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-04-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-04-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-04-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-05-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-05-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-05-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-05-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-06-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-06-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-06-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-06-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-07-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-07-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-07-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-07-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-07-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-08-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-08-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-08-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-08-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-09-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-09-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-09-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-09-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-09-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-10-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-10-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-10-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-10-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-11-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-11-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-11-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-11-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-12-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-12-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-12-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-12-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2019-12-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-01-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-01-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-01-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-01-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-02-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-02-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-02-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-02-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-03-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-03-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-03-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-03-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-03-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-04-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-04-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-04-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-04-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-05-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-05-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-05-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-05-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-06-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-06-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-06-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-06-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-06-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-07-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-07-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-07-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-07-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-08-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-08-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-08-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-08-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-08-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-09-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-09-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-09-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-09-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-10-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-10-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-10-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-10-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-11-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-11-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-11-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-11-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-11-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-12-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-12-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-12-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2020-12-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-01-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-01-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-01-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-01-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-02-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-02-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-02-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-02-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-03-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-03-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-03-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-03-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-03-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-04-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-04-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-04-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-04-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-05-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-05-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-05-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-05-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-06-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-06-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-06-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-06-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-06-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-07-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-07-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-07-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-07-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-08-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-08-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-08-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-08-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-08-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-09-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-09-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-09-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-09-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-10-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-10-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-10-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-10-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-11-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-11-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-11-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-11-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-11-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-12-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-12-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-12-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2021-12-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-01-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-01-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-01-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-01-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-01-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-02-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-02-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-02-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-02-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-03-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-03-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-03-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-03-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-04-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-04-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-04-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-04-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-05-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-05-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-05-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-05-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-05-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-06-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-06-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-06-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-06-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-07-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-07-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-07-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-07-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-08-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-08-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-08-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-08-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-08-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-09-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-09-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-09-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-09-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-10-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-10-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-10-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-10-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-10-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-11-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-11-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-11-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-11-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-12-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-12-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-12-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2022-12-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-01-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-01-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-01-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-01-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-01-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-02-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-02-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-02-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-02-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-03-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-03-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-03-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-03-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-04-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-04-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-04-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-04-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-05-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-05-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-05-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-05-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-05-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-06-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-06-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-06-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-06-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-07-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-07-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-07-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-07-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-07-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-08-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-08-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-08-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-08-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-09-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-09-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-09-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-09-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-10-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-10-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-10-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-10-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-10-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-11-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-11-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-11-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-11-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-12-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-12-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-12-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2023-12-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-01-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-01-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-01-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-01-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-01-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-02-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-02-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-02-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-02-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-03-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-03-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-03-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-03-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-04-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-04-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-04-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-04-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-04-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-05-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-05-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-05-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-05-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-06-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-06-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-06-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-06-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-07-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-07-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-07-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-07-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-07-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-08-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-08-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-08-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-08-26,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-09-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-09-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-09-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-09-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-09-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-10-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-10-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-10-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-10-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-11-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-11-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-11-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-11-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-12-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-12-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-12-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-12-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2024-12-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-01-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-01-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-01-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-01-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-02-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-02-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-02-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-02-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-03-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-03-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-03-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-03-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-03-31,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-04-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-04-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-04-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-04-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-05-05,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-05-12,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-05-19,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-05-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-06-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-06-09,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-06-16,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-06-23,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-06-30,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-07-07,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-07-14,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-07-21,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-07-28,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-08-04,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-08-11,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-08-18,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-08-25,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-09-02,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-09-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-09-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-09-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-09-29,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-10-06,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-10-13,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-10-20,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-10-27,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-11-03,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-11-10,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-11-17,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-11-24,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-12-01,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-12-08,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-12-15,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-12-22,DBA DBB DBC DBE DBO DBP
+Weekly,EW,2025-12-29,DBA DBB DBC DBE DBO DBP

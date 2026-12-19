@@ -1,0 +1,8 @@
+# Bloomberg and Yahoo data are licensed and stay off GitHub
+data/
+*.pkl
+*.pkl.gz
+__pycache__/
+code/fig/
+code/etf/fig/
+code/revision/out/
